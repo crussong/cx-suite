@@ -12,8 +12,6 @@ First public release of **CX Suite**. All apps speak German and English and foll
 | CX Meta | 1.5.0 |
 | CX Canvas | 1.3.0 |
 | CX Convert | 1.1.0 |
-| CX Start (Chrome) | 1.3.0 |
-| CX for Discord (BetterDiscord) | 2.2.0 |
 
 **Start here:** download `CX-Hub-Windows.zip`, put `CX-Hub.exe` into `C:\CX` and run it. Leave other app ZIPs in your Downloads folder – the Hub installs them.
 

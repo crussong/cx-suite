@@ -20,6 +20,10 @@ jobs:
           if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
             gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --notes-file NOTES.md
             gh release upload "$TAG" files/* --repo "$GITHUB_REPOSITORY" --clobber
+            # remove downloads that are no longer in files/
+            for a in $(gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name'); do
+              [ -f "files/$a" ] || gh release delete-asset "$TAG" "$a" --repo "$GITHUB_REPOSITORY" --yes
+            done
           else
             gh release create "$TAG" files/* --repo "$GITHUB_REPOSITORY" --target main \
               --title "CX Suite ${TAG#v}" --notes-file NOTES.md --latest
