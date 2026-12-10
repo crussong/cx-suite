@@ -3,11 +3,11 @@
   "id": "hub",
   "name": "CX Hub",
   "tag": "Launcher & updater",
-  "ver": "1.7.0",
+  "ver": "1.8.0",
   "file": "CX-Hub-Windows.zip",
   "size": "0.3 MB",
   "hub": true,
-  "text": "Lives in the system tray, launches every app, installs downloads and updates in one click.",
+  "text": "Lives in the system tray, launches every app, installs missing apps and updates in one click.",
   "chips": []
  },
  {

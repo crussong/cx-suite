@@ -1,7 +1,7 @@
 {
   "id": "hub",
-  "tagline": "Launcher and one-click updater for all CX apps",
-  "intro": "CX Hub sits next to the clock in the taskbar and keeps all CX apps in one small panel: click a tile to start an app or bring it to the front. When you download a new CX ZIP, the hub spots it in your Downloads folder and installs it with one click, keeping the previous version just in case.",
+  "tagline": "Launcher, installer and one-click updater for all CX apps",
+  "intro": "CX Hub sits next to the clock in the taskbar and keeps all CX apps in one small panel: click a tile to start an app or bring it to the front, or click a grey tile to download and install an app you don't have yet. When you download a new CX ZIP, the hub spots it in your Downloads folder and installs it with one click, keeping the previous version just in case.",
   "screenshots": [
     {
       "file": "shot-1.webp",
@@ -33,10 +33,15 @@
     {
       "icon": "eye",
       "title": "See what's running",
-      "text": "A green dot and “running” mark the apps that are open right now. New CX-*.exe files in C:\\CX show up on their own."
+      "text": "A green dot and “running” mark the apps that are open right now. Don’t want to see apps you haven’t installed? Hide them with one switch."
     },
     {
       "icon": "download",
+      "title": "Install apps from the hub",
+      "text": "Apps you don’t have yet appear greyed out. Click one and the hub downloads it from the latest release and installs it – or install all missing apps at once. It only goes online when you click."
+    },
+    {
+      "icon": "search",
       "title": "Finds updates in Downloads",
       "text": "Download a CX ZIP as usual: the hub notices it, shows a notification and puts an Install button at the top of the panel."
     },
@@ -58,7 +63,7 @@
     {
       "icon": "link",
       "title": "Connects apps to Windows",
-      "text": "Registers the cx- links used by the dashboard, “Open with” for CX View and CX Video, and .cxboard files, without any .reg files."
+      "text": "Registers “Open with” for CX View and CX Video, .cxboard files and the cx- app links, without any .reg files."
     },
     {
       "icon": "keyboard",
@@ -91,7 +96,7 @@
     ],
     [
       "Size",
-      "About 0.4 MB, one exe, nothing to install"
+      "About 0.5 MB, one exe, nothing to install"
     ],
     [
       "Location",
