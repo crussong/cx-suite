@@ -11,106 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#0f1115; --panel:#16191f; --panel2:#1d2128; --line:#2a2f38; --line2:#3a404b;
-  --ink:#eef0f3; --muted:#9098a6; --dim:#5a616d; --accent:#ff5a3c; --accent2:#ff7055; --violet:#7b5cc4;
-  --r:18px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;margin:0}
-.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
-.label{display:inline-block;font:600 11px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:7px 10px;border:1px solid var(--line);border-radius:999px;background:var(--panel)}
-
-/* top */
-nav{position:sticky;top:0;z-index:10;background:rgba(15,17,21,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;gap:14px;height:62px}
-nav .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 18px "Space Grotesk",sans-serif}
-nav .brand img{width:30px;height:30px;border-radius:8px}
-nav .links{margin-left:auto;display:flex;gap:4px}
-nav .links a{text-decoration:none;color:var(--muted);font-weight:500;font-size:14px;padding:8px 12px;border-radius:10px}
-nav .links a:hover{color:var(--ink);background:var(--panel2)}
-
-/* hero */
-.hero{padding:88px 0 64px;position:relative;overflow:hidden}
-.hero:before{content:"";position:absolute;inset:-40% -10% auto auto;width:720px;height:720px;background:radial-gradient(closest-side,rgba(255,90,60,.16),transparent);pointer-events:none}
-.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center;position:relative}
-.hero h1{font-size:clamp(44px,7vw,82px);line-height:.98;margin:18px 0 20px}
-.hero h1 em{font-style:normal;color:var(--accent)}
-.hero p.lead{font-size:19px;color:#c9ced6;max-width:560px;margin:0 0 30px}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:15px;padding:13px 20px;border-radius:12px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);transition:background .15s,transform .15s,border-color .15s}
-.btn:hover{border-color:var(--line2);background:#262b34;transform:translateY(-1px)}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:#1a0b07}
-.btn.primary:hover{background:var(--accent2);border-color:var(--accent2)}
-.btn svg{width:18px;height:18px;flex:none}
-.hero .meta{margin-top:18px;color:var(--dim);font-size:13px}
-.hero .logo{justify-self:center;width:min(320px,70vw);aspect-ratio:1;border-radius:72px;box-shadow:0 40px 120px -20px rgba(255,90,60,.40),0 0 0 1px rgba(255,255,255,.06)}
-.dock{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
-.dock img{width:44px;height:44px;border-radius:11px;transition:transform .15s}
-.dock img:hover{transform:translateY(-3px) scale(1.06)}
-
-/* sections */
-section{padding:72px 0;border-top:1px solid var(--line)}
-.head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:34px;flex-wrap:wrap}
-.head h2{font-size:clamp(30px,4vw,42px);margin-top:12px}
-.head p{color:var(--muted);max-width:460px;margin:0}
-
-/* hub card */
-.hubcard{display:grid;grid-template-columns:auto 1fr auto;gap:26px;align-items:center;padding:28px;border-radius:24px;background:linear-gradient(135deg,rgba(255,90,60,.12),rgba(123,92,196,.10));border:1px solid rgba(255,90,60,.35)}
-.hubcard img{width:92px;height:92px;border-radius:22px}
-.hubcard h3{font-size:26px}
-.hubcard p{margin:6px 0 0;color:#c9ced6}
-
-/* app grid */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
-.card{position:relative;display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:var(--r);background:var(--panel);border:1px solid var(--line);transition:border-color .15s,transform .15s}
-.card:hover{border-color:var(--line2);transform:translateY(-2px)}
-.card .top{display:flex;gap:14px;align-items:center}
-.card .top img{width:56px;height:56px;border-radius:14px;flex:none}
-.card h3{font-size:21px}
-.card .tag{color:var(--muted);font-size:13px;font-weight:500}
-.card p{margin:0;color:#c9ced6;font-size:15px;flex:1}
-.card ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
-.card li{font-size:12px;font-weight:500;color:var(--muted);background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:3px 9px}
-.card .foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:4px}
-.card .ver{font:500 12px "JetBrains Mono",ui-monospace,monospace;color:var(--dim)}
-.card .btn{padding:9px 14px;font-size:14px}
-.badge{position:absolute;top:18px;right:18px;font:700 10px/1 Inter;letter-spacing:.12em;text-transform:uppercase;color:#1a0b07;background:var(--accent);padding:6px 8px;border-radius:7px}
-
-/* steps */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
-.step{padding:24px;border-radius:var(--r);background:var(--panel);border:1px solid var(--line)}
-.step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--accent);color:#1a0b07;font:700 16px "Space Grotesk";margin-bottom:14px}
-.step h3{font-size:19px;margin-bottom:6px}
-.step p{margin:0;color:#c9ced6;font-size:15px}
-code,kbd{font:500 13px "JetBrains Mono",ui-monospace,monospace;background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:1px 6px}
-
-/* faq */
-details{border:1px solid var(--line);border-radius:14px;background:var(--panel);margin-bottom:10px}
-summary{cursor:pointer;list-style:none;padding:18px 22px;font-weight:600;display:flex;justify-content:space-between;gap:16px}
-summary::-webkit-details-marker{display:none}
-summary:after{content:"+";color:var(--accent);font:600 20px/1 "Space Grotesk"}
-details[open] summary:after{content:"–"}
-details .a{padding:0 22px 20px;color:#c9ced6}
-details .a p{margin:0 0 10px}
-
-footer{border-top:1px solid var(--line);padding:36px 0 48px;color:var(--dim);font-size:13px}
-footer .wrap{display:flex;gap:18px;justify-content:space-between;flex-wrap:wrap}
-
-@media (max-width:860px){
-  .hero{padding:56px 0 40px}
-  .hero .wrap{grid-template-columns:1fr}
-  .hero .logo{display:none}
-  .hubcard{grid-template-columns:1fr;text-align:left}
-  .steps{grid-template-columns:1fr}
-  nav .links a:not(.keep){display:none}
-}
-@media (max-width:420px){ .wrap{padding:0 16px} .grid{grid-template-columns:1fr} }
-</style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 
@@ -150,7 +51,7 @@ footer .wrap{display:flex;gap:18px;justify-content:space-between;flex-wrap:wrap}
       <h3>CX Hub</h3>
       <p>Lives in the system tray. Launches every app (<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>C</kbd>), spots new downloads and installs updates in one click, links the apps with Windows (“Open with”) and keeps the previous version as a backup.</p>
     </div>
-    <a class="btn primary" data-dl="CX-Hub-Windows.zip" href="#">Download · <span data-size="CX-Hub-Windows.zip"></span></a>
+    <div class="acts"><a class="btn ghost" id="hubmore" href="apps/hub/" hidden>Details</a><a class="btn primary" data-dl="CX-Hub-Windows.zip" href="#">Download · <span data-size="CX-Hub-Windows.zip"></span></a></div>
   </div>
   <div style="height:16px"></div>
   <div class="grid" id="grid"></div>
@@ -181,7 +82,7 @@ footer .wrap{display:flex;gap:18px;justify-content:space-between;flex-wrap:wrap}
   <details><summary>How do I remove an app?</summary><div class="a">
     <p>Delete its exe from <code>C:\CX</code>. The “Open with” entries are removed by the <code>…-unregister.reg</code> file in its ZIP.</p></div></details>
   <details><summary>Licenses</summary><div class="a">
-    <p>CX Video nutzt <a href="https://mpv.io">libmpv</a> aus dem mpv-Projekt (GPL/LGPL, source code: <a href="https://github.com/mpv-player/mpv">github.com/mpv-player/mpv</a>; Windows-Build von <a href="https://github.com/shinchiro/mpv-winbuild-cmake">shinchiro/mpv-winbuild-cmake</a>). Fonts: Inter and Space Grotesk (SIL Open Font License).</p></div></details>
+    <p>CX Video uses <a href="https://mpv.io">libmpv</a> from the mpv project (GPL/LGPL, source code: <a href="https://github.com/mpv-player/mpv">github.com/mpv-player/mpv</a>; Windows build by <a href="https://github.com/shinchiro/mpv-winbuild-cmake">shinchiro/mpv-winbuild-cmake</a>). Fonts: Inter and Space Grotesk (SIL Open Font License).</p></div></details>
 </div></section>
 
 <footer><div class="wrap">
@@ -192,50 +93,168 @@ footer .wrap{display:flex;gap:18px;justify-content:space-between;flex-wrap:wrap}
 <script>
 // Downloads come from the newest GitHub release of this repository.
 const REL = "https://github.com/crussong/cx-suite/releases/latest/download/";
-const SIZES = {"CX-Hub-Windows.zip":"0.2 MB","CX-Video-Windows.zip":"47 MB","CX-View-Windows.zip":"0.2 MB","CX-Board-Windows.zip":"30 MB",
-  "CX-Shots-Windows.zip":"30 MB","CX-Note-Windows.zip":"30 MB","CX-Player-Windows.zip":"30 MB","CX-Meta-Windows.zip":"30 MB",
-  "CX-Canvas-Windows.zip":"30 MB","CX-Convert-Windows.zip":"32 MB"};
+// @apps-begin (generated by tools/build_pages.py from apps/apps.json)
+const SIZES = {"CX-Hub-Windows.zip": "0.2 MB", "CX-Video-Windows.zip": "47 MB", "CX-View-Windows.zip": "0.2 MB", "CX-Board-Windows.zip": "30 MB", "CX-Shots-Windows.zip": "30 MB", "CX-Note-Windows.zip": "30 MB", "CX-Player-Windows.zip": "30 MB", "CX-Meta-Windows.zip": "30 MB", "CX-Canvas-Windows.zip": "30 MB", "CX-Convert-Windows.zip": "32 MB"};
+const HUB_PAGE = false;
 const APPS = [
-  {id:"video", name:"CX Video", tag:"Video player", ver:"1.1.0", file:"CX-Video-Windows.zip", isNew:true,
-   text:"Plays practically everything: MKV, HEVC, AV1, HDR, styled ASS subtitles. Whole folder as playlist, resumes where you left off.",
-   chips:["libmpv","Hardware decoding","Chapters","Tracks"]},
-  {id:"view", name:"CX View", tag:"Image viewer", ver:"1.3.0", file:"CX-View-Windows.zip",
-   text:"Opens images instantly. Browses in the same order as your Explorer window, copies straight into Discord.",
-   chips:["0.4 MB","HEIC · WebP · AVIF","GIF","Slideshow"]},
-  {id:"board", name:"CX Board", tag:"Whiteboard", ver:"1.1.0", file:"CX-Board-Windows.zip", isNew:true,
-   text:"An endless canvas for ideas: sticky notes, shapes, arrows, mind maps, pen, templates and presenting in frames.",
-   chips:["Mind maps","Templates","PNG/SVG export",".cxboard"]},
-  {id:"shots", name:"CX Shots", tag:"Photo mode gallery", ver:"1.1.0", file:"CX-Shots-Windows.zip",
-   text:"Game screenshots sorted by game, with covers. Crop, rename and send straight to Discord.",
-   chips:["Steam · NVIDIA · Xbox","Crop","Discord webhook"]},
-  {id:"note", name:"CX Note", tag:"Notes & posts", ver:"1.2.0", file:"CX-Note-Windows.zip",
-   text:"Notepad with BBCode and templates for mod releases, changelogs and announcements, with export for Discord.",
-   chips:["BBCode","Templates","Discord markdown"]},
-  {id:"player", name:"CX Player", tag:"Music", ver:"1.5.0", file:"CX-Player-Windows.zip",
-   text:"A lean music player with drag-and-drop playlist, cover art and keyboard control.",
-   chips:["MP3 · FLAC · M4A","Playlist","Media keys"]},
-  {id:"meta", name:"CX Meta", tag:"Music tags", ver:"1.5.0", file:"CX-Meta-Windows.zip",
-   text:"Edit title, artist, album and cover – for many files at once, too.",
-   chips:["ID3","FLAC · OGG · M4A","Batch"]},
-  {id:"canvas", name:"CX Canvas", tag:"PSD viewer", ver:"1.3.0", file:"CX-Canvas-Windows.zip",
-   text:"Open Photoshop files without Photoshop: browse layers, toggle them, export.",
-   chips:["PSD","Layers","PNG export"]},
-  {id:"convert", name:"CX Convert", tag:"Image converter", ver:"1.1.0", file:"CX-Convert-Windows.zip",
-   text:"Convert, resize and batch-save images, with a preview first.",
-   chips:["WebP · AVIF · JPG · PNG","Resize","Batch"]},
+ {
+  "id": "video",
+  "name": "CX Video",
+  "tag": "Video player",
+  "ver": "1.1.0",
+  "file": "CX-Video-Windows.zip",
+  "size": "47 MB",
+  "text": "Plays practically everything: MKV, HEVC, AV1, HDR, styled ASS subtitles. Whole folder as playlist, resumes where you left off.",
+  "chips": [
+   "libmpv",
+   "Hardware decoding",
+   "Chapters",
+   "Tracks"
+  ],
+  "isNew": true,
+  "page": false
+ },
+ {
+  "id": "view",
+  "name": "CX View",
+  "tag": "Image viewer",
+  "ver": "1.3.0",
+  "file": "CX-View-Windows.zip",
+  "size": "0.2 MB",
+  "text": "Opens images instantly. Browses in the same order as your Explorer window, copies straight into Discord.",
+  "chips": [
+   "0.4 MB",
+   "HEIC · WebP · AVIF",
+   "GIF",
+   "Slideshow"
+  ],
+  "page": false
+ },
+ {
+  "id": "board",
+  "name": "CX Board",
+  "tag": "Whiteboard",
+  "ver": "1.1.0",
+  "file": "CX-Board-Windows.zip",
+  "size": "30 MB",
+  "text": "An endless canvas for ideas: sticky notes, shapes, arrows, mind maps, pen, templates and presenting in frames.",
+  "chips": [
+   "Mind maps",
+   "Templates",
+   "PNG/SVG export",
+   ".cxboard"
+  ],
+  "isNew": true,
+  "page": false
+ },
+ {
+  "id": "shots",
+  "name": "CX Shots",
+  "tag": "Photo mode gallery",
+  "ver": "1.1.0",
+  "file": "CX-Shots-Windows.zip",
+  "size": "30 MB",
+  "text": "Game screenshots sorted by game, with covers. Crop, rename and send straight to Discord.",
+  "chips": [
+   "Steam · NVIDIA · Xbox",
+   "Crop",
+   "Discord webhook"
+  ],
+  "page": false
+ },
+ {
+  "id": "note",
+  "name": "CX Note",
+  "tag": "Notes & posts",
+  "ver": "1.2.0",
+  "file": "CX-Note-Windows.zip",
+  "size": "30 MB",
+  "text": "Notepad with BBCode and templates for mod releases, changelogs and announcements, with export for Discord.",
+  "chips": [
+   "BBCode",
+   "Templates",
+   "Discord markdown"
+  ],
+  "page": false
+ },
+ {
+  "id": "player",
+  "name": "CX Player",
+  "tag": "Music",
+  "ver": "1.5.0",
+  "file": "CX-Player-Windows.zip",
+  "size": "30 MB",
+  "text": "A lean music player with drag-and-drop playlist, cover art and keyboard control.",
+  "chips": [
+   "MP3 · FLAC · M4A",
+   "Playlist",
+   "Media keys"
+  ],
+  "page": false
+ },
+ {
+  "id": "meta",
+  "name": "CX Meta",
+  "tag": "Music tags",
+  "ver": "1.5.0",
+  "file": "CX-Meta-Windows.zip",
+  "size": "30 MB",
+  "text": "Edit title, artist, album and cover – for many files at once, too.",
+  "chips": [
+   "ID3",
+   "FLAC · OGG · M4A",
+   "Batch"
+  ],
+  "page": false
+ },
+ {
+  "id": "canvas",
+  "name": "CX Canvas",
+  "tag": "PSD viewer",
+  "ver": "1.3.0",
+  "file": "CX-Canvas-Windows.zip",
+  "size": "30 MB",
+  "text": "Open Photoshop files without Photoshop: browse layers, toggle them, export.",
+  "chips": [
+   "PSD",
+   "Layers",
+   "PNG export"
+  ],
+  "page": false
+ },
+ {
+  "id": "convert",
+  "name": "CX Convert",
+  "tag": "Image converter",
+  "ver": "1.1.0",
+  "file": "CX-Convert-Windows.zip",
+  "size": "32 MB",
+  "text": "Convert, resize and batch-save images, with a preview first.",
+  "chips": [
+   "WebP · AVIF · JPG · PNG",
+   "Resize",
+   "Batch"
+  ],
+  "page": false
+ }
 ];
+// @apps-end
 const dl = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>';
 const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function card(a){
+  const page = a.page ? `apps/${a.id}/` : "";
+  const title = page ? `<a class="stretch" href="${page}">${esc(a.name)}</a>` : esc(a.name);
   return `<article class="card">${a.isNew?'<span class="badge">New</span>':''}
-    <div class="top"><img src="${a.icon||"assets/icons/"+a.id+".png"}" alt=""><div><h3>${esc(a.name)}</h3><div class="tag">${esc(a.tag)}</div></div></div>
+    <div class="top"><img src="${a.icon||"assets/icons/"+a.id+".png"}" alt=""><div><h3>${title}</h3><div class="tag">${esc(a.tag)}</div></div></div>
     <p>${esc(a.text)}</p>
     <ul>${a.chips.map(c=>`<li>${esc(c)}</li>`).join("")}</ul>
-    <div class="foot"><span class="ver">v${a.ver} · ${SIZES[a.file]||""}</span><a class="btn" href="${REL+a.file}">${dl}Download</a></div>
+    <div class="foot"><span class="ver">v${a.ver} · ${SIZES[a.file]||""}</span><span class="acts">${page?`<a class="btn ghost" href="${page}">Details</a>`:""}<a class="btn" href="${REL+a.file}">${dl}Download</a></span></div>
   </article>`;
 }
 document.getElementById("grid").innerHTML = APPS.map(card).join("");
-document.getElementById("dock").innerHTML = ["hub",...APPS.map(a=>a.id)].map(id=>`<a href="#apps"><img src="assets/icons/${id}.png" alt="${id}"></a>`).join("");
+const pageOf = id => id==="hub" ? (HUB_PAGE?"apps/hub/":"#apps") : (APPS.find(a=>a.id===id)?.page ? `apps/${id}/` : "#apps");
+document.getElementById("dock").innerHTML = ["hub",...APPS.map(a=>a.id)].map(id=>`<a href="${pageOf(id)}"><img src="assets/icons/${id}.png" alt="${id}"></a>`).join("");
+if (HUB_PAGE) document.getElementById("hubmore").hidden = false;
 document.querySelectorAll("[data-dl]").forEach(a => a.href = REL + a.dataset.dl);
 document.querySelectorAll("[data-size]").forEach(s => s.textContent = SIZES[s.dataset.size] || "");
 </script>

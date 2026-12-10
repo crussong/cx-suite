@@ -1,0 +1,144 @@
+[
+ {
+  "id": "hub",
+  "name": "CX Hub",
+  "tag": "Launcher & updater",
+  "ver": "1.4.0",
+  "file": "CX-Hub-Windows.zip",
+  "size": "0.2 MB",
+  "hub": true,
+  "text": "Lives in the system tray, launches every app, installs downloads and updates in one click.",
+  "chips": []
+ },
+ {
+  "id": "video",
+  "name": "CX Video",
+  "tag": "Video player",
+  "ver": "1.1.0",
+  "file": "CX-Video-Windows.zip",
+  "size": "47 MB",
+  "text": "Plays practically everything: MKV, HEVC, AV1, HDR, styled ASS subtitles. Whole folder as playlist, resumes where you left off.",
+  "chips": [
+   "libmpv",
+   "Hardware decoding",
+   "Chapters",
+   "Tracks"
+  ],
+  "isNew": true
+ },
+ {
+  "id": "view",
+  "name": "CX View",
+  "tag": "Image viewer",
+  "ver": "1.3.0",
+  "file": "CX-View-Windows.zip",
+  "size": "0.2 MB",
+  "text": "Opens images instantly. Browses in the same order as your Explorer window, copies straight into Discord.",
+  "chips": [
+   "0.4 MB",
+   "HEIC · WebP · AVIF",
+   "GIF",
+   "Slideshow"
+  ]
+ },
+ {
+  "id": "board",
+  "name": "CX Board",
+  "tag": "Whiteboard",
+  "ver": "1.1.0",
+  "file": "CX-Board-Windows.zip",
+  "size": "30 MB",
+  "text": "An endless canvas for ideas: sticky notes, shapes, arrows, mind maps, pen, templates and presenting in frames.",
+  "chips": [
+   "Mind maps",
+   "Templates",
+   "PNG/SVG export",
+   ".cxboard"
+  ],
+  "isNew": true
+ },
+ {
+  "id": "shots",
+  "name": "CX Shots",
+  "tag": "Photo mode gallery",
+  "ver": "1.1.0",
+  "file": "CX-Shots-Windows.zip",
+  "size": "30 MB",
+  "text": "Game screenshots sorted by game, with covers. Crop, rename and send straight to Discord.",
+  "chips": [
+   "Steam · NVIDIA · Xbox",
+   "Crop",
+   "Discord webhook"
+  ]
+ },
+ {
+  "id": "note",
+  "name": "CX Note",
+  "tag": "Notes & posts",
+  "ver": "1.2.0",
+  "file": "CX-Note-Windows.zip",
+  "size": "30 MB",
+  "text": "Notepad with BBCode and templates for mod releases, changelogs and announcements, with export for Discord.",
+  "chips": [
+   "BBCode",
+   "Templates",
+   "Discord markdown"
+  ]
+ },
+ {
+  "id": "player",
+  "name": "CX Player",
+  "tag": "Music",
+  "ver": "1.5.0",
+  "file": "CX-Player-Windows.zip",
+  "size": "30 MB",
+  "text": "A lean music player with drag-and-drop playlist, cover art and keyboard control.",
+  "chips": [
+   "MP3 · FLAC · M4A",
+   "Playlist",
+   "Media keys"
+  ]
+ },
+ {
+  "id": "meta",
+  "name": "CX Meta",
+  "tag": "Music tags",
+  "ver": "1.5.0",
+  "file": "CX-Meta-Windows.zip",
+  "size": "30 MB",
+  "text": "Edit title, artist, album and cover – for many files at once, too.",
+  "chips": [
+   "ID3",
+   "FLAC · OGG · M4A",
+   "Batch"
+  ]
+ },
+ {
+  "id": "canvas",
+  "name": "CX Canvas",
+  "tag": "PSD viewer",
+  "ver": "1.3.0",
+  "file": "CX-Canvas-Windows.zip",
+  "size": "30 MB",
+  "text": "Open Photoshop files without Photoshop: browse layers, toggle them, export.",
+  "chips": [
+   "PSD",
+   "Layers",
+   "PNG export"
+  ]
+ },
+ {
+  "id": "convert",
+  "name": "CX Convert",
+  "tag": "Image converter",
+  "ver": "1.1.0",
+  "file": "CX-Convert-Windows.zip",
+  "size": "32 MB",
+  "text": "Convert, resize and batch-save images, with a preview first.",
+  "chips": [
+   "WebP · AVIF · JPG · PNG",
+   "Resize",
+   "Batch"
+  ]
+ }
+]
