@@ -35,6 +35,6 @@
     ["Formats", "MP3, FLAC, M4A (AAC), OGG Vorbis, Opus, WAV"],
     ["Requirements", "Windows 10 or 11 (64-bit) with the WebView2 Runtime (usually already installed)"],
     ["Size", "About 35 MB, a single .exe (30 MB zip)"],
-    ["Data", "Volume, shuffle and repeat in %LocalAppData%\\CX Player; every start begins with an empty playlist"]
+    ["Data", "Volume, shuffle, repeat and theme in %LocalAppData%\\CX Player; every start begins with an empty playlist"]
   ]
 }
