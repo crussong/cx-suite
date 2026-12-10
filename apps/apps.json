@@ -3,7 +3,7 @@
   "id": "hub",
   "name": "CX Hub",
   "tag": "Launcher & updater",
-  "ver": "1.6.0",
+  "ver": "1.7.0",
   "file": "CX-Hub-Windows.zip",
   "size": "0.3 MB",
   "hub": true,
@@ -32,7 +32,6 @@
   "ver": "1.0.0",
   "file": "CX-Clip-Windows.zip",
   "size": "37 MB",
-  "isNew": true,
   "text": "Record your screen, a window or a region with sound – or save the last 30 seconds with one hotkey. Trim clips and turn them into GIFs.",
   "chips": [
    "Instant replay",
@@ -55,6 +54,22 @@
    "Playtime",
    "Covers",
    "Shots & clips"
+  ]
+ },
+ {
+  "id": "overlay",
+  "name": "CX Overlay",
+  "tag": "Performance overlay",
+  "ver": "1.0.0",
+  "file": "CX-Overlay-Windows.zip",
+  "size": "36 MB",
+  "isNew": true,
+  "text": "A small, clean in-game display of FPS, frame times, CPU and GPU load, GPU temperature, VRAM, RAM and the clock. No injection, toggled with one hotkey.",
+  "chips": [
+   "FPS & 1 % low",
+   "GPU temp",
+   "3 layouts",
+   "No injection"
   ]
  },
  {
