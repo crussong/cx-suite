@@ -1,12 +1,13 @@
-**New: CX Clip.** Record your screen, a window or a region with system sound and microphone – or keep an instant replay running and save the last 15 seconds to 5 minutes with one hotkey (default Ctrl+Shift+F10). Clips are sorted by game in `Videos\CX Clip`, and you can trim them or turn them into GIFs. Uses your graphics card's H.264 encoder.
+**New: CX Games.** All your installed games from Steam, Epic, GOG, Ubisoft Connect, the EA app and Xbox/Game Pass in one library – plus any game you add yourself. Playtime per game (counted while CX Games runs, it can stay in the tray; Steam playtime is imported), covers, a 30-day chart, and your CX Shots screenshots and CX Clip clips for each game. Missing Steam covers can be loaded from Steam (switch off in the settings).
 
-CX Clip 1.0.0 is brand new. If something doesn't work, please send the log from `%LOCALAPPDATA%\CX Clip\log.txt`.
+CX Games 1.0.0 is brand new. If something doesn't work, please send the log from `%LOCALAPPDATA%\CX Games\log.txt`.
 
 | App | Version | What's new |
 |---|---|---|
-| CX Hub | 1.5.0 | Knows CX Clip |
+| CX Hub | 1.6.0 | Knows CX Games |
 | CX Video | 1.1.1 | – |
-| CX Clip | 1.0.0 | New |
+| CX Clip | 1.0.0 | – |
+| CX Games | 1.0.0 | New |
 | CX View | 1.3.2 | – |
 | CX Board | 1.1.2 | – |
 | CX Shots | 1.1.1 | – |
