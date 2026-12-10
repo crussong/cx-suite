@@ -1,0 +1,44 @@
+{
+  "id": "meta",
+  "tagline": "Edit music tags and covers, one song or hundreds",
+  "intro": "CX Meta edits the tags of your music files: title, artist, album, track numbers, genre, lyrics, cover and more. Select one song or many at once, fix a whole album in a few clicks and save straight into the files. Handy for anyone who keeps their own music collection tidy.",
+  "screenshots": [
+    {"file": "shot-1.webp", "caption": "A folder of music loaded, one song open in the editor, unsaved changes marked", "mock": false},
+    {"file": "shot-2.webp", "caption": "Five songs selected: shared values are shown, the rest stays as it is", "mock": false},
+    {"file": "shot-3.webp", "caption": "Tags from file names, with a live preview", "mock": false},
+    {"file": "shot-4.webp", "caption": "Rename files from their tags", "mock": false},
+    {"file": "shot-5.webp", "caption": "Properties: file, audio, tags, cover and stored fields", "mock": false}
+  ],
+  "features": [
+    {"icon": "tag", "title": "All the usual tags", "text": "Title, artist, album, album artist, track, disc, year, genre, composer, BPM, comment and lyrics."},
+    {"icon": "image", "title": "Covers", "text": "Add a cover by clicking, dragging an image in or pasting with Ctrl+V; size and format are shown."},
+    {"icon": "layers", "title": "Many songs at once", "text": "Select several songs and type once: the new value goes to all of them, fields you leave alone stay as they are."},
+    {"icon": "wand", "title": "Tags from file names", "text": "Describe how the file names are built, like %artist% - %title%, and check the preview before applying."},
+    {"icon": "edit", "title": "Rename and number", "text": "Rename files from their tags with a pattern, and number tracks in list order."},
+    {"icon": "copy", "title": "Copy and paste tags", "text": "Copy, cut and paste tags between songs, with undo and redo for every change."},
+    {"icon": "list", "title": "Track list export", "text": "Copy or save the list of songs as text or CSV, and choose which columns the table shows."},
+    {"icon": "folder", "title": "Folders and search", "text": "Load a whole folder with subfolders, search the list and play a quick preview of a song."},
+    {"icon": "shield", "title": "Music stays untouched", "text": "Saving only rewrites the tags, in the form each format expects; the audio itself is not changed."}
+  ],
+  "shortcuts": [
+    ["Ctrl+S", "Save changes"],
+    ["Ctrl+Z", "Undo"],
+    ["Ctrl+Y", "Redo"],
+    ["Ctrl+A", "Select all songs"],
+    ["Ctrl+C", "Copy tags"],
+    ["Ctrl+X", "Cut tags"],
+    ["Ctrl+V", "Paste tags or a cover image"],
+    ["F2", "Rename the file"],
+    ["Alt+Enter", "Properties"],
+    ["Del", "Remove from the list"],
+    ["↑ / ↓", "Select the previous / next song"],
+    ["Space", "Play / pause the preview"]
+  ],
+  "details": [
+    ["Formats", "MP3, FLAC, M4A (AAC and ALAC), OGG Vorbis, Opus, WAV, AIFF"],
+    ["Tags written", "MP3: ID3v2.3 · FLAC, OGG, Opus: Vorbis comments · M4A: iTunes tags · WAV: ID3 + RIFF INFO · AIFF: ID3"],
+    ["Requirements", "Windows 10 or 11 (64-bit) with the WebView2 Runtime (usually already installed)"],
+    ["Size", "About 36 MB, a single .exe (30 MB zip)"],
+    ["Data", "Writes only to your music files; settings stay in %LocalAppData%\\CX Meta"]
+  ]
+}

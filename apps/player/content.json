@@ -1,0 +1,40 @@
+{
+  "id": "player",
+  "tagline": "A small, calm music player for your own files",
+  "intro": "CX Player plays the music files on your PC: MP3, FLAC, M4A, OGG Vorbis, Opus and WAV. It is one window with a big cover, the controls you need and a playlist you fill by dropping files or picking a folder. No library to build, no account, no internet needed.",
+  "screenshots": [
+    {"file": "shot-1.webp", "caption": "Now playing, with the playlist open next to the cover", "mock": false},
+    {"file": "shot-2.webp", "caption": "Right-click a song: play next, show in folder, move or remove", "mock": false},
+    {"file": "shot-3.webp", "caption": "Open folder: browse your music and play or add a whole folder", "mock": false},
+    {"file": "shot-4.webp", "caption": "Playlist hidden, shuffle and repeat one on, volume by scrolling the cover", "mock": false}
+  ],
+  "features": [
+    {"icon": "music", "title": "Plays common formats", "text": "MP3, FLAC, M4A (AAC), OGG Vorbis, Opus and WAV, with cover, title, artist, album and the audio quality shown."},
+    {"icon": "upload", "title": "Drop music in", "text": "Drop files on the cover to play them right away, or on the open playlist to add them at the end."},
+    {"icon": "folder", "title": "Whole folders", "text": "Open a folder, including its subfolders, and play it or add it to the playlist."},
+    {"icon": "list", "title": "Simple playlist", "text": "Drag songs to reorder them; right-click to play next, move to top or bottom, show in folder or remove."},
+    {"icon": "refresh", "title": "Shuffle and repeat", "text": "Shuffle, repeat all or repeat one song. CX Player remembers volume, shuffle and repeat."},
+    {"icon": "mouse", "title": "Cover as a button", "text": "Click the cover to play or pause, scroll on it to change the volume (with Shift in 1% steps)."},
+    {"icon": "keyboard", "title": "Media keys", "text": "Works with the media keys on your keyboard and the Windows media overlay, plus single-key shortcuts."},
+    {"icon": "maximize", "title": "Fits any window size", "text": "Wide windows show the playlist next to the cover; in a narrow window it becomes a drawer you pull up."},
+    {"icon": "play", "title": "One window only", "text": "Double-clicking a music file in Explorer plays it in the CX Player that is already open."}
+  ],
+  "shortcuts": [
+    ["Space", "Play / pause"],
+    ["N", "Next song"],
+    ["P", "Previous song"],
+    ["← / →", "Skip 5 seconds (Shift: 30 seconds)"],
+    ["↑ / ↓", "Volume"],
+    ["M", "Mute"],
+    ["S", "Shuffle"],
+    ["R", "Repeat (off / all / one)"],
+    ["L", "Show or hide the playlist"],
+    ["Del", "Remove the selected song from the playlist"]
+  ],
+  "details": [
+    ["Formats", "MP3, FLAC, M4A (AAC), OGG Vorbis, Opus, WAV"],
+    ["Requirements", "Windows 10 or 11 (64-bit) with the WebView2 Runtime (usually already installed)"],
+    ["Size", "About 35 MB, a single .exe (30 MB zip)"],
+    ["Data", "Volume, shuffle and repeat in %LocalAppData%\\CX Player; every start begins with an empty playlist"]
+  ]
+}
