@@ -1,0 +1,96 @@
+{
+  "id": "games",
+  "tagline": "All your games from every launcher in one calm library",
+  "intro": "CX Games gathers the games from Steam, Epic, GOG, Ubisoft Connect, the EA app and Xbox / Game Pass, plus anything you add yourself, into one quiet library with covers, playtime and a Play button. Double-click and the right launcher starts the game. Each game also shows your screenshots from CX Shots and clips from CX Clip, with no account and no store in the way.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "The library: Continue playing on top, then every game with its cover, source and playtime",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "A game's page: playtime, sessions, the last 30 days, and its screenshots and clips",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Recently played: every session by day, with the game that is running right now",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Statistics: total playtime, most played games, time per launcher and the last 30 days",
+      "mock": false
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Settings: tray and playtime options, which launchers to scan, and cover downloads",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "grid",
+      "title": "Every launcher, one library",
+      "text": "Finds installed games from Steam (all library folders), Epic, GOG, Ubisoft Connect, the EA app and Xbox / Microsoft Store. Each source can be switched off."
+    },
+    {
+      "icon": "play",
+      "title": "Starts through the real launcher",
+      "text": "Play hands the game to its own launcher, so updates, cloud saves and copy protection work as usual. While a game runs, it is marked in the library."
+    },
+    {
+      "icon": "clock",
+      "title": "Playtime and sessions",
+      "text": "Counts playtime and sessions itself while CX Games runs, also quietly in the tray. For Steam games it also imports Steam's own playtime and shows the higher value."
+    },
+    {
+      "icon": "image",
+      "title": "Covers from your disk",
+      "text": "Steam covers, hero images and logos come from Steam's local image cache. Missing Steam covers can be downloaded, and any game can get your own cover picture."
+    },
+    {
+      "icon": "film",
+      "title": "Your screenshots and clips",
+      "text": "Each game's page shows its screenshots from CX Shots and clips from CX Clip, and you can link any other folder to a game."
+    },
+    {
+      "icon": "sliders",
+      "title": "Recently played and statistics",
+      "text": "A day-by-day list of sessions, a 30-day chart per game, your most played games and the time spent per launcher."
+    },
+    {
+      "icon": "folder",
+      "title": "Add anything else",
+      "text": "Add an .exe, shortcut or .url with + or by dropping it onto the window. For extra folders CX Games suggests a matching exe per subfolder."
+    },
+    {
+      "icon": "search",
+      "title": "Fast to find and sort",
+      "text": "Instant search, favorites, hidden games, grid or list view with adjustable cover size, sorted by last played, name, playtime, size or date added."
+    },
+    {
+      "icon": "shield",
+      "title": "Local and private",
+      "text": "No account, nothing sent about you. The only internet access is the optional cover download from Steam, and CX Games never deletes game files."
+    }
+  ],
+  "shortcuts": [
+    ["← → ↑ ↓", "Move around the library"],
+    ["Enter", "Open the game's page"],
+    ["Ctrl+Enter / P", "Play"],
+    ["/ or Ctrl+F", "Search"],
+    ["Esc", "Back / clear the search"],
+    ["Home / End", "First / last game"],
+    ["F5", "Rescan all sources"]
+  ],
+  "details": [
+    ["Launchers", "Steam, Epic Games Launcher, GOG Galaxy / GOG, Ubisoft Connect, EA app, Xbox app / Microsoft Store (PC Game Pass), plus any .exe, .lnk or .url"],
+    ["Playtime", "Measured every 5 seconds while CX Games runs (it can stay in the tray and start with Windows); Steam playtime is imported"],
+    ["Requirements", "Windows 10 version 2004 or newer (64-bit) or Windows 11, WebView2 Runtime"],
+    ["Size", "Single .exe, about 41 MB"],
+    ["Data", "Library, playtime, settings and cached covers in %LOCALAPPDATA%\\CX Games; screenshots and clips are only read from Pictures\\CX Shots and the CX Clip folder"],
+    ["Privacy", "Works offline, no account; the only network access is the optional download of missing Steam covers from Steam, which can be switched off"]
+  ]
+}
