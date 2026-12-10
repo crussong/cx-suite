@@ -1,0 +1,147 @@
+{
+  "id": "clip",
+  "tagline": "Screen recording with instant replay, no account",
+  "intro": "CX Clip records your screen, a window or a region as MP4 and keeps the last seconds ready in a replay buffer: when something worth keeping happens, press one key and exactly that moment is saved. No account, no internet needed. Clips land in your Videos folder, sorted by game, where you can trim them or turn them into GIFs.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Capture: replay buffer on for the last 30 s, system sound on, hardware encoding",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "The library: every clip grouped by game, with thumbnails and lengths",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Trimming a clip in the editor with in and out points set",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Exporting the selection as an animated GIF",
+      "mock": false
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Settings: quality, frame rate, replay length and global hotkeys",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "refresh",
+      "title": "Instant replay",
+      "text": "A buffer on disk always holds the last 15 s to 5 min. One hotkey saves exactly that moment as an MP4, even after it happened."
+    },
+    {
+      "icon": "monitor",
+      "title": "Screen, window or region",
+      "text": "Record a whole screen, a single window or a region you draw. The replay buffer follows the screen your fullscreen game runs on."
+    },
+    {
+      "icon": "music",
+      "title": "System sound and microphone",
+      "text": "Records what you hear and, if you like, your microphone, mixed into one AAC stereo track, with level meters for both."
+    },
+    {
+      "icon": "zap",
+      "title": "Hardware encoding",
+      "text": "Uses the H.264 encoder of your NVIDIA, AMD or Intel graphics card for smooth 60 fps, with the Windows software encoder as fallback. The status line tells you which one runs."
+    },
+    {
+      "icon": "keyboard",
+      "title": "Hotkeys that work in games",
+      "text": "Ctrl+Shift+F9 starts and stops recording, Ctrl+Shift+F10 saves the replay, anywhere and from the tray. Both can be changed, and NVIDIA and Game Bar keys are left alone."
+    },
+    {
+      "icon": "folder",
+      "title": "Library sorted by game",
+      "text": "Clips are saved in Videos\\CX Clip with one folder per game or program. Filter, search, play, rename, copy or move them to the Recycle Bin."
+    },
+    {
+      "icon": "crop",
+      "title": "Frame-accurate trimming",
+      "text": "Set in and out points with the mouse or I and O, step frame by frame, and save a trimmed copy: lossless and fast, or an exact re-encoded cut."
+    },
+    {
+      "icon": "image",
+      "title": "GIF export",
+      "text": "Turn up to 20 s of a clip into an animated GIF at 480, 640 or 800 px and 10 to 20 fps, with a palette per frame."
+    },
+    {
+      "icon": "cloud-off",
+      "title": "Offline, no account",
+      "text": "No sign-in and no internet. Runs quietly in the notification area and can start with Windows with the replay buffer already on."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Ctrl+Shift+F9",
+      "Start / stop recording (global)"
+    ],
+    [
+      "Ctrl+Shift+F10",
+      "Save replay (global)"
+    ],
+    [
+      "Space",
+      "Play / pause in the editor"
+    ],
+    [
+      "← / →",
+      "One frame back / forward"
+    ],
+    [
+      "Shift+← / →",
+      "One second back / forward"
+    ],
+    [
+      "I",
+      "Set in point"
+    ],
+    [
+      "O",
+      "Set out point"
+    ],
+    [
+      "Home / End",
+      "Jump to in / out point"
+    ],
+    [
+      "F2",
+      "Rename clip"
+    ],
+    [
+      "Del",
+      "Delete clip (to the Recycle Bin)"
+    ],
+    [
+      "Esc",
+      "Back to the library"
+    ]
+  ],
+  "details": [
+    [
+      "Formats",
+      "MP4 (H.264 video, AAC sound) at up to 60 fps; animated GIF export"
+    ],
+    [
+      "Requirements",
+      "Windows 10 version 2004 or newer (64-bit) or Windows 11, WebView2 Runtime; an H.264-capable graphics card recommended"
+    ],
+    [
+      "Size",
+      "Single .exe, about 43 MB"
+    ],
+    [
+      "Data",
+      "Clips in Videos\\CX Clip (one folder per game, changeable); settings, log, thumbnails and the replay buffer in %LOCALAPPDATA%\\CX Clip"
+    ],
+    [
+      "Privacy",
+      "Works fully offline, no account; the recording bar and the \"Replay saved\" notice never show up in your clips"
+    ]
+  ]
+}

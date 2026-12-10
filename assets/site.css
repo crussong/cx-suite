@@ -103,3 +103,6 @@ footer .wrap{display:flex;gap:18px;justify-content:space-between;flex-wrap:wrap}
 .acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .btn.ghost{background:transparent}
 [hidden]{display:none!important}
+.card .foot{flex-wrap:wrap;row-gap:10px}
+.card .ver{white-space:nowrap}
+.card .acts{flex-wrap:nowrap}

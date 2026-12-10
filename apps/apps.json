@@ -3,7 +3,7 @@
   "id": "hub",
   "name": "CX Hub",
   "tag": "Launcher & updater",
-  "ver": "1.4.2",
+  "ver": "1.5.0",
   "file": "CX-Hub-Windows.zip",
   "size": "0.3 MB",
   "hub": true,
@@ -23,8 +23,23 @@
    "Hardware decoding",
    "Chapters",
    "Tracks"
-  ],
-  "isNew": true
+  ]
+ },
+ {
+  "id": "clip",
+  "name": "CX Clip",
+  "tag": "Screen recorder",
+  "ver": "1.0.0",
+  "file": "CX-Clip-Windows.zip",
+  "size": "37 MB",
+  "isNew": true,
+  "text": "Record your screen, a window or a region with sound – or save the last 30 seconds with one hotkey. Trim clips and turn them into GIFs.",
+  "chips": [
+   "Instant replay",
+   "Hardware H.264",
+   "Trim",
+   "GIF export"
+  ]
  },
  {
   "id": "view",
@@ -54,8 +69,7 @@
    "Templates",
    "PNG/SVG export",
    ".cxboard"
-  ],
-  "isNew": true
+  ]
  },
  {
   "id": "shots",
