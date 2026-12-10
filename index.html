@@ -187,13 +187,13 @@ footer .wrap{display:flex;gap:18px;justify-content:space-between;flex-wrap:wrap}
   <details><summary>Where does my data go?</summary><div class="a">
     <p>Only on your PC: settings in <code>%LOCALAPPDATA%</code>, boards in <code>Documents\CX Board</code>, screenshots in <code>Pictures\CX Shots</code> and <code>Pictures\CX Video</code>. No account, no cloud, no telemetry.</p></div></details>
   <details><summary>How do I remove an app?</summary><div class="a">
-    <p>Delete its exe from <code>C:\CX</code>. The “Open with” entries are removed by the <code>…-trennen.reg</code> file in its ZIP.</p></div></details>
+    <p>Delete its exe from <code>C:\CX</code>. The “Open with” entries are removed by the <code>…-unregister.reg</code> file in its ZIP.</p></div></details>
   <details><summary>Licenses</summary><div class="a">
     <p>CX Video nutzt <a href="https://mpv.io">libmpv</a> aus dem mpv-Projekt (GPL/LGPL, source code: <a href="https://github.com/mpv-player/mpv">github.com/mpv-player/mpv</a>; Windows-Build von <a href="https://github.com/shinchiro/mpv-winbuild-cmake">shinchiro/mpv-winbuild-cmake</a>). Fonts: Inter and Space Grotesk (SIL Open Font License).</p></div></details>
 </div></section>
 
 <footer><div class="wrap">
-  <span>CX Suite · built for my own desktop, shared with everyone.</span>
+  <span>CX Suite · German &amp; English · built for my own desktop, shared with everyone.</span>
   <span><a href="https://github.com/crussong/cx-suite/releases">All releases</a></span>
 </div></footer>
 
@@ -204,31 +204,31 @@ const SIZES = {"CX-Hub-Windows.zip":"0.2 MB","CX-Video-Windows.zip":"47 MB","CX-
   "CX-Shots-Windows.zip":"30 MB","CX-Note-Windows.zip":"30 MB","CX-Player-Windows.zip":"30 MB","CX-Meta-Windows.zip":"30 MB",
   "CX-Canvas-Windows.zip":"30 MB","CX-Convert-Windows.zip":"32 MB","CX-Start.zip":"0.2 MB","CX-Theme.zip":"20 KB"};
 const APPS = [
-  {id:"video", name:"CX Video", tag:"Video player", ver:"1.0.0", file:"CX-Video-Windows.zip", isNew:true,
+  {id:"video", name:"CX Video", tag:"Video player", ver:"1.1.0", file:"CX-Video-Windows.zip", isNew:true,
    text:"Plays practically everything: MKV, HEVC, AV1, HDR, styled ASS subtitles. Whole folder as playlist, resumes where you left off.",
    chips:["libmpv","Hardware decoding","Chapters","Tracks"]},
-  {id:"view", name:"CX View", tag:"Image viewer", ver:"1.2.0", file:"CX-View-Windows.zip",
+  {id:"view", name:"CX View", tag:"Image viewer", ver:"1.3.0", file:"CX-View-Windows.zip",
    text:"Opens images instantly. Browses in the same order as your Explorer window, copies straight into Discord.",
    chips:["0.4 MB","HEIC · WebP · AVIF","GIF","Slideshow"]},
-  {id:"board", name:"CX Board", tag:"Whiteboard", ver:"1.0.0", file:"CX-Board-Windows.zip", isNew:true,
+  {id:"board", name:"CX Board", tag:"Whiteboard", ver:"1.1.0", file:"CX-Board-Windows.zip", isNew:true,
    text:"An endless canvas for ideas: sticky notes, shapes, arrows, mind maps, pen, templates and presenting in frames.",
    chips:["Mind maps","Templates","PNG/SVG export",".cxboard"]},
-  {id:"shots", name:"CX Shots", tag:"Photo mode gallery", ver:"1.0.0", file:"CX-Shots-Windows.zip",
+  {id:"shots", name:"CX Shots", tag:"Photo mode gallery", ver:"1.1.0", file:"CX-Shots-Windows.zip",
    text:"Game screenshots sorted by game, with covers. Crop, rename and send straight to Discord.",
    chips:["Steam · NVIDIA · Xbox","Crop","Discord webhook"]},
-  {id:"note", name:"CX Note", tag:"Notes & posts", ver:"1.1.0", file:"CX-Note-Windows.zip",
+  {id:"note", name:"CX Note", tag:"Notes & posts", ver:"1.2.0", file:"CX-Note-Windows.zip",
    text:"Notepad with BBCode and templates for mod releases, changelogs and announcements, with export for Discord.",
    chips:["BBCode","Templates","Discord markdown"]},
-  {id:"player", name:"CX Player", tag:"Music", ver:"1.4.0", file:"CX-Player-Windows.zip",
+  {id:"player", name:"CX Player", tag:"Music", ver:"1.5.0", file:"CX-Player-Windows.zip",
    text:"A lean music player with drag-and-drop playlist, cover art and keyboard control.",
    chips:["MP3 · FLAC · M4A","Playlist","Media keys"]},
-  {id:"meta", name:"CX Meta", tag:"Music tags", ver:"1.4.0", file:"CX-Meta-Windows.zip",
+  {id:"meta", name:"CX Meta", tag:"Music tags", ver:"1.5.0", file:"CX-Meta-Windows.zip",
    text:"Edit title, artist, album and cover – for many files at once, too.",
    chips:["ID3","FLAC · OGG · M4A","Batch"]},
-  {id:"canvas", name:"CX Canvas", tag:"PSD viewer", ver:"1.2.0", file:"CX-Canvas-Windows.zip",
+  {id:"canvas", name:"CX Canvas", tag:"PSD viewer", ver:"1.3.0", file:"CX-Canvas-Windows.zip",
    text:"Open Photoshop files without Photoshop: browse layers, toggle them, export.",
    chips:["PSD","Layers","PNG export"]},
-  {id:"convert", name:"CX Convert", tag:"Image converter", ver:"1.0.0", file:"CX-Convert-Windows.zip",
+  {id:"convert", name:"CX Convert", tag:"Image converter", ver:"1.1.0", file:"CX-Convert-Windows.zip",
    text:"Convert, resize and batch-save images, with a preview first.",
    chips:["WebP · AVIF · JPG · PNG","Resize","Batch"]},
 ];
