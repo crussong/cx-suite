@@ -1,6 +1,6 @@
 {
   "id": "player",
-  "tagline": "A small, calm music player for your own files",
+  "tagline": "A calm music player for your own files",
   "intro": "CX Player plays the music files on your PC: MP3, FLAC, M4A, OGG Vorbis, Opus and WAV. It is one window with a big cover, the controls you need and a playlist you fill by dropping files or picking a folder. No library to build, no account, no internet needed.",
   "screenshots": [
     {"file": "shot-1.webp", "caption": "Now playing, with the playlist open next to the cover", "mock": false},
