@@ -1,6 +1,6 @@
 # CX Suite
 
-Small, fast Windows apps in one consistent style: CX Hub, CX Video, CX View, CX Board, CX Shots, CX Note, CX Player, CX Meta, CX Canvas, CX Convert – plus CX Start (Chrome extension) and the CX theme for BetterDiscord.
+Small, fast Windows apps in one consistent style: CX Hub, CX Video, CX View, CX Board, CX Shots, CX Note, CX Player, CX Meta, CX Canvas, CX Convert.
 
 **Website:** https://crussong.github.io/cx-suite/
 **Downloads:** [Releases](https://github.com/crussong/cx-suite/releases/latest)
