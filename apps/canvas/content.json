@@ -1,0 +1,33 @@
+{
+  "id": "canvas",
+  "tagline": "Look inside PSD files without opening Photoshop",
+  "intro": "CX Canvas shows what's in a Photoshop file in a second: the full preview, every layer, the texts and fonts and the colours. It's for anyone who receives PSDs but doesn't want to start Photoshop just to check a font, copy a headline or grab a layer as PNG.",
+  "screenshots": [
+    {"file": "shot-1.webp", "caption": "A PSD at a glance: preview, file facts, layer count, colours and fonts", "mock": false},
+    {"file": "shot-2.webp", "caption": "Layer panel with groups, hidden layers, blend modes and effects of the selected layer", "mock": false},
+    {"file": "shot-3.webp", "caption": "Several PSDs open as a gallery with previews and sizes", "mock": false},
+    {"file": "shot-4.webp", "caption": "Every text layer in one list, to copy or save as TXT", "mock": false},
+    {"file": "shot-5.webp", "caption": "Browse folders on your PC and open all PSDs in one as a gallery", "mock": false}
+  ],
+  "features": [
+    {"icon": "eye", "title": "Instant preview", "text": "Opens PSD and PSB files and shows the finished image with size, colour mode, bit depth and file size. Click to switch between fit and 100 %."},
+    {"icon": "layers", "title": "All layers", "text": "Groups, text, pixel and adjustment layers in Photoshop order, with opacity, blend mode and effects. Select one to see its size and position, toggle visibility to look underneath."},
+    {"icon": "text", "title": "Texts and fonts", "text": "Lists every font used and every text layer with font, size and colour. Copy single texts, copy all at once or save them as a TXT file."},
+    {"icon": "palette", "title": "Colours", "text": "Collects the colours of text, shapes and colour overlays plus the most common colours in the image. Click a swatch to copy its hex code."},
+    {"icon": "download", "title": "Export as PNG", "text": "Save the whole image, a single layer, or all layers at once into a “<name> - Layers” folder next to the PSD."},
+    {"icon": "grid", "title": "Gallery", "text": "Open several PSDs at once or a whole folder and get a gallery with previews, dimensions and sizes."},
+    {"icon": "folder", "title": "Browse and recent", "text": "Browse folders on your PC right in the app, and reopen files from the list of recently opened PSDs."},
+    {"icon": "link", "title": "Open in Photoshop", "text": "One click hands the file over to Photoshop when you do need to edit it. Without Photoshop it opens in your default program."}
+  ],
+  "shortcuts": [
+    ["Enter / Space", "Select the focused layer"],
+    ["Esc", "Close dialog"]
+  ],
+  "details": [
+    ["Formats", "PSD and PSB (Photoshop large documents)"],
+    ["Exports", "PNG (image, single layers, all layers), TXT (all text)"],
+    ["Requirements", "Windows 10 or 11 (64-bit) with the WebView2 Runtime"],
+    ["Download", "About 30 MB (ZIP), a single EXE, no installation"],
+    ["Data", "Exports are saved next to the PSD; the Recent list lives in %LOCALAPPDATA%\\CX Canvas"]
+  ]
+}

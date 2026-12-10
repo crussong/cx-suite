@@ -1,0 +1,44 @@
+{
+  "id": "note",
+  "tagline": "A Notepad-style editor with BBCode and live preview",
+  "intro": "CX Note is a simple text editor for Windows that also speaks BBCode. Write forum posts, mod releases or changelogs on the left and see the finished post on the right as you type. It opens and saves plain text files without touching their encoding or line endings, so it works for everyday notes too.",
+  "screenshots": [
+    {"file": "shot-1.webp", "caption": "Split view: BBCode with highlighting on the left, the rendered post on the right", "mock": false},
+    {"file": "shot-2.webp", "caption": "Ready-made templates for mod releases, changelogs, announcements and bug reports", "mock": false},
+    {"file": "shot-3.webp", "caption": "Fill in a template form and watch the finished post build itself", "mock": false},
+    {"file": "shot-4.webp", "caption": "Export: copy formatted, as BBCode, for Discord, as HTML or without tags", "mock": false},
+    {"file": "shot-5.webp", "caption": "Find and replace with match count", "mock": false}
+  ],
+  "features": [
+    {"icon": "eye", "title": "Live BBCode preview", "text": "Text, split or preview view. Tags are colour-highlighted in the editor and rendered next to it as you type, and unclosed tags are flagged in the status bar."},
+    {"icon": "edit", "title": "Formatting toolbar", "text": "Bold, italic, colours, sizes, links, images, YouTube, quotes, code, spoilers, lists, alignment and tables with one click or Ctrl+B / I / U / K."},
+    {"icon": "list", "title": "Post templates", "text": "Fill in a form for a mod release, update, announcement, bug report or photo mode post and get a finished post. Save your own tabs as templates with placeholders."},
+    {"icon": "share", "title": "Export anywhere", "text": "Copy formatted for Word or email, as BBCode, in Discord format, as HTML or as plain text, or save an HTML file."},
+    {"icon": "copy", "title": "Tabs", "text": "Several notes side by side. Files opened from Explorer land as new tabs in the already open window."},
+    {"icon": "text", "title": "Keeps your encoding", "text": "Reads and writes UTF-8, UTF-8 with BOM, ANSI (Windows-1252) and UTF-16, with CRLF or LF line endings. Switch both from the status bar."},
+    {"icon": "search", "title": "Find and replace", "text": "Search with match count, optional case matching, replace one or all."},
+    {"icon": "refresh", "title": "Nothing gets lost", "text": "Unsaved notes are back the next time you start the app. Turn it off and CX Note asks before closing instead."},
+    {"icon": "sliders", "title": "Comfortable editing", "text": "Zoom, word wrap and a monospace or regular font, all remembered between sessions."}
+  ],
+  "shortcuts": [
+    ["Ctrl+N", "New tab"],
+    ["Ctrl+O", "Open"],
+    ["Ctrl+S", "Save (Ctrl+Shift+S: Save as)"],
+    ["Ctrl+W", "Close tab"],
+    ["Ctrl+Tab", "Next tab"],
+    ["Ctrl+Shift+N", "New from template"],
+    ["Ctrl+F / Ctrl+H", "Find / replace"],
+    ["F3", "Find next"],
+    ["Ctrl+B / I / U", "Bold, italic, underline"],
+    ["Ctrl+K", "Insert link"],
+    ["Ctrl+E", "Switch view: text, split, preview"],
+    ["F1", "BBCode help"]
+  ],
+  "details": [
+    ["Opens", "TXT, BBCode, MD, LOG, INI, NFO, CSV, JSON and other text files"],
+    ["Encodings", "UTF-8, UTF-8 with BOM, ANSI (Windows-1252), UTF-16 LE/BE"],
+    ["Requirements", "Windows 10 or 11 (64-bit) with the WebView2 Runtime"],
+    ["Download", "About 30 MB (ZIP), a single EXE, no installation"],
+    ["Data", "Settings and unsaved notes in %LOCALAPPDATA%\\CX Note"]
+  ]
+}

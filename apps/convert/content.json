@@ -1,0 +1,36 @@
+{
+  "id": "convert",
+  "tagline": "Convert and resize images, one or a hundred at a time",
+  "intro": "CX Convert turns images into other formats and sizes. Drop in photos, screenshots or icons, pick a format, and compare the original with the result before you save. Everything happens on your PC, no internet needed, and your originals are never overwritten.",
+  "screenshots": [
+    {"file": "shot-1.webp", "caption": "A batch of photos ready for WebP, with the before/after slider and the new file size", "mock": false},
+    {"file": "shot-2.webp", "caption": "Done: every image converted into a “Converted” subfolder, 16 MB down to 300 KB", "mock": false},
+    {"file": "shot-3.webp", "caption": "Exact size with crop, fit or stretch, plus quick size presets", "mock": false},
+    {"file": "shot-4.webp", "caption": "ICO with several icon sizes in one file, transparency kept", "mock": false},
+    {"file": "shot-5.webp", "caption": "Open a whole folder of images at once", "mock": false}
+  ],
+  "features": [
+    {"icon": "image", "title": "Reads almost anything", "text": "JPEG, PNG, WebP, AVIF, HEIC from iPhones, GIF, BMP, TIFF, ICO, SVG and even Photoshop PSD files."},
+    {"icon": "refresh", "title": "Nine output formats", "text": "JPG, PNG, WebP, AVIF, GIF, BMP, TIFF, ICO and PDF, each with a short note on what it is good for."},
+    {"icon": "eye", "title": "Before and after", "text": "Drag the slider across the preview to compare the original with the result, and see the new size and how much you save before converting."},
+    {"icon": "crop", "title": "Resize your way", "text": "By percent, fit within a box, fixed width or height, or an exact size with crop, fit or stretch. Presets from 4K down to 256 px, and small images are not enlarged."},
+    {"icon": "sliders", "title": "Quality and background", "text": "Set the quality for JPG, WebP, AVIF and PDF, keep transparency or fill it with a colour, choose 16 to 256 colours for GIF."},
+    {"icon": "layers", "title": "Batch at once", "text": "Add single images, drag them into the window or open a whole folder, then convert them all with one click."},
+    {"icon": "folder", "title": "Saves where you want", "text": "Next to the original, in a “Converted” subfolder or in a folder of your choice, with an optional suffix for the file name."},
+    {"icon": "shield", "title": "Safe and private", "text": "Originals are never overwritten, an existing name gets “(2)”. Camera and location metadata is removed, and nothing leaves your PC."},
+    {"icon": "grid", "title": "Icons made easy", "text": "ICO files hold several sizes from 16 to 256 pixels in one file, for Windows icons and favicons."}
+  ],
+  "shortcuts": [
+    ["↑ / ↓", "Select previous / next image"],
+    ["Del", "Remove image from the list"],
+    ["← / →", "Move the compare slider (when focused)"],
+    ["Esc", "Close menu or dialog"]
+  ],
+  "details": [
+    ["Reads", "JPEG, PNG, WebP, AVIF, HEIC, GIF, BMP, TIFF, ICO, SVG, PSD"],
+    ["Writes", "JPEG, PNG, WebP, AVIF, GIF, BMP, TIFF, ICO, PDF"],
+    ["Requirements", "Windows 10 or 11 (64-bit) with the WebView2 Runtime, works offline"],
+    ["Download", "About 32 MB (ZIP), a single EXE, no installation"],
+    ["Data", "Converted files go next to the original, into “Converted” or a folder you pick; settings in %LOCALAPPDATA%\\CX Convert"]
+  ]
+}
