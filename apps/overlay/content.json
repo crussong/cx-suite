@@ -1,0 +1,91 @@
+{
+  "id": "overlay",
+  "tagline": "FPS, CPU and GPU in a small panel above your games",
+  "intro": "CX Overlay puts a small see-through panel in a corner of the screen while you play: frame rate, frame time, CPU and GPU load, GPU temperature, memory and the time. It is a separate window that clicks pass through, not something hooked into the game, so it is safe with anti-cheat. Choose one of three layouts, decide exactly what each one shows, and set it all up in a settings window with a live preview.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "The Standard layout in the top-left corner: FPS, frame time, CPU, GPU with temperature, RAM, time and the frame-time graph",
+      "mock": true
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Two of the three layouts side by side: the one-line Compact layout and the Detailed panel, with the GPU temperature above its warning limit",
+      "mock": true
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Settings: choose and order what each layout shows, with a live preview of the real values",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "FPS without administrator rights: everything else keeps working, and one button restarts CX Overlay as administrator",
+      "mock": false
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "The optional session log: every game session with average FPS, 1 % low and peak GPU temperature, plus a chart per session",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "shield",
+      "title": "No injection, anti-cheat safe",
+      "text": "The overlay is a separate window that sits above the game and lets mouse clicks through. It injects nothing, reads no game memory and does not hook DirectX or Vulkan."
+    },
+    {
+      "icon": "layers",
+      "title": "Three layouts",
+      "text": "Compact is a single line, Standard a small panel, Detailed adds the game name, 1 % low, per-core bars, clocks, fan, power, VRAM and session time. Ctrl+Shift+F7 switches between them."
+    },
+    {
+      "icon": "zap",
+      "title": "FPS, frame time and 1 % low",
+      "text": "Measured with Windows event tracing, the same source PresentMon uses, plus a graph of the last 5 seconds that shows every stutter. This needs administrator rights, and the app offers a restart as administrator."
+    },
+    {
+      "icon": "monitor",
+      "title": "CPU and GPU without extra drivers",
+      "text": "CPU load, per-core load and clock come from Windows. GPU load, temperature, clocks, fan and power come from the same source Task Manager uses (WDDM 2.4 or newer). There is no CPU temperature, because that would need a kernel driver, which CX Overlay deliberately does not install."
+    },
+    {
+      "icon": "eye",
+      "title": "Shows up over your games",
+      "text": "By default it appears over fullscreen and borderless games, programs on your own list and games from CX Games, and stays away from programs you exclude. You can also show it over every window."
+    },
+    {
+      "icon": "sliders",
+      "title": "Your values, your look",
+      "text": "Pick and order the values for each layout, then set the corner, distance, screen, size, font size, background opacity, text shadow or outline and colours. Values past your warning limits switch to the warning colour."
+    },
+    {
+      "icon": "image",
+      "title": "Hidden in captures",
+      "text": "By default the overlay does not appear in screenshots and recordings, including CX Clip, while you still see it. This can be turned off in the settings."
+    },
+    {
+      "icon": "list",
+      "title": "Optional session log",
+      "text": "Writes one CSV line per second for each game session (FPS, frame time, CPU, GPU, GPU temperature) and lists your sessions with average FPS, 1 % low and a chart."
+    },
+    {
+      "icon": "keyboard",
+      "title": "Global hotkeys and tray",
+      "text": "Ctrl+Shift+F8 shows or hides the overlay anywhere, also in games. Both hotkeys can be changed, and CX Overlay waits quietly in the notification area."
+    }
+  ],
+  "shortcuts": [
+    ["Ctrl+Shift+F8", "Show / hide the overlay (global)"],
+    ["Ctrl+Shift+F7", "Next layout: Compact, Standard, Detailed (global)"]
+  ],
+  "details": [
+    ["Shows", "FPS, frame time, 1 % low, frame-time graph, CPU load (total and per core) and clock, GPU load, temperature, clocks, fan and power, VRAM, RAM, time, session time, game name"],
+    ["Games", "Windowed, borderless and most fullscreen games; in exclusive fullscreen Windows may hide the overlay, so borderless is recommended"],
+    ["Requirements", "Windows 10 version 2004 or newer (64-bit) or Windows 11; WebView2 Runtime for the settings window; a WDDM 2.4 or newer graphics driver for GPU temperature, clocks and fan; administrator rights for FPS"],
+    ["Size", "Single .exe, about 40 MB"],
+    ["Data", "Settings, log and session list in %LOCALAPPDATA%\\CX Overlay; session logs (only when switched on) as CSV files in Documents\\CX Overlay"],
+    ["Privacy", "Works offline, no account; reads values from Windows and the graphics driver only, never from the game"]
+  ]
+}
