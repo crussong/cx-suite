@@ -1,0 +1,142 @@
+{
+  "id": "view",
+  "tagline": "A fast, native image viewer for Windows",
+  "intro": "CX View opens pictures instantly and lets you flick through a whole folder in the same order as your Explorer window. It is a tiny native program without a browser engine, with everything in one slim bar at the bottom: browse, zoom, rotate, info, copy and delete.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "A photo fitted to the window, with the bar and the big arrow for the next image",
+      "mock": true
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Zoomed to 100 %, with a tooltip that shows the shortcut",
+      "mock": true
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "The info panel: format, size in pixels, megapixels, file size and date",
+      "mock": true
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "A transparent PNG on the checkerboard, just copied to the clipboard",
+      "mock": true
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Full screen slideshow; the bar comes back when you move the mouse",
+      "mock": true
+    }
+  ],
+  "features": [
+    {
+      "icon": "zap",
+      "title": "Opens instantly",
+      "text": "A 0.3 MB native app that decodes with Windows' own imaging components and draws on the graphics card. The next and previous images are preloaded, so browsing has no wait."
+    },
+    {
+      "icon": "folder",
+      "title": "Explorer's order",
+      "text": "Browses the folder by name, date or size, just as your open Explorer window sorts it. Otherwise by name or date, as you choose."
+    },
+    {
+      "icon": "search",
+      "title": "Zoom where you point",
+      "text": "The mouse wheel zooms to the mouse position, 0 fits, 1 shows 100 %, and you drag to pan. The middle mouse button toggles."
+    },
+    {
+      "icon": "eye",
+      "title": "Info at a glance",
+      "text": "Press I for name, format, pixel size, megapixels, file size and date. Transparent images sit on a checkerboard, animated GIFs play."
+    },
+    {
+      "icon": "play",
+      "title": "Full screen and slideshow",
+      "text": "Double-click for full screen with a bar that hides itself; F5 starts a slideshow. Rotate the view with R and L."
+    },
+    {
+      "icon": "copy",
+      "title": "Copy for anywhere",
+      "text": "Ctrl+C copies the picture as an image for Discord, Paint & co. and as a file for Explorer. Ctrl+Shift+C copies the path."
+    },
+    {
+      "icon": "image",
+      "title": "Many formats",
+      "text": "JPG, PNG, GIF, BMP, TIFF, ICO, JPEG XR and DDS out of the box; WebP, HEIC and AVIF with the free Store extensions. Photos turn upright from EXIF."
+    },
+    {
+      "icon": "monitor",
+      "title": "Handy extras",
+      "text": "Set a picture as desktop background, show it in Explorer, or move it to the Recycle Bin with Del. A new image opens in the window that is already open."
+    }
+  ],
+  "shortcuts": [
+    [
+      "← →",
+      "Previous / next image"
+    ],
+    [
+      "Home / End",
+      "First / last image"
+    ],
+    [
+      "Mouse wheel",
+      "Zoom at the mouse position"
+    ],
+    [
+      "0 / 1",
+      "Fit / 100 %"
+    ],
+    [
+      "R / L",
+      "Rotate right / left"
+    ],
+    [
+      "F",
+      "Full screen (Esc exits)"
+    ],
+    [
+      "F5",
+      "Slideshow"
+    ],
+    [
+      "I",
+      "Info"
+    ],
+    [
+      "Ctrl+C",
+      "Copy image"
+    ],
+    [
+      "Ctrl+Shift+C",
+      "Copy path"
+    ],
+    [
+      "E",
+      "Show in folder"
+    ],
+    [
+      "Del",
+      "Move to Recycle Bin"
+    ]
+  ],
+  "details": [
+    [
+      "Formats",
+      "JPG, PNG, GIF (animated), BMP, TIFF, ICO, JPEG XR, DDS; WebP, HEIC, AVIF with the Microsoft Store extensions"
+    ],
+    [
+      "Requirements",
+      "Windows 10 or 11"
+    ],
+    [
+      "Size",
+      "About 0.4 MB, one exe, no installation"
+    ],
+    [
+      "Data",
+      "Window position and sort order in the registry (HKCU\\Software\\CX\\CX View)"
+    ]
+  ]
+}

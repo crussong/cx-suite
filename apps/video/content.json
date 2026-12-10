@@ -1,0 +1,151 @@
+{
+  "id": "video",
+  "tagline": "Plays practically any video, powered by mpv",
+  "intro": "CX Video is a calm, dark video player built on libmpv, the engine of the mpv player. It plays almost any file with hardware decoding, brings the whole folder along as a playlist and remembers where you stopped, so it is made for series nights as much as for a quick clip.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Playing an episode: the timeline shows chapters and the time under the mouse",
+      "mock": true
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "The playlist panel with the whole season from the folder",
+      "mock": true
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Start screen with recently opened files",
+      "mock": true
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Music and other audio-only files get their own view",
+      "mock": true
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Right-click menu with subtitle tracks, delay and size",
+      "mock": true
+    }
+  ],
+  "features": [
+    {
+      "icon": "film",
+      "title": "Plays practically everything",
+      "text": "MKV, MP4, AVI, MOV, WebM, TS, HEVC, AV1, 10-bit and HDR, decoded on the graphics card by libmpv."
+    },
+    {
+      "icon": "subtitles",
+      "title": "Subtitles and tracks",
+      "text": "SRT, ASS with effects and PGS from Blu-rays. Switch audio and subtitle tracks, shift them in time, or drag a subtitle file into the window."
+    },
+    {
+      "icon": "list",
+      "title": "The folder is the playlist",
+      "text": "Opening a file brings the whole folder in Explorer's order, with 1, 2 … 10 sorted right. At the end the next file starts; shuffle and repeat are one click away."
+    },
+    {
+      "icon": "clock",
+      "title": "Continues where you stopped",
+      "text": "CX Video remembers the position, audio and subtitle track of each file and picks up there next time."
+    },
+    {
+      "icon": "sliders",
+      "title": "A clear timeline",
+      "text": "Hover to see the time and chapter, click or drag to jump, scroll to skip 5 seconds. Chapters show as small gaps in the line."
+    },
+    {
+      "icon": "music",
+      "title": "Music too",
+      "text": "MP3, FLAC, M4A, Opus, WAV and more play in an audio view with title, artist and album."
+    },
+    {
+      "icon": "image",
+      "title": "Screenshots",
+      "text": "S saves the current frame with subtitles, Shift+S without, as PNG in Pictures\\CX Video."
+    },
+    {
+      "icon": "link",
+      "title": "Links and streams",
+      "text": "Paste a direct video link with Ctrl+V. With yt-dlp in C:\\CX, YouTube and similar sites work too."
+    },
+    {
+      "icon": "maximize",
+      "title": "Made for watching",
+      "text": "Full screen hides the bar and pointer after 2 seconds. Speed, A-B loop, frame stepping and always on top are on the keyboard."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Space",
+      "Play / pause"
+    ],
+    [
+      "← →",
+      "Seek 5 s (Shift 1 s, Ctrl 60 s)"
+    ],
+    [
+      "↑ ↓",
+      "Volume"
+    ],
+    [
+      "M",
+      "Mute"
+    ],
+    [
+      "F",
+      "Full screen (Esc exits)"
+    ],
+    [
+      "N / P",
+      "Next / previous file"
+    ],
+    [
+      "V",
+      "Cycle subtitles"
+    ],
+    [
+      "B",
+      "Cycle audio track"
+    ],
+    [
+      "[ ]",
+      "Slower / faster"
+    ],
+    [
+      "S",
+      "Screenshot"
+    ],
+    [
+      "Ctrl+P",
+      "Playlist"
+    ],
+    [
+      "F1",
+      "All shortcuts"
+    ]
+  ],
+  "details": [
+    [
+      "Formats",
+      "MKV, MP4, AVI, MOV, WebM, TS, M2TS, WMV and more; MP3, FLAC, M4A, AAC, Opus, WAV; M3U playlists"
+    ],
+    [
+      "Requirements",
+      "Windows 10 or 11; CX-Video.exe and libmpv-2.dll side by side"
+    ],
+    [
+      "Size",
+      "0.5 MB app plus the 120 MB libmpv playback engine"
+    ],
+    [
+      "Data",
+      "Settings and recent files in the registry (HKCU\\Software\\CX\\CX Video); resume points in %LOCALAPPDATA%\\CX Video\\resume"
+    ],
+    [
+      "License",
+      "libmpv from the mpv project, GPL/LGPL"
+    ]
+  ]
+}
