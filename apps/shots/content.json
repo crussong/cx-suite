@@ -1,0 +1,43 @@
+{
+  "id": "shots",
+  "tagline": "A tidy gallery for your game screenshots",
+  "intro": "CX Shots gathers the screenshots and photo-mode pictures from all your games into one library, sorted by game and by day. It spots Steam, NVIDIA and Xbox Game Bar captures on its own, lets you crop and polish a shot, and gets it into Discord or onto your desktop in a click. Your pictures stay plain files in your Pictures folder.",
+  "screenshots": [
+    {"file": "shot-1.webp", "caption": "A game's page: cover, stats and every screenshot grouped by day", "mock": false},
+    {"file": "shot-2.webp", "caption": "All your games at a glance, each with its own cover", "mock": false},
+    {"file": "shot-3.webp", "caption": "The viewer with the info panel and quick actions", "mock": false},
+    {"file": "shot-4.webp", "caption": "Importing a folder: pictures are already sorted by game", "mock": false},
+    {"file": "shot-5.webp", "caption": "Cropping to 21:9 with fixed ratios, rotate and flip", "mock": false}
+  ],
+  "features": [
+    {"icon": "sparkles", "title": "Recognises your games", "text": "Drop in a whole folder and CX Shots sorts the pictures by game from Steam, NVIDIA and Xbox Game Bar file and folder names. You just check the suggestion and import."},
+    {"icon": "folder", "title": "Plain files, one folder per game", "text": "Imports are copied to Pictures\\CX Shots\\<game>, so your originals stay where they were and the library is easy to back up or move."},
+    {"icon": "grid", "title": "Games with covers", "text": "Every game gets a cover: your own picture, a portrait crop of a screenshot, or automatically your newest favorite."},
+    {"icon": "eye", "title": "Viewer and slideshow", "text": "Browse with the arrow keys, zoom with the mouse wheel, see resolution, size and date in the info panel, or sit back with a slideshow."},
+    {"icon": "crop", "title": "Crop, rotate, flip", "text": "Crop freely or to 16:9, 21:9, 32:9, 1:1, 9:16 and more, then save in place or as a copy. The original before cropping is kept."},
+    {"icon": "share", "title": "Straight to Discord", "text": "Add a channel webhook once and send pictures with one click; files over 10 MB are shrunk automatically. Or copy the image or the file and paste it anywhere."},
+    {"icon": "download", "title": "Export and wallpaper", "text": "Export one or many pictures as PNG, JPG or WebP, optionally scaled down, or set a shot as your Windows wallpaper."},
+    {"icon": "star", "title": "Favorites, search, sorting", "text": "Mark favorites, search and sort your games and pictures, and select several pictures to move, copy, export or delete them together."}
+  ],
+  "shortcuts": [
+    ["← / →", "Previous / next picture"],
+    ["Space", "Slideshow"],
+    ["F", "Favorite"],
+    ["C", "Crop"],
+    ["Ctrl+C", "Copy image"],
+    ["Ctrl+Shift+C", "Copy file"],
+    ["I", "Info panel"],
+    ["Del", "Delete (to the Recycle Bin)"],
+    ["Ctrl+O", "Import pictures"],
+    ["Ctrl+N", "New game"],
+    ["Ctrl+F", "Search"],
+    ["Ctrl+A", "Select all"]
+  ],
+  "details": [
+    ["Formats", "PNG, JPG, WebP, AVIF, BMP, GIF (HDR .jxr is not supported)"],
+    ["Requirements", "Windows 10 or 11 (WebView2 is built in)"],
+    ["Size", "Single .exe, about 34 MB"],
+    ["Data", "Pictures\\CX Shots: one folder per game, cxshots-library.json and a hidden .cxshots folder for thumbnails and covers"],
+    ["Deleting", "Deleted pictures go to the Recycle Bin"]
+  ]
+}

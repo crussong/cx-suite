@@ -1,0 +1,44 @@
+{
+  "id": "board",
+  "tagline": "An endless whiteboard for notes, ideas and flows",
+  "intro": "CX Board is a whiteboard on your own PC: sticky notes, shapes, arrows, frames, pictures and freehand drawing on an endless canvas. It's made for brainstorming, planning a week, sketching a flow or collecting a moodboard. Everything saves by itself as a plain .cxboard file in your Documents folder.",
+  "screenshots": [
+    {"file": "shot-1.webp", "caption": "A planning board with notes, a mind map, pictures and a schedule", "mock": false},
+    {"file": "shot-2.webp", "caption": "Your boards with live previews, plus templates to start from", "mock": false},
+    {"file": "shot-3.webp", "caption": "A flowchart: the bar above the selection sets shape, colors, font and order", "mock": false},
+    {"file": "shot-4.webp", "caption": "Present mode turns every frame into a slide", "mock": false},
+    {"file": "shot-5.webp", "caption": "Insert a template anywhere on the board", "mock": false}
+  ],
+  "features": [
+    {"icon": "edit", "title": "All the basics", "text": "Sticky notes, text, shapes, arrows, pen, marker, eraser, frames and images, each one key away (N, T, S, L, P, M, E, F, I)."},
+    {"icon": "link", "title": "Arrows that stick", "text": "Drag from the blue dots to connect items; arrows follow when you move things. Pick curved, straight or elbow routes, arrowheads and a label."},
+    {"icon": "sparkles", "title": "Fast mind maps", "text": "Click a blue dot for a new connected note, Tab adds a child and Shift+Enter a sibling, so ideas keep flowing without the mouse."},
+    {"icon": "layers", "title": "Frames and present mode", "text": "Frames group what's inside and move it along. Press F5 and each frame becomes a slide, from top left to bottom right."},
+    {"icon": "grid", "title": "Templates", "text": "Start from Brainstorm, Kanban, Retrospective, Flowchart, Mind map, Weekly plan or Moodboard, or insert one into an existing board."},
+    {"icon": "image", "title": "Pictures and paste", "text": "Drag images in or paste them with Ctrl+V; pasted text turns into notes."},
+    {"icon": "share", "title": "Export", "text": "Export the whole board or a selection as PNG or SVG, copy it as an image, or save a .cxboard file to pass on."},
+    {"icon": "search", "title": "Find, minimap, undo", "text": "Search all text with Ctrl+F, keep an overview with the minimap, zoom to fit or to the selection, and undo freely."},
+    {"icon": "refresh", "title": "Saves by itself", "text": "No save button: every change is written to the board's file in Documents\\CX Board automatically."}
+  ],
+  "shortcuts": [
+    ["V / H", "Select / pan"],
+    ["N", "Sticky note"],
+    ["S / L", "Shape / arrow"],
+    ["F", "Frame"],
+    ["Tab / Shift+Enter", "Mind map: add child / sibling"],
+    ["Ctrl+D", "Duplicate"],
+    ["Ctrl+Z / Ctrl+Y", "Undo / redo"],
+    ["Ctrl+F", "Find"],
+    ["Shift+1 / Shift+2", "Zoom to fit / to selection"],
+    ["Ctrl+L", "Lock"],
+    ["Hold Space", "Drag the view"],
+    ["F5", "Present"]
+  ],
+  "details": [
+    ["Files", ".cxboard (JSON, pictures embedded)"],
+    ["Export", "PNG, SVG, image to clipboard, .cxboard"],
+    ["Requirements", "Windows 10 or 11 (WebView2 is built in)"],
+    ["Size", "Single .exe, about 34 MB"],
+    ["Data", "Documents\\CX Board, one file per board"]
+  ]
+}
