@@ -1,13 +1,16 @@
-**New: CX Games.** All your installed games from Steam, Epic, GOG, Ubisoft Connect, the EA app and Xbox/Game Pass in one library – plus any game you add yourself. Playtime per game (counted while CX Games runs, it can stay in the tray; Steam playtime is imported), covers, a 30-day chart, and your CX Shots screenshots and CX Clip clips for each game. Missing Steam covers can be loaded from Steam (switch off in the settings).
+**New: CX Overlay.** A small, clean in-game display: FPS, frame time and 1 % low, CPU and GPU load, GPU temperature, fan and power, VRAM, RAM and the clock – in three layouts (Compact, Standard, Detailed). Toggle with Ctrl+Shift+F8, switch layouts with Ctrl+Shift+F7. It is a separate click-through window and never injects into games. Hidden in CX Clip recordings and screenshots by default.
 
-CX Games 1.0.0 is brand new. If something doesn't work, please send the log from `%LOCALAPPDATA%\CX Games\log.txt`.
+Good to know: FPS needs administrator rights (Windows event tracing) – the app offers a restart as administrator. CPU temperature is not shown, because reading it would need a kernel driver. Games in true exclusive fullscreen may hide the overlay; borderless works.
+
+CX Overlay 1.0.0 is brand new. If something doesn't work, please send the log from `%LOCALAPPDATA%\CX Overlay\log.txt`.
 
 | App | Version | What's new |
 |---|---|---|
-| CX Hub | 1.6.0 | Knows CX Games |
+| CX Hub | 1.7.0 | Knows CX Overlay |
 | CX Video | 1.1.1 | – |
 | CX Clip | 1.0.0 | – |
-| CX Games | 1.0.0 | New |
+| CX Games | 1.0.0 | – |
+| CX Overlay | 1.0.0 | New |
 | CX View | 1.3.2 | – |
 | CX Board | 1.1.2 | – |
 | CX Shots | 1.1.1 | – |
