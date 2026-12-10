@@ -1,6 +1,6 @@
 .crumbs{padding:26px 0 0;font-size:14px;color:var(--muted)}
 .crumbs a{text-decoration:none;color:var(--muted)} .crumbs a:hover{color:var(--ink)}
-.apphero{padding:26px 0 40px;position:relative}
+.apphero{padding:26px 0 40px;position:relative;overflow:hidden}
 .apphero:before{content:"";position:absolute;inset:-200px -10% auto auto;width:640px;height:640px;background:radial-gradient(closest-side,rgba(255,90,60,.13),transparent);pointer-events:none}
 .apphead{display:grid;grid-template-columns:auto 1fr auto;gap:26px;align-items:center;position:relative}
 .apphead img.icon{width:104px;height:104px;border-radius:26px;box-shadow:0 24px 60px -16px rgba(255,90,60,.35)}
@@ -13,7 +13,7 @@
 .shot img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;background:#0b0d10}
 .shot figcaption{padding:12px 16px;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
 .shot .mock{position:absolute;top:12px;right:12px;font:600 10px/1 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);background:rgba(15,17,21,.82);border:1px solid var(--line2);padding:6px 8px;border-radius:7px}
-.shot.hero{margin-top:34px;box-shadow:0 40px 100px -40px rgba(0,0,0,.8)}
+.shot.lead{margin-top:34px;box-shadow:0 40px 100px -40px rgba(0,0,0,.8)}
 .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .feats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .feat{padding:22px;border-radius:var(--r);background:var(--panel);border:1px solid var(--line)}
@@ -28,7 +28,7 @@
 .rows tr:first-child td{border-top:0}
 .rows td:first-child{color:var(--muted);padding-right:18px;white-space:nowrap;width:1%}
 .rows td:last-child{color:#d5d9df}
-.keys{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap}
+.keys{display:inline-flex;align-items:center;gap:4px;flex-wrap:nowrap;white-space:nowrap}
 .keys .plus{color:var(--dim);font-size:12px}
 .more{display:flex;flex-wrap:wrap;gap:10px}
 .more a{display:flex;align-items:center;gap:10px;text-decoration:none;padding:8px 14px 8px 8px;border-radius:12px;background:var(--panel);border:1px solid var(--line);font-weight:500;font-size:14px;transition:border-color .15s,transform .15s}
