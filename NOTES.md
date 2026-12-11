@@ -1,17 +1,17 @@
-**New: CX Sheet 1.0.0** – a spreadsheet in the CX style.
-- Formulas with more than 150 functions, references across sheets, automatic recalculation
-- Several sheets, frozen rows and columns, smooth scrolling through hundreds of thousands of rows
-- Number formats, borders, merged cells, conditional formatting with colour scales and data bars
-- Sort, filter from the header row, find and replace, fill by dragging
-- Charts: column, bar, line, area, pie, doughnut, scatter
-- Opens and saves Excel files (.xlsx) and CSV; print and PDF with page breaks
-- German function names on a German Windows; restores unsaved workbooks after a crash
+**New: CX Shutdown 1.0.0** – a shutdown timer in the CX style.
+- Shut down, restart, sleep, hibernate, sign out or lock
+- After a countdown or at a clock time (tomorrow if the time has passed today)
+- Time left in the window, the title, on the taskbar button and in the notification area
+- A minute before, the window comes to the front so you can still cancel or add time
+- Keeps the PC awake until then; does nothing if it slept past the time anyway
+- Command line: `--in 30`, `--at 23:00`, `--action restart`, `--cancel`
+- Tiny native app (about 0.4 MB), no runtime needed
 
-**CX Hub 1.11.0** knows CX Sheet and can install it.
+**CX Hub 1.12.0** knows CX Shutdown and can install it.
 
 | App | Version | What's new |
 |---|---|---|
-| CX Hub | 1.11.0 | Knows CX Sheet |
+| CX Hub | 1.12.0 | Knows CX Shutdown |
 | CX Video | 1.1.1 | – |
 | CX Clip | 1.0.0 | – |
 | CX Games | 1.0.1 | – |
@@ -21,7 +21,8 @@
 | CX Shots | 1.1.1 | – |
 | CX Note | 1.3.1 | – |
 | CX Write | 1.0.0 | – |
-| CX Sheet | 1.0.0 | New |
+| CX Sheet | 1.0.0 | – |
+| CX Shutdown | 1.0.0 | New |
 | CX Player | 1.6.1 | – |
 | CX Meta | 1.6.1 | – |
 | CX Canvas | 1.4.1 | – |
