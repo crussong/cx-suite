@@ -159,6 +159,11 @@ def og_meta(title, desc, url, img, lang):
         f'<meta property="og:image:alt" content="{e(title)}">',
         '<meta name="twitter:card" content="summary_large_image">'])
 
+def loc_shot(app_id, f, lang):
+    base, ext = os.path.splitext(f)
+    lf = f"{base}.{lang}{ext}"
+    return lf if os.path.exists(os.path.join(ROOT, "apps", app_id, lf)) else f
+
 def size_txt(size, lang):
     return size.replace(".", ",") if lang == "de" else size
 
@@ -180,6 +185,8 @@ def page(a, c, apps, lang="en"):
     shotdir = "" if lang == "en" else f"{up}apps/{a['id']}/"
     other_href = f"../../de/apps/{a['id']}/" if lang == "en" else f"../../../apps/{a['id']}/"
     shots = c.get("screenshots", [])
+    if lang != "en":  # German screenshots (shot-1.de.webp) where they exist, else the English ones
+        shots = [dict(s, file=loc_shot(a["id"], s["file"], lang)) for s in shots]
     def fig(i, s, cls=""):
         mock = f'<span class="mock" title="{L["mock_t"]}">{L["mock"]}</span>' if s.get("mock") else ""
         return (f'<figure class="shot {cls}" data-i="{i}"><img src="{e(shotdir + s["file"])}" alt="{e(s.get("caption",""))}" loading="{"eager" if i==0 else "lazy"}" width="1440" height="900">'

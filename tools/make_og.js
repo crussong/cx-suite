@@ -44,6 +44,13 @@ function siteCard(lang) {
 <div class="brand"><img src="${url("assets/cx-logo-orange.svg")}">CX Suite<span>crussong.github.io/cx-suite</span></div>`;
 }
 
+// German pages use shot-N.de.webp when it exists
+function locShot(id, f, lang) {
+  if (lang === "en") return f;
+  const lf = f.replace(/(\.[a-z]+)$/, "." + lang + "$1");
+  return fs.existsSync(path.join(ROOT, "apps", id, lf)) ? lf : f;
+}
+
 function appCard(a, c, lang) {
   const de = lang === "de";
   const shot = (c.screenshots || [])[0];
@@ -57,7 +64,7 @@ function appCard(a, c, lang) {
 </style><div class="grid"></div><div class="glow"></div><div class="glow2"></div><div class="bar"></div>
 <div class="l"><img class="icon" src="${url("assets/icons/" + a.id + ".png")}">
 <h1>${esc(a.name)}</h1><p class="sub">${esc(c.tagline || "")}</p></div>
-${shot ? `<div class="shot"><img src="${url("apps/" + a.id + "/" + shot.file)}"></div>` : ""}
+${shot ? `<div class="shot"><img src="${url("apps/" + a.id + "/" + locShot(a.id, shot.file, lang))}"></div>` : ""}
 <div class="brand"><img src="${url("assets/cx-logo-orange.svg")}">CX Suite<span>${de ? "kostenlos für Windows" : "free for Windows"}</span></div>`;
 }
 
