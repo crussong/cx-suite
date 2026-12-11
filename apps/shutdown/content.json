@@ -1,0 +1,108 @@
+{
+  "id": "shutdown",
+  "tagline": "Turns the PC off when you say so",
+  "intro": "CX Shutdown shuts your PC down after a countdown or at a set time – or restarts it, puts it to sleep or into hibernation, signs you out or locks it. Pick what and when, start the timer and close the window; it keeps counting in the notification area. A minute before, it comes back to the front so you can still cancel or add time. A tiny native app, no setup, no account.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Pick what should happen and when: a countdown with quick picks, or type the time",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Or at a clock time – if it has already passed today, it means tomorrow",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "While it runs: the time left in the window, the title and on the taskbar button, plus +10 min and +1 h",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "One minute before, the window comes to the front so you can still cancel",
+      "mock": false
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Close the window and the timer keeps running in the notification area",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "zap",
+      "title": "Six actions",
+      "text": "Shut down, restart, sleep, hibernate, sign out or lock. Hibernate is greyed out when it is turned off on the PC."
+    },
+    {
+      "icon": "clock",
+      "title": "Countdown or clock time",
+      "text": "In 90 minutes or at 11:00 PM. Quick picks, − and + (hold for faster), the mouse wheel, or just type the digits."
+    },
+    {
+      "icon": "eye",
+      "title": "Always in view",
+      "text": "The time left in the window, in the title, as progress on the taskbar button and in the notification area tooltip."
+    },
+    {
+      "icon": "shield",
+      "title": "No surprises",
+      "text": "A minute before, the window comes to the front so you can cancel or add time. Windows asks about unsaved work as usual – unless you tick “Close apps without asking”."
+    },
+    {
+      "icon": "sun",
+      "title": "Stays awake until then",
+      "text": "While the timer runs, the PC won't fall asleep on its own and miss it. If it sleeps anyway and wakes up after the time, nothing happens."
+    },
+    {
+      "icon": "keyboard",
+      "title": "Command line",
+      "text": "Shortcuts like CX-Shutdown.exe --in 30 or --at 23:00 --action sleep start a timer straight away; --cancel stops it."
+    }
+  ],
+  "shortcuts": [
+    [
+      "0–9",
+      "Type hours and minutes"
+    ],
+    [
+      "Tab / ← →",
+      "Switch between hours and minutes"
+    ],
+    [
+      "↑ / ↓",
+      "One minute (or hour) more / less"
+    ],
+    [
+      "Mouse wheel",
+      "Five minutes more / less"
+    ],
+    [
+      "Enter",
+      "Start the timer"
+    ]
+  ],
+  "details": [
+    [
+      "Actions",
+      "Shut down, restart, sleep, hibernate, sign out, lock"
+    ],
+    [
+      "Command line",
+      "--in 30 or --in 1:30, --at 23:00, --action shutdown|restart|sleep|hibernate|signout|lock, --force, --cancel"
+    ],
+    [
+      "Requirements",
+      "Windows 10 or 11 (64-bit)"
+    ],
+    [
+      "Download",
+      "About 0.2 MB (ZIP), a single EXE, no installation"
+    ],
+    [
+      "Data",
+      "The last settings in the registry under HKEY_CURRENT_USER\\Software\\CX\\CX Shutdown. Works offline, no account"
+    ]
+  ]
+}

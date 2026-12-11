@@ -3,7 +3,7 @@
   "id": "hub",
   "name": "CX Hub",
   "tag": "Launcher & updater",
-  "ver": "1.11.0",
+  "ver": "1.12.0",
   "file": "CX-Hub-Windows.zip",
   "size": "0.4 MB",
   "hub": true,
@@ -161,6 +161,22 @@
    "Charts",
    "Filter & sort",
    "PDF"
+  ]
+ },
+ {
+  "id": "shutdown",
+  "name": "CX Shutdown",
+  "tag": "Shutdown timer",
+  "ver": "1.0.0",
+  "file": "CX-Shutdown-Windows.zip",
+  "size": "0.2 MB",
+  "isNew": true,
+  "text": "Shuts down, restarts, sleeps, hibernates, signs out or locks the PC after a countdown or at a set time, with a last-minute warning.",
+  "chips": [
+   "Countdown",
+   "Clock time",
+   "6 actions",
+   "Tray"
   ]
  },
  {
