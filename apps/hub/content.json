@@ -5,22 +5,27 @@
   "screenshots": [
     {
       "file": "shot-1.webp",
-      "caption": "The hub above the taskbar: all CX apps, running ones with a green dot, two updates waiting in Downloads",
+      "caption": "The hub above the taskbar: installed apps with their versions, running ones with a green dot, apps you don’t have yet greyed out – and an update waiting in Downloads",
       "mock": true
     },
     {
       "file": "shot-2.webp",
-      "caption": "One click installed CX Video 1.1.0; the next update is ready",
+      "caption": "Click a grey app and the hub downloads and installs it",
       "mock": true
     },
     {
       "file": "shot-3.webp",
-      "caption": "Right-click an app to show it in its folder or go back to the previous version",
+      "caption": "Right-click an app that isn’t installed to install it",
       "mock": true
     },
     {
       "file": "shot-4.webp",
-      "caption": "The gear menu: start with Windows, connect apps, check for updates",
+      "caption": "The gear menu: start with Windows, check for updates, hide apps that aren’t installed or install all missing apps at once",
+      "mock": true
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "With “Hide apps that aren’t installed” the hub only shows your own apps",
       "mock": true
     }
   ],
