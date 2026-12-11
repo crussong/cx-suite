@@ -1,5 +1,5 @@
 {
- "CX-Hub.exe": "1.13.0",
+ "CX-Hub.exe": "1.14.0",
  "CX-Video.exe": "1.1.1",
  "CX-Clip.exe": "1.0.0",
  "CX-Games.exe": "1.0.1",
@@ -12,6 +12,7 @@
  "CX-Sheet.exe": "1.0.0",
  "CX-Shutdown.exe": "1.0.0",
  "CX-Find.exe": "1.0.0",
+ "CX-Calc.exe": "1.0.0",
  "CX-Player.exe": "1.6.1",
  "CX-Meta.exe": "1.6.1",
  "CX-Canvas.exe": "1.4.1",

@@ -1,17 +1,17 @@
-**New: CX Find 1.0.0** – file search in the CX style.
-- Finds files and folders on all drives as you type, in milliseconds
-- Builds its index once, then follows every change on the disk by itself
-- Search language: wildcards (`*.psd`), quotes, `|` or, `!` not, and filters like `ext:`, `size:>1gb`, `dm:today`, `type:video`, `path:`
-- Preview of pictures (PSD too), videos, music, text and code
-- Open, show in folder, copy, rename, delete, drag into other apps, the full Windows context menu
-- Ctrl+Alt+F from anywhere, optional start with Windows and “Search with CX Find” in Explorer
-- Small native app (about 0.7 MB), no runtime, no administrator rights, nothing leaves your PC
+**New: CX Calc 1.0.0** – a calculator in the CX style.
+- Exact decimal arithmetic with 40 digits: 0.1 + 0.2 is 0.3, 1 ÷ 3 × 3 is 1
+- Standard, scientific and programmer modes (Alt+1/2/3)
+- Multiplication before addition, parentheses, repeated =, smart percent; the whole calculation is shown above the result
+- Scientific: powers, roots, factorial, logarithms, trigonometry in DEG/RAD/GRAD, 2nd functions; exact angles stay exact
+- Programmer: HEX, DEC, OCT and BIN at once, 8 to 64-bit words, AND, OR, XOR, NOT, shifts
+- History and a memory list, both kept between starts; paste a number in any format or a whole calculation
+- Small native app (about 0.5 MB), no runtime, no administrator rights, nothing leaves your PC
 
-**CX Hub 1.13.0** knows CX Find and can install it.
+**CX Hub 1.14.0** knows CX Calc and can install it.
 
 | App | Version | What's new |
 |---|---|---|
-| CX Hub | 1.13.0 | Knows CX Find |
+| CX Hub | 1.14.0 | Knows CX Calc |
 | CX Video | 1.1.1 | – |
 | CX Clip | 1.0.0 | – |
 | CX Games | 1.0.1 | – |
@@ -23,7 +23,8 @@
 | CX Write | 1.0.0 | – |
 | CX Sheet | 1.0.0 | – |
 | CX Shutdown | 1.0.0 | – |
-| CX Find | 1.0.0 | New |
+| CX Find | 1.0.0 | – |
+| CX Calc | 1.0.0 | New |
 | CX Player | 1.6.1 | – |
 | CX Meta | 1.6.1 | – |
 | CX Canvas | 1.4.1 | – |
