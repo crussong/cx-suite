@@ -39,7 +39,7 @@ function siteCard(lang) {
 </style><div class="grid"></div><div class="glow"></div><div class="glow2"></div><div class="bar"></div>
 <div class="l"><span class="tag">${de ? "Windows 10 &amp; 11 · kostenlos" : "Windows 10 &amp; 11 · free"}</span>
 <h1 style="margin-top:30px">${de ? "Dein Desktop.<br>Ein <em>Stil</em>." : "Your desktop.<br>One <em>style</em>."}</h1>
-<p class="sub">${de ? `${apps.length} schnelle Apps für den Alltag – ohne Konto, ohne Werbung, ohne Setup.` : `${apps.length} fast apps for everyday things – no account, no ads, no setup.`}</p></div>
+<p class="sub">${de ? `Schnelle Apps für den Alltag – ohne Konto, ohne Werbung, ohne Setup.` : `Fast apps for everyday things – no account, no ads, no setup.`}</p></div>
 <div class="dock">${icons}</div>
 <div class="brand"><img src="${url("assets/cx-logo-orange.svg")}">CX Suite<span>crussong.github.io/cx-suite</span></div>`;
 }
