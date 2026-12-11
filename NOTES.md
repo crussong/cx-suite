@@ -1,4 +1,4 @@
-**CX Calc 1.0.1** – the calculator works with the mouse again: clicks on the keys, the mode menu, history and memory did nothing (only the keyboard worked).
+**CX Calc 1.0.2** – keys light up under the mouse and visibly press in when clicked; the same hover feedback now works for the mode menu, history, memory and the panel buttons.
 
 | App | Version | What's new |
 |---|---|---|
@@ -15,7 +15,7 @@
 | CX Sheet | 1.0.0 | – |
 | CX Shutdown | 1.0.0 | – |
 | CX Find | 1.0.0 | – |
-| CX Calc | 1.0.1 | Mouse clicks work again |
+| CX Calc | 1.0.2 | Hover and click feedback |
 | CX Space | 1.0.0 | – |
 | CX Zip | 1.0.0 | – |
 | CX Player | 1.6.1 | – |
