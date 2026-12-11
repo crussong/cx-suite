@@ -2,7 +2,7 @@
   "id": "overlay",
   "card": {
     "tag": "Leistungs-Overlay",
-    "text": "Eine kleine, aufgeräumte Anzeige im Spiel für FPS, Frametimes, CPU- und GPU-Last, GPU-Temperatur, VRAM, RAM und die Uhrzeit. Ohne Eingriff ins Spiel, mit einem Hotkey ein- und ausgeblendet.",
+    "text": "Eine kleine Anzeige im Spiel für FPS, Frametimes, CPU- und GPU-Last, GPU-Temperatur, VRAM, RAM und Uhrzeit. Ohne Eingriff ins Spiel, per Hotkey.",
     "chips": [
       "FPS & 1 % Low",
       "GPU-Temperatur",

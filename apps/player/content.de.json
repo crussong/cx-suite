@@ -2,7 +2,7 @@
   "id": "player",
   "card": {
     "tag": "Musik",
-    "text": "Ein schlanker Musikplayer mit Playlist per Drag & Drop, Cover und Tastatursteuerung.",
+    "text": "Ein schlanker Musikplayer für MP3, FLAC, M4A, OGG und WAV: großes Cover, Playlist per Drag & Drop oder ganzem Ordner, Zufall, Wiederholen und Medientasten.",
     "chips": [
       "MP3 · FLAC · M4A",
       "Playlist",

@@ -2,7 +2,7 @@
   "id": "canvas",
   "card": {
     "tag": "PSD-Betrachter",
-    "text": "Photoshop-Dateien ohne Photoshop öffnen: Ebenen durchsehen, ein- und ausblenden, exportieren.",
+    "text": "Photoshop-Dateien ohne Photoshop öffnen: Ebenen durchsehen und ausblenden, Texte, Schriften und Farben kopieren, Bild oder Ebenen als PNG speichern.",
     "chips": [
       "PSD",
       "Ebenen",

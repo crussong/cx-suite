@@ -2,7 +2,7 @@
   "id": "shutdown",
   "card": {
     "tag": "Ausschalt-Timer",
-    "text": "Fährt den PC nach einem Countdown oder zu einer Uhrzeit herunter, startet neu, geht in den Energiesparmodus oder Ruhezustand, meldet ab oder sperrt – mit Vorwarnung in der letzten Minute.",
+    "text": "Fährt den PC nach Countdown oder zur Uhrzeit herunter, startet neu, schickt ihn schlafen, meldet ab oder sperrt – mit Vorwarnung.",
     "chips": [
       "Countdown",
       "Uhrzeit",

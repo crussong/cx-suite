@@ -2,7 +2,7 @@
   "id": "write",
   "card": {
     "tag": "Textverarbeitung",
-    "text": "Schreib auf echten Seiten: Formatvorlagen, Listen, Tabellen, Bilder, Kopf- und Fußzeilen, ein Inhaltsverzeichnis, Rechtschreibprüfung, PDF-Export und Word-Dateien (.docx).",
+    "text": "Schreib auf echten Seiten: Formatvorlagen, Listen, Tabellen, Bilder, Kopf- und Fußzeilen, Inhaltsverzeichnis, Rechtschreibung, PDF und Word.",
     "chips": [
       "Word-Dateien",
       "PDF",

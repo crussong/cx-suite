@@ -2,7 +2,7 @@
   "id": "convert",
   "card": {
     "tag": "Bildkonverter",
-    "text": "Bilder umwandeln, in der Größe ändern und stapelweise speichern – vorher mit Vorschau.",
+    "text": "Bilder umwandeln und verkleinern – JPG, PNG, WebP, AVIF, HEIC, PSD und mehr – einzeln oder ganze Ordner auf einmal, mit Vorher-nachher-Vorschau.",
     "chips": [
       "WebP · AVIF · JPG · PNG",
       "Größe ändern",

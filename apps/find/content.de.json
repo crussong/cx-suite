@@ -2,7 +2,7 @@
   "id": "find",
   "card": {
     "tag": "Dateisuche",
-    "text": "Findet Dateien und Ordner auf allen Laufwerken, während du tippst, hält seinen Index selbst aktuell und zeigt eine Vorschau von Bildern, Videos, Musik und Text.",
+    "text": "Findet Dateien und Ordner auf allen Laufwerken, während du tippst, hält den Index selbst aktuell und zeigt Bilder, Videos, Musik und Text.",
     "chips": [
       "Sofort",
       "Live-Index",

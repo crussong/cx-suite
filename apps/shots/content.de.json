@@ -2,7 +2,7 @@
   "id": "shots",
   "card": {
     "tag": "Fotomodus-Galerie",
-    "text": "Spiele-Screenshots nach Spiel sortiert, mit Covern. Zuschneiden, umbenennen und direkt an Discord schicken.",
+    "text": "Spiele-Screenshots aus Steam, NVIDIA und Xbox Game Bar, nach Spiel sortiert, mit Covern. Zuschneiden, exportieren und direkt an Discord schicken.",
     "chips": [
       "Steam · NVIDIA · Xbox",
       "Zuschneiden",

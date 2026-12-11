@@ -2,7 +2,7 @@
   "id": "meta",
   "card": {
     "tag": "Musik-Tags",
-    "text": "Titel, Interpret, Album und Cover bearbeiten – auch für viele Dateien auf einmal.",
+    "text": "Titel, Interpret, Album, Genre, Songtext und Cover bearbeiten – für einen Song oder viele auf einmal. Tags aus Dateinamen, Umbenennen nach Muster.",
     "chips": [
       "ID3",
       "FLAC · OGG · M4A",

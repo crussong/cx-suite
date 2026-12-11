@@ -2,7 +2,7 @@
   "id": "sheet",
   "card": {
     "tag": "Tabellenkalkulation",
-    "text": "Rechne mit mehr als 150 Funktionen, mehreren Blättern, Zahlenformaten, bedingter Formatierung, Filtern, Diagrammen, PDF-Export und Excel-Dateien (.xlsx).",
+    "text": "Rechne mit über 150 Funktionen, mehreren Blättern, Zahlenformaten, bedingter Formatierung, Filtern, Diagrammen, PDF-Export und Excel (.xlsx).",
     "chips": [
       "Excel-Dateien",
       "Diagramme",

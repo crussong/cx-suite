@@ -2,7 +2,7 @@
   "id": "note",
   "card": {
     "tag": "Texteditor",
-    "text": "Ein schneller Texteditor mit Tabs, Formatierung und Live-Vorschau. Behält die Kodierung deiner Dateien und holt ungespeicherte Notizen zurück.",
+    "text": "Ein schneller Texteditor mit Tabs, Formatierung, Vorlagen und Live-Vorschau. Behält die Kodierung und holt ungespeicherte Notizen zurück.",
     "chips": [
       "Tabs",
       "Live-Vorschau",

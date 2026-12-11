@@ -77,7 +77,7 @@
     "ver": "1.4.0",
     "file": "CX-View-Windows.zip",
     "size": "0.2 MB",
-    "text": "Opens images instantly. Browses in the same order as your Explorer window, copies straight into Discord.",
+    "text": "Opens images instantly and browses a folder in the same order as your Explorer window. Zoom, rotate, slideshow, and copy straight into Discord.",
     "chips": [
       "0.4 MB",
       "HEIC · WebP · AVIF",
@@ -92,7 +92,7 @@
     "ver": "1.2.0",
     "file": "CX-Board-Windows.zip",
     "size": "30 MB",
-    "text": "An endless canvas for ideas: sticky notes, shapes, arrows, mind maps, pen, templates and presenting in frames.",
+    "text": "An endless canvas for ideas: sticky notes, shapes, arrows, mind maps, pen, templates and presenting in frames. Saves itself as you go.",
     "chips": [
       "Mind maps",
       "Templates",
@@ -107,7 +107,7 @@
     "ver": "1.2.0",
     "file": "CX-Shots-Windows.zip",
     "size": "30 MB",
-    "text": "Game screenshots sorted by game, with covers. Crop, rename and send straight to Discord.",
+    "text": "Game screenshots from Steam, NVIDIA and Xbox Game Bar, sorted by game, with covers. Crop, rename, export and send straight to Discord.",
     "chips": [
       "Steam · NVIDIA · Xbox",
       "Crop",
@@ -121,7 +121,7 @@
     "ver": "1.4.0",
     "file": "CX-Note-Windows.zip",
     "size": "30 MB",
-    "text": "A fast text editor with tabs, formatting and live preview. Keeps your files' encoding and brings back unsaved notes.",
+    "text": "A fast text editor with tabs, formatting, templates and a live preview. Keeps your files' encoding and line endings and brings back unsaved notes.",
     "chips": [
       "Tabs",
       "Live preview",
@@ -166,7 +166,7 @@
     "ver": "1.1.0",
     "file": "CX-Shutdown-Windows.zip",
     "size": "0.2 MB",
-    "text": "Shuts down, restarts, sleeps, hibernates, signs out or locks the PC after a countdown or at a set time, with a last-minute warning.",
+    "text": "Shuts down, restarts, sleeps, hibernates, signs out or locks the PC after a countdown or at a set time – with a warning in the last minute that lets you cancel.",
     "chips": [
       "Countdown",
       "Clock time",
@@ -181,7 +181,7 @@
     "ver": "1.1.0",
     "file": "CX-Find-Windows.zip",
     "size": "0.3 MB",
-    "text": "Finds files and folders on all drives as you type, keeps its index up to date by itself and previews pictures, videos, music and text.",
+    "text": "Finds files and folders on all drives as you type, keeps its index up to date by itself and previews pictures, videos, music and text – from the tray.",
     "chips": [
       "Instant",
       "Live index",
@@ -196,7 +196,7 @@
     "ver": "1.1.0",
     "file": "CX-Calc-Windows.zip",
     "size": "0.2 MB",
-    "text": "A calculator that gets 0.1 + 0.2 right: exact to 40 digits, with standard, scientific and programmer modes, history and memory.",
+    "text": "A calculator that gets 0.1 + 0.2 right: exact to 40 digits, with standard, scientific and programmer modes, a history you can reuse and memory.",
     "chips": [
       "Exact",
       "Scientific",
@@ -271,7 +271,7 @@
     "ver": "1.7.0",
     "file": "CX-Player-Windows.zip",
     "size": "30 MB",
-    "text": "A lean music player with drag-and-drop playlist, cover art and keyboard control.",
+    "text": "A lean music player for MP3, FLAC, M4A, OGG and WAV: a big cover, a playlist you fill by dropping files or folders, shuffle, repeat and media keys.",
     "chips": [
       "MP3 · FLAC · M4A",
       "Playlist",
@@ -285,7 +285,7 @@
     "ver": "1.7.0",
     "file": "CX-Meta-Windows.zip",
     "size": "30 MB",
-    "text": "Edit title, artist, album and cover – for many files at once, too.",
+    "text": "Edit title, artist, album, genre, lyrics and cover – for one song or many at once. Tags from file names, renaming by pattern, undo and redo.",
     "chips": [
       "ID3",
       "FLAC · OGG · M4A",
@@ -299,7 +299,7 @@
     "ver": "1.5.0",
     "file": "CX-Canvas-Windows.zip",
     "size": "30 MB",
-    "text": "Open Photoshop files without Photoshop: browse layers, toggle them, export.",
+    "text": "Open Photoshop files without Photoshop: browse and toggle layers, copy texts, fonts and colours, and export the image or single layers as PNG.",
     "chips": [
       "PSD",
       "Layers",
@@ -313,7 +313,7 @@
     "ver": "1.3.0",
     "file": "CX-Convert-Windows.zip",
     "size": "32 MB",
-    "text": "Convert, resize and batch-save images, with a preview first.",
+    "text": "Convert and resize images – JPG, PNG, WebP, AVIF, HEIC, PSD and more – one by one or a whole folder at once, with a before-and-after preview.",
     "chips": [
       "WebP · AVIF · JPG · PNG",
       "Resize",

@@ -2,7 +2,7 @@
   "id": "view",
   "card": {
     "tag": "Bildbetrachter",
-    "text": "Öffnet Bilder sofort. Blättert in derselben Reihenfolge wie dein Explorer-Fenster und kopiert direkt in Discord.",
+    "text": "Öffnet Bilder sofort und blättert in derselben Reihenfolge wie dein Explorer-Fenster. Zoomen, drehen, Diashow und direkt in Discord kopieren.",
     "chips": [
       "0,4 MB",
       "HEIC · WebP · AVIF",
