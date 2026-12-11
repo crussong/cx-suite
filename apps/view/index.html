@@ -4,10 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CX View · CX Suite</title>
+<script>try{if(!localStorage.getItem("cx-lang")&&/^de\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||""))location.replace("../../de/apps/view/"+location.hash)}catch(e){}</script>
 <meta name="description" content="CX View – A fast, native image viewer for Windows">
+<meta name="theme-color" content="#ff5a3c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CX Suite">
+<meta property="og:locale" content="en_US">
 <meta property="og:title" content="CX View · CX Suite">
 <meta property="og:description" content="A fast, native image viewer for Windows">
-<meta property="og:image" content="shot-1.webp">
+<meta property="og:url" content="https://crussong.github.io/cx-suite/apps/view/">
+<meta property="og:image" content="https://crussong.github.io/cx-suite/og/view-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CX View · CX Suite">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://crussong.github.io/cx-suite/apps/view/">
+<link rel="alternate" hreflang="de" href="https://crussong.github.io/cx-suite/de/apps/view/">
 <link rel="icon" href="../../assets/icons/view.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,6 +35,7 @@
     <a href="../../#apps" class="keep">All apps</a>
     <a href="../../#start">Install</a>
     <a href="../../#fragen">FAQ</a>
+    <a class="lang" href="../../de/apps/view/" hreflang="de" lang="de" title="Deutsch" onclick="try{localStorage.setItem('cx-lang','de')}catch(e){}">DE</a>
   </div>
 </div></nav>
 
@@ -38,7 +51,7 @@
     </div>
     <div class="side">
       <a class="btn primary" href="https://github.com/crussong/cx-suite/releases/latest/download/CX-View-Windows.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download · 0.2 MB</a>
-      <span class="ver">v1.3.2 · Windows 10 &amp; 11</span>
+      <span class="ver">v1.4.0 · Windows 10 &amp; 11</span>
     </div>
   </div>
   <p class="intro">CX View opens pictures instantly and lets you flick through a whole folder in the same order as your Explorer window. It is a tiny native program without a browser engine, with everything in one slim bar at the bottom: browse, zoom, rotate, info, copy and delete.</p>
@@ -54,7 +67,7 @@
 </div></section>
 
 <section><div class="wrap">
-  <div class="two"><div class="box"><h3>Keyboard shortcuts</h3><table class="rows"><tr><td><span class="keys"><kbd>← →</kbd></span></td><td>Previous / next image</td></tr><tr><td><span class="keys"><kbd>Home / End</kbd></span></td><td>First / last image</td></tr><tr><td><span class="keys"><kbd>Mouse wheel</kbd></span></td><td>Zoom at the mouse position</td></tr><tr><td><span class="keys"><kbd>0 / 1</kbd></span></td><td>Fit / 100 %</td></tr><tr><td><span class="keys"><kbd>R / L</kbd></span></td><td>Rotate right / left</td></tr><tr><td><span class="keys"><kbd>F</kbd></span></td><td>Full screen (Esc exits)</td></tr><tr><td><span class="keys"><kbd>F5</kbd></span></td><td>Slideshow</td></tr><tr><td><span class="keys"><kbd>I</kbd></span></td><td>Info</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>C</kbd></span></td><td>Copy image</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd><span class="plus">+</span><kbd>C</kbd></span></td><td>Copy path</td></tr><tr><td><span class="keys"><kbd>E</kbd></span></td><td>Show in folder</td></tr><tr><td><span class="keys"><kbd>Del</kbd></span></td><td>Move to Recycle Bin</td></tr></table></div><div class="box"><h3>Details</h3><table class="rows"><tr><td>Formats</td><td>JPG, PNG, GIF (animated), BMP, TIFF, ICO, JPEG XR, DDS; WebP, HEIC, AVIF with the Microsoft Store extensions</td></tr><tr><td>Requirements</td><td>Windows 10 or 11</td></tr><tr><td>Size</td><td>About 0.4 MB, one exe, no installation</td></tr><tr><td>Data</td><td>Window position and sort order in the registry (HKCU\Software\CX\CX View)</td></tr><tr><td>Version</td><td>1.3.2</td></tr></table></div></div>
+  <div class="two"><div class="box"><h3>Keyboard shortcuts</h3><table class="rows"><tr><td><span class="keys"><kbd>← →</kbd></span></td><td>Previous / next image</td></tr><tr><td><span class="keys"><kbd>Home / End</kbd></span></td><td>First / last image</td></tr><tr><td><span class="keys"><kbd>Mouse wheel</kbd></span></td><td>Zoom at the mouse position</td></tr><tr><td><span class="keys"><kbd>0 / 1</kbd></span></td><td>Fit / 100 %</td></tr><tr><td><span class="keys"><kbd>R / L</kbd></span></td><td>Rotate right / left</td></tr><tr><td><span class="keys"><kbd>F</kbd></span></td><td>Full screen (Esc exits)</td></tr><tr><td><span class="keys"><kbd>F5</kbd></span></td><td>Slideshow</td></tr><tr><td><span class="keys"><kbd>I</kbd></span></td><td>Info</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>C</kbd></span></td><td>Copy image</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd><span class="plus">+</span><kbd>C</kbd></span></td><td>Copy path</td></tr><tr><td><span class="keys"><kbd>E</kbd></span></td><td>Show in folder</td></tr><tr><td><span class="keys"><kbd>Del</kbd></span></td><td>Move to Recycle Bin</td></tr></table></div><div class="box"><h3>Details</h3><table class="rows"><tr><td>Formats</td><td>JPG, PNG, GIF (animated), BMP, TIFF, ICO, JPEG XR, DDS; WebP, HEIC, AVIF with the Microsoft Store extensions</td></tr><tr><td>Requirements</td><td>Windows 10 or 11</td></tr><tr><td>Size</td><td>About 0.4 MB, one exe, no installation</td></tr><tr><td>Data</td><td>Window position and sort order in the registry (HKCU\Software\CX\CX View)</td></tr><tr><td>Language</td><td>German or English – switch it in the app (default: the Windows language)</td></tr><tr><td>Version</td><td>1.4.0</td></tr></table></div></div>
 </div></section>
 
 <section><div class="wrap">

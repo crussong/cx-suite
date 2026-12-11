@@ -1,0 +1,143 @@
+{
+  "id": "player",
+  "card": {
+    "tag": "Musik",
+    "text": "Ein schlanker Musikplayer mit Playlist per Drag & Drop, Cover und Tastatursteuerung.",
+    "chips": [
+      "MP3 · FLAC · M4A",
+      "Playlist",
+      "Medientasten"
+    ]
+  },
+  "tagline": "Ein ruhiger Musikplayer für deine eigenen Dateien",
+  "intro": "CX Player spielt die Musikdateien auf deinem PC: MP3, FLAC, M4A, OGG Vorbis, Opus und WAV. Ein einziges Fenster mit großem Cover, den Bedienelementen, die du brauchst, und einer Playlist, die du füllst, indem du Dateien hineinziehst oder einen Ordner auswählst. Keine Mediathek, die erst aufgebaut werden muss, kein Konto, kein Internet nötig.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Die Wiedergabe, mit geöffneter Playlist neben dem Cover",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Rechtsklick auf einen Song: als Nächstes spielen, im Ordner zeigen, verschieben oder entfernen",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Ordner öffnen: deine Musik durchstöbern und einen ganzen Ordner abspielen oder hinzufügen",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Playlist ausgeblendet, Zufall und „Einen wiederholen“ an, Lautstärke per Scrollen auf dem Cover",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "music",
+      "title": "Spielt gängige Formate",
+      "text": "MP3, FLAC, M4A (AAC), OGG Vorbis, Opus und WAV, mit Cover, Titel, Interpret, Album und Angabe der Audioqualität."
+    },
+    {
+      "icon": "upload",
+      "title": "Musik hineinziehen",
+      "text": "Zieh Dateien aufs Cover, um sie sofort abzuspielen, oder auf die geöffnete Playlist, um sie hinten anzuhängen."
+    },
+    {
+      "icon": "folder",
+      "title": "Ganze Ordner",
+      "text": "Öffne einen Ordner samt Unterordnern und spiel ihn ab oder füg ihn zur Playlist hinzu."
+    },
+    {
+      "icon": "list",
+      "title": "Einfache Playlist",
+      "text": "Songs per Ziehen umsortieren; per Rechtsklick als Nächstes spielen, ganz nach oben oder unten schieben, im Ordner zeigen oder entfernen."
+    },
+    {
+      "icon": "refresh",
+      "title": "Zufall und Wiederholen",
+      "text": "Zufallswiedergabe, alle wiederholen oder einen Song wiederholen. CX Player merkt sich Lautstärke, Zufall und Wiederholen."
+    },
+    {
+      "icon": "mouse",
+      "title": "Cover als Knopf",
+      "text": "Ein Klick aufs Cover spielt ab oder pausiert, Scrollen darauf ändert die Lautstärke (mit Umschalt in 1-%-Schritten)."
+    },
+    {
+      "icon": "keyboard",
+      "title": "Medientasten",
+      "text": "Funktioniert mit den Medientasten deiner Tastatur und der Windows-Medienanzeige, dazu Kürzel mit einer einzigen Taste."
+    },
+    {
+      "icon": "maximize",
+      "title": "Passt in jede Fenstergröße",
+      "text": "In breiten Fenstern steht die Playlist neben dem Cover; im schmalen Fenster wird sie zur Schublade, die du hochziehst."
+    },
+    {
+      "icon": "play",
+      "title": "Nur ein Fenster",
+      "text": "Ein Doppelklick auf eine Musikdatei im Explorer spielt sie im bereits geöffneten CX Player ab."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Leertaste",
+      "Abspielen / Pause"
+    ],
+    [
+      "N",
+      "Nächster Song"
+    ],
+    [
+      "P",
+      "Vorheriger Song"
+    ],
+    [
+      "← / →",
+      "5 Sekunden spulen (Umschalt: 30 Sekunden)"
+    ],
+    [
+      "↑ / ↓",
+      "Lautstärke"
+    ],
+    [
+      "M",
+      "Stumm"
+    ],
+    [
+      "S",
+      "Zufall"
+    ],
+    [
+      "R",
+      "Wiederholen (aus / alle / einen)"
+    ],
+    [
+      "L",
+      "Playlist ein- und ausblenden"
+    ],
+    [
+      "Entf",
+      "Ausgewählten Song aus der Playlist entfernen"
+    ]
+  ],
+  "details": [
+    [
+      "Formate",
+      "MP3, FLAC, M4A (AAC), OGG Vorbis, Opus, WAV"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 oder 11 (64 Bit) mit WebView2-Runtime (meist schon installiert)"
+    ],
+    [
+      "Größe",
+      "Etwa 35 MB, eine einzelne .exe (30 MB als ZIP)"
+    ],
+    [
+      "Daten",
+      "Lautstärke, Zufall, Wiederholen und Design in %LocalAppData%\\CX Player; jeder Start beginnt mit einer leeren Playlist"
+    ]
+  ]
+}

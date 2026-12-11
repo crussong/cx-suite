@@ -1,0 +1,161 @@
+{
+  "id": "board",
+  "card": {
+    "tag": "Whiteboard",
+    "text": "Eine endlose Fläche für Ideen: Haftnotizen, Formen, Pfeile, Mindmaps, Stift, Vorlagen und Präsentieren in Rahmen.",
+    "chips": [
+      "Mindmaps",
+      "Vorlagen",
+      "PNG/SVG-Export",
+      ".cxboard"
+    ]
+  },
+  "tagline": "Ein endloses Whiteboard für Notizen, Ideen und Abläufe",
+  "intro": "CX Board ist ein Whiteboard auf deinem eigenen PC: Haftnotizen, Formen, Pfeile, Rahmen, Bilder und Freihandzeichnen auf einer endlosen Fläche. Gemacht fürs Brainstorming, für die Wochenplanung, eine Ablaufskizze oder ein Moodboard. Alles speichert sich von selbst als einfache .cxboard-Datei in deinem Dokumente-Ordner.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Ein Planungsboard mit Notizen, einer Mindmap, Bildern und einem Zeitplan",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Deine Boards mit Live-Vorschau, dazu Vorlagen zum Loslegen",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Ein Ablaufdiagramm: Die Leiste über der Auswahl stellt Form, Farben, Schrift und Ebene ein",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Beim Präsentieren wird jeder Rahmen zu einer Folie",
+      "mock": false
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Eine Vorlage an beliebiger Stelle ins Board einfügen",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "edit",
+      "title": "Alles Wichtige dabei",
+      "text": "Haftnotizen, Text, Formen, Pfeile, Stift, Marker, Radierer, Rahmen und Bilder, jeweils nur eine Taste entfernt (N, T, S, L, P, M, E, F, I)."
+    },
+    {
+      "icon": "link",
+      "title": "Pfeile, die haften",
+      "text": "Zieh von den blauen Punkten, um Objekte zu verbinden; die Pfeile wandern mit, wenn du etwas verschiebst. Wähl Kurve, Gerade oder Gewinkelt, Pfeilspitzen und eine Beschriftung."
+    },
+    {
+      "icon": "sparkles",
+      "title": "Schnelle Mindmaps",
+      "text": "Klick auf einen blauen Punkt für eine neue verbundene Notiz, Tab legt ein Kind an und Umschalt+Eingabe ein Geschwister – so fließen die Ideen ganz ohne Maus."
+    },
+    {
+      "icon": "layers",
+      "title": "Rahmen und Präsentieren",
+      "text": "Rahmen gruppieren, was drin liegt, und nehmen es mit. Drück F5, und jeder Rahmen wird zur Folie, von links oben nach rechts unten."
+    },
+    {
+      "icon": "grid",
+      "title": "Vorlagen",
+      "text": "Leg los mit Brainstorming, Kanban, Retrospektive, Ablaufdiagramm, Mindmap, Wochenplan oder Moodboard – oder füg eine Vorlage in ein bestehendes Board ein."
+    },
+    {
+      "icon": "image",
+      "title": "Bilder und Einfügen",
+      "text": "Zieh Bilder hinein oder füg sie mit Strg+V ein; eingefügter Text wird zu Notizen."
+    },
+    {
+      "icon": "share",
+      "title": "Export",
+      "text": "Exportier das ganze Board oder eine Auswahl als PNG oder SVG, kopier es als Bild oder speichere eine .cxboard-Datei zum Weitergeben."
+    },
+    {
+      "icon": "search",
+      "title": "Suchen, Minimap, Rückgängig",
+      "text": "Durchsuch allen Text mit Strg+F, behalt mit der Minimap den Überblick, zoom auf alles oder auf die Auswahl und mach beliebig rückgängig."
+    },
+    {
+      "icon": "refresh",
+      "title": "Speichert von selbst",
+      "text": "Kein Speichern-Knopf: Jede Änderung landet automatisch in der Datei des Boards in Dokumente\\CX Board."
+    }
+  ],
+  "shortcuts": [
+    [
+      "V / H",
+      "Auswählen / Ansicht ziehen"
+    ],
+    [
+      "N",
+      "Haftnotiz"
+    ],
+    [
+      "S / L",
+      "Form / Pfeil"
+    ],
+    [
+      "F",
+      "Rahmen"
+    ],
+    [
+      "Tab / Umschalt+Eingabe",
+      "Mindmap: Kind / Geschwister anlegen"
+    ],
+    [
+      "Strg+D",
+      "Duplizieren"
+    ],
+    [
+      "Strg+Z / Strg+Y",
+      "Rückgängig / Wiederholen"
+    ],
+    [
+      "Strg+F",
+      "Suchen"
+    ],
+    [
+      "Umschalt+1 / Umschalt+2",
+      "Alles zeigen / Auswahl zeigen"
+    ],
+    [
+      "Strg+L",
+      "Sperren"
+    ],
+    [
+      "Leertaste halten",
+      "Ansicht ziehen"
+    ],
+    [
+      "F5",
+      "Präsentieren"
+    ]
+  ],
+  "details": [
+    [
+      "Dateien",
+      ".cxboard (JSON, Bilder eingebettet)"
+    ],
+    [
+      "Export",
+      "PNG, SVG, Bild in die Zwischenablage, .cxboard"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 oder 11 (WebView2 ist eingebaut)"
+    ],
+    [
+      "Größe",
+      "Eine einzelne .exe, etwa 34 MB"
+    ],
+    [
+      "Daten",
+      "Dokumente\\CX Board, eine Datei pro Board"
+    ]
+  ]
+}

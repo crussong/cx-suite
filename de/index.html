@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CX Suite</title>
+<meta name="description" content="CX Suite – schnelle, fokussierte Windows-Apps in einem einheitlichen Stil: Videoplayer, Bildbetrachter, Whiteboard, Screenshot-Galerie, Notizen, Musik und mehr.">
+<meta name="theme-color" content="#ff5a3c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CX Suite">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="CX Suite – dein Desktop, ein Stil">
+<meta property="og:description" content="Schnelle, kostenlose Windows-Apps in einem dunklen Stil: Video, Bildschirmaufnahme, Spiele, Bilder, Notizen, Dokumente, Tabellen, PDFs, Archive, Musik und mehr. Ohne Konto, ohne Werbung, ohne Setup.">
+<meta property="og:url" content="https://crussong.github.io/cx-suite/de/">
+<meta property="og:image" content="https://crussong.github.io/cx-suite/og/site-de.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CX Suite">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://crussong.github.io/cx-suite/">
+<link rel="alternate" hreflang="de" href="https://crussong.github.io/cx-suite/de/">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#"><img src="../assets/cx-logo-orange.svg" alt="">CX Suite</a>
+  <div class="links">
+    <a href="#apps" class="keep">Apps</a>
+    <a href="#start">Installieren</a>
+    <a href="#fragen">FAQ</a>
+    <a class="lang" href="../" hreflang="en" lang="en" title="English" onclick="try{localStorage.setItem('cx-lang','en')}catch(e){}">EN</a>
+  </div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <span class="label">Windows 10 &amp; 11 · kostenlos</span>
+    <h1>Dein Desktop.<br>Ein <em>Stil</em>.</h1>
+    <p class="lead">CX Suite ist eine Sammlung schneller Windows-Apps für den Alltag: Videos, Bildschirmaufnahmen, deine Spielebibliothek, ein Leistungs-Overlay im Spiel, Bilder, Screenshots, Notizen, Dokumente, Tabellen, PDFs, Archive, Musik, Audiogeräte, Dateisuche, ein Rechner, Speicherplatz, ein Whiteboard. Alles im selben dunklen Look, auf Deutsch oder Englisch – ohne Konto, ohne Werbung, ohne Setup-Assistent.</p>
+    <div class="btns">
+      <a class="btn primary" data-dl="CX-Hub-Windows.zip" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>CX Hub holen</a>
+      <a class="btn" href="#apps">Alle Apps ansehen</a>
+    </div>
+    <div class="meta">Der Hub installiert und aktualisiert alle anderen Apps für dich.</div>
+    <div class="dock" id="dock"></div>
+  </div>
+  <img class="logo" src="../assets/cx-logo-orange.svg" alt="CX Logo">
+</div></header>
+
+<section id="apps"><div class="wrap">
+  <div class="head">
+    <div><span class="label">Die Apps</span><h2>Was drin ist</h2></div>
+    <p>Jede App läuft für sich, ohne Installation. Leg sie nach <code>C:\CX</code> oder lass das den Hub machen.</p>
+  </div>
+  <div class="hubcard">
+    <img src="../assets/icons/hub.png" alt="">
+    <div>
+      <span class="tag" style="color:var(--accent);font-weight:600;font-size:13px">Hier anfangen</span>
+      <h3>CX Hub</h3>
+      <p>Wohnt im Infobereich. Startet jede App (<kbd>Strg</kbd>+<kbd>Alt</kbd>+<kbd>C</kbd>), erkennt neue Downloads und installiert Updates mit einem Klick, verknüpft die Apps mit Windows („Öffnen mit“) und behält die vorige Version als Sicherung.</p>
+    </div>
+    <div class="acts"><a class="btn ghost" id="hubmore" href="apps/hub/" hidden>Details</a><a class="btn primary" data-dl="CX-Hub-Windows.zip" href="#">Download · <span data-size="CX-Hub-Windows.zip"></span></a></div>
+  </div>
+  <div style="height:16px"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="start"><div class="wrap">
+  <div class="head">
+    <div><span class="label">Installieren</span><h2>Drei Schritte</h2></div>
+    <p>Kein Setup, keine Adminrechte. Alles bleibt in einem Ordner.</p>
+  </div>
+  <div class="steps">
+    <div class="step"><h3>Hub holen</h3><p>Lade <b>CX-Hub-Windows.zip</b> herunter, entpacke sie und leg <code>CX-Hub.exe</code> nach <code>C:\CX</code> (den Ordner einfach anlegen). Starte sie.</p></div>
+    <div class="step"><h3>Apps holen</h3><p>Klick im Hub auf eine graue App, um sie zu installieren. Oder lade ZIPs von dieser Seite herunter und lass sie im Download-Ordner liegen – der Hub bemerkt sie und installiert sie.</p></div>
+    <div class="step"><h3>Los</h3><p>Starte die Apps über das Hub-Symbol im Infobereich. Gibt es ein Update, sagt dir der Hub Bescheid – ein Klick installiert es.</p></div>
+  </div>
+</div></section>
+
+
+<section id="fragen"><div class="wrap">
+  <div class="head"><div><span class="label">FAQ</span><h2>Gut zu wissen</h2></div></div>
+  <details><summary>Windows sagt: „Der Computer wurde durch Windows geschützt“</summary><div class="a">
+    <p>Die Apps sind nicht code-signiert (das kostet Geld), deshalb kennt SmartScreen sie noch nicht. Klick auf <b>Weitere Informationen</b>, dann auf <b>Trotzdem ausführen</b>. Das passiert nur beim ersten Start jeder App.</p></div></details>
+  <details><summary>Brauche ich noch etwas?</summary><div class="a">
+    <p>Nein. Hub, View und Video sind native Windows-Programme. Die anderen Apps bringen ihre eigene Laufzeit mit und nutzen WebView2, das bei Windows 10 und 11 schon dabei ist.</p>
+    <p>CX Video braucht einen aktuellen Grafiktreiber (NVIDIA, AMD oder Intel).</p></div></details>
+  <details><summary>Wo landen meine Daten?</summary><div class="a">
+    <p>Nur auf deinem PC: Einstellungen in <code>%LOCALAPPDATA%</code>, Boards in <code>Dokumente\CX Board</code>, Screenshots in <code>Bilder\CX Shots</code> und <code>Bilder\CX Video</code>, Aufnahmen in <code>Videos\CX Clip</code>, optionale Overlay-Sitzungsprotokolle in <code>Dokumente\CX Overlay</code>. Kein Konto, keine Cloud, keine Telemetrie. Online nur für das, was du erwartest: CX Hub fragt bei GitHub nach Updates und lädt die Apps, die du installierst (die Prüfung lässt sich abschalten), und CX Games kann fehlende Steam-Cover von Steam laden (ebenfalls abschaltbar).</p></div></details>
+  <details><summary>Kann ich die Sprache umstellen?</summary><div class="a">
+    <p>Ja. Jede App spricht Deutsch und Englisch und startet in deiner Windows-Sprache. Wähl <b>Deutsch</b> oder <b>English</b> in den Einstellungen oder im Menü einer beliebigen App oder im Hub – die Wahl gilt für alle CX-Apps.</p></div></details>
+  <details><summary>Wie entferne ich eine App?</summary><div class="a">
+    <p>Lösch ihre EXE aus <code>C:\CX</code>. Die „Öffnen mit“-Einträge entfernt die Datei <code>…-unregister.reg</code> aus ihrer ZIP.</p></div></details>
+  <details><summary>Lizenzen</summary><div class="a">
+    <p>CX Video nutzt <a href="https://mpv.io">libmpv</a> aus dem mpv-Projekt (GPL/LGPL, Quellcode: <a href="https://github.com/mpv-player/mpv">github.com/mpv-player/mpv</a>; Windows-Build von <a href="https://github.com/shinchiro/mpv-winbuild-cmake">shinchiro/mpv-winbuild-cmake</a>). Schriften: Inter und Space Grotesk (SIL Open Font License).</p></div></details>
+</div></section>
+
+<footer><div class="wrap">
+  <span>CX Suite · Deutsch &amp; Englisch · für meinen eigenen Desktop gebaut, mit allen geteilt.</span>
+  <span><a href="https://github.com/crussong/cx-suite/releases">Alle Releases</a></span>
+</div></footer>
+
+<script>
+// Downloads come from the newest GitHub release of this repository.
+const REL = "https://github.com/crussong/cx-suite/releases/latest/download/";
+// @apps-begin (generated by tools/build_pages.py from apps/apps.json)
+const SIZES = {"CX-Hub-Windows.zip": "0,5 MB", "CX-Video-Windows.zip": "47 MB", "CX-Clip-Windows.zip": "37 MB", "CX-Games-Windows.zip": "36 MB", "CX-Overlay-Windows.zip": "37 MB", "CX-View-Windows.zip": "0,2 MB", "CX-Board-Windows.zip": "30 MB", "CX-Shots-Windows.zip": "30 MB", "CX-Note-Windows.zip": "30 MB", "CX-Write-Windows.zip": "30 MB", "CX-Sheet-Windows.zip": "30 MB", "CX-Shutdown-Windows.zip": "0,2 MB", "CX-Find-Windows.zip": "0,3 MB", "CX-Calc-Windows.zip": "0,2 MB", "CX-Space-Windows.zip": "0,4 MB", "CX-Zip-Windows.zip": "1,4 MB", "CX-Sound-Windows.zip": "0,3 MB", "CX-PDF-Windows.zip": "4,3 MB", "CX-Player-Windows.zip": "30 MB", "CX-Meta-Windows.zip": "30 MB", "CX-Canvas-Windows.zip": "30 MB", "CX-Convert-Windows.zip": "32 MB"};
+const HUB_PAGE = true;
+const APPS = [
+ {
+  "id": "video",
+  "name": "CX Video",
+  "tag": "Videoplayer",
+  "ver": "1.2.0",
+  "file": "CX-Video-Windows.zip",
+  "size": "47 MB",
+  "text": "Spielt praktisch alles ab: MKV, HEVC, AV1, HDR, gestylte ASS-Untertitel. Der ganze Ordner als Playlist, macht da weiter, wo du aufgehört hast.",
+  "chips": [
+   "libmpv",
+   "Hardware-Dekodierung",
+   "Kapitel",
+   "Spuren"
+  ],
+  "page": true
+ },
+ {
+  "id": "clip",
+  "name": "CX Clip",
+  "tag": "Bildschirmaufnahme",
+  "ver": "1.1.0",
+  "file": "CX-Clip-Windows.zip",
+  "size": "37 MB",
+  "text": "Nimm deinen Bildschirm, ein Fenster oder einen Bereich mit Ton auf – oder sichere die letzten 30 Sekunden mit einem Hotkey. Clips kürzen und in GIFs verwandeln.",
+  "chips": [
+   "Instant Replay",
+   "Hardware-H.264",
+   "Kürzen",
+   "GIF-Export"
+  ],
+  "page": true
+ },
+ {
+  "id": "games",
+  "name": "CX Games",
+  "tag": "Spielebibliothek",
+  "ver": "1.1.0",
+  "file": "CX-Games-Windows.zip",
+  "size": "36 MB",
+  "isNew": true,
+  "text": "Alle deine Spiele aus Steam, Epic, GOG, Ubisoft, EA und Xbox in einer Bibliothek, mit Spielzeit, Covern und deinen Screenshots und Clips pro Spiel.",
+  "chips": [
+   "Alle Launcher",
+   "Spielzeit",
+   "Cover",
+   "Screenshots & Clips"
+  ],
+  "page": true
+ },
+ {
+  "id": "overlay",
+  "name": "CX Overlay",
+  "tag": "Leistungs-Overlay",
+  "ver": "1.1.0",
+  "file": "CX-Overlay-Windows.zip",
+  "size": "37 MB",
+  "isNew": true,
+  "text": "Eine kleine, aufgeräumte Anzeige im Spiel für FPS, Frametimes, CPU- und GPU-Last, GPU-Temperatur, VRAM, RAM und die Uhrzeit. Ohne Eingriff ins Spiel, mit einem Hotkey ein- und ausgeblendet.",
+  "chips": [
+   "FPS & 1 % Low",
+   "GPU-Temperatur",
+   "3 Layouts",
+   "Kein Eingriff ins Spiel"
+  ],
+  "page": true
+ },
+ {
+  "id": "view",
+  "name": "CX View",
+  "tag": "Bildbetrachter",
+  "ver": "1.4.0",
+  "file": "CX-View-Windows.zip",
+  "size": "0,2 MB",
+  "text": "Öffnet Bilder sofort. Blättert in derselben Reihenfolge wie dein Explorer-Fenster und kopiert direkt in Discord.",
+  "chips": [
+   "0,4 MB",
+   "HEIC · WebP · AVIF",
+   "GIF",
+   "Diashow"
+  ],
+  "page": true
+ },
+ {
+  "id": "board",
+  "name": "CX Board",
+  "tag": "Whiteboard",
+  "ver": "1.2.0",
+  "file": "CX-Board-Windows.zip",
+  "size": "30 MB",
+  "text": "Eine endlose Fläche für Ideen: Haftnotizen, Formen, Pfeile, Mindmaps, Stift, Vorlagen und Präsentieren in Rahmen.",
+  "chips": [
+   "Mindmaps",
+   "Vorlagen",
+   "PNG/SVG-Export",
+   ".cxboard"
+  ],
+  "page": true
+ },
+ {
+  "id": "shots",
+  "name": "CX Shots",
+  "tag": "Fotomodus-Galerie",
+  "ver": "1.2.0",
+  "file": "CX-Shots-Windows.zip",
+  "size": "30 MB",
+  "text": "Spiele-Screenshots nach Spiel sortiert, mit Covern. Zuschneiden, umbenennen und direkt an Discord schicken.",
+  "chips": [
+   "Steam · NVIDIA · Xbox",
+   "Zuschneiden",
+   "Discord-Webhook"
+  ],
+  "page": true
+ },
+ {
+  "id": "note",
+  "name": "CX Note",
+  "tag": "Texteditor",
+  "ver": "1.4.0",
+  "file": "CX-Note-Windows.zip",
+  "size": "30 MB",
+  "text": "Ein schneller Texteditor mit Tabs, Formatierung und Live-Vorschau. Behält die Kodierung deiner Dateien und holt ungespeicherte Notizen zurück.",
+  "chips": [
+   "Tabs",
+   "Live-Vorschau",
+   "Vorlagen",
+   "UTF-8 · ANSI · UTF-16"
+  ],
+  "page": true
+ },
+ {
+  "id": "write",
+  "name": "CX Write",
+  "tag": "Textverarbeitung",
+  "ver": "1.1.0",
+  "file": "CX-Write-Windows.zip",
+  "size": "30 MB",
+  "isNew": true,
+  "text": "Schreib auf echten Seiten: Formatvorlagen, Listen, Tabellen, Bilder, Kopf- und Fußzeilen, ein Inhaltsverzeichnis, Rechtschreibprüfung, PDF-Export und Word-Dateien (.docx).",
+  "chips": [
+   "Word-Dateien",
+   "PDF",
+   "Rechtschreibprüfung",
+   "Inhaltsverzeichnis"
+  ],
+  "page": true
+ },
+ {
+  "id": "sheet",
+  "name": "CX Sheet",
+  "tag": "Tabellenkalkulation",
+  "ver": "1.1.0",
+  "file": "CX-Sheet-Windows.zip",
+  "size": "30 MB",
+  "isNew": true,
+  "text": "Rechne mit mehr als 150 Funktionen, mehreren Blättern, Zahlenformaten, bedingter Formatierung, Filtern, Diagrammen, PDF-Export und Excel-Dateien (.xlsx).",
+  "chips": [
+   "Excel-Dateien",
+   "Diagramme",
+   "Filtern & Sortieren",
+   "PDF"
+  ],
+  "page": true
+ },
+ {
+  "id": "shutdown",
+  "name": "CX Shutdown",
+  "tag": "Ausschalt-Timer",
+  "ver": "1.1.0",
+  "file": "CX-Shutdown-Windows.zip",
+  "size": "0,2 MB",
+  "isNew": true,
+  "text": "Fährt den PC nach einem Countdown oder zu einer Uhrzeit herunter, startet neu, geht in den Energiesparmodus oder Ruhezustand, meldet ab oder sperrt – mit Vorwarnung in der letzten Minute.",
+  "chips": [
+   "Countdown",
+   "Uhrzeit",
+   "6 Aktionen",
+   "Infobereich"
+  ],
+  "page": true
+ },
+ {
+  "id": "find",
+  "name": "CX Find",
+  "tag": "Dateisuche",
+  "ver": "1.1.0",
+  "file": "CX-Find-Windows.zip",
+  "size": "0,3 MB",
+  "isNew": true,
+  "text": "Findet Dateien und Ordner auf allen Laufwerken, während du tippst, hält seinen Index selbst aktuell und zeigt eine Vorschau von Bildern, Videos, Musik und Text.",
+  "chips": [
+   "Sofort",
+   "Live-Index",
+   "Vorschau",
+   "Filter"
+  ],
+  "page": true
+ },
+ {
+  "id": "calc",
+  "name": "CX Calc",
+  "tag": "Taschenrechner",
+  "ver": "1.1.0",
+  "file": "CX-Calc-Windows.zip",
+  "size": "0,2 MB",
+  "isNew": true,
+  "text": "Ein Taschenrechner, der 0,1 + 0,2 richtig rechnet: exakt auf 40 Stellen, mit Standard-, Wissenschafts- und Programmierermodus, Verlauf und Speicher.",
+  "chips": [
+   "Exakt",
+   "Wissenschaftlich",
+   "Programmierer",
+   "Verlauf"
+  ],
+  "page": true
+ },
+ {
+  "id": "space",
+  "name": "CX Space",
+  "tag": "Speicherplatz",
+  "ver": "1.1.0",
+  "file": "CX-Space-Windows.zip",
+  "size": "0,4 MB",
+  "isNew": true,
+  "text": "Sieh, was deine Laufwerke füllt: eine Treemap, nach Dateityp gefärbt, die größten Dateien, Duplikate und was seit dem letzten Scan gewachsen ist.",
+  "chips": [
+   "Treemap",
+   "Duplikate",
+   "Verlauf",
+   "Aufräumen"
+  ],
+  "page": true
+ },
+ {
+  "id": "zip",
+  "name": "CX Zip",
+  "tag": "Archive",
+  "ver": "1.2.0",
+  "file": "CX-Zip-Windows.zip",
+  "size": "1,4 MB",
+  "isNew": true,
+  "text": "Archive öffnen, entpacken und erstellen – ZIP, 7z, RAR, TAR, ISO und mehr – mit Vorschau, AES-256-Passwörtern und Einträgen im Explorer-Menü.",
+  "chips": [
+   "ZIP & 7z",
+   "RAR",
+   "Vorschau",
+   "Explorer-Menü"
+  ],
+  "page": true
+ },
+ {
+  "id": "sound",
+  "name": "CX Sound",
+  "tag": "Ton",
+  "ver": "1.1.0",
+  "file": "CX-Sound-Windows.zip",
+  "size": "0,3 MB",
+  "isNew": true,
+  "text": "Lautsprecher und Kopfhörer mit einem Klick wechseln, die Lautstärke pro App einstellen und das Mikrofon per Tastenkürzel stumm schalten – direkt aus dem Infobereich.",
+  "chips": [
+   "Ausgabe wechseln",
+   "Lautstärke pro App",
+   "Mikrofon-Kürzel",
+   "Infobereich"
+  ],
+  "page": true
+ },
+ {
+  "id": "pdf",
+  "name": "CX PDF",
+  "tag": "PDF",
+  "ver": "1.1.0",
+  "file": "CX-PDF-Windows.zip",
+  "size": "4,3 MB",
+  "isNew": true,
+  "text": "PDFs lesen, durchsuchen und drucken, Seiten umsortieren, drehen und löschen, Dateien zusammenfügen und aufteilen und Bilder zu PDFs machen – schnell und ohne Werbung.",
+  "chips": [
+   "Betrachter",
+   "Seitenwerkzeuge",
+   "Zusammenfügen & Aufteilen",
+   "Bilder zu PDF"
+  ],
+  "page": true
+ },
+ {
+  "id": "player",
+  "name": "CX Player",
+  "tag": "Musik",
+  "ver": "1.7.0",
+  "file": "CX-Player-Windows.zip",
+  "size": "30 MB",
+  "text": "Ein schlanker Musikplayer mit Playlist per Drag & Drop, Cover und Tastatursteuerung.",
+  "chips": [
+   "MP3 · FLAC · M4A",
+   "Playlist",
+   "Medientasten"
+  ],
+  "page": true
+ },
+ {
+  "id": "meta",
+  "name": "CX Meta",
+  "tag": "Musik-Tags",
+  "ver": "1.7.0",
+  "file": "CX-Meta-Windows.zip",
+  "size": "30 MB",
+  "text": "Titel, Interpret, Album und Cover bearbeiten – auch für viele Dateien auf einmal.",
+  "chips": [
+   "ID3",
+   "FLAC · OGG · M4A",
+   "Stapelbearbeitung"
+  ],
+  "page": true
+ },
+ {
+  "id": "canvas",
+  "name": "CX Canvas",
+  "tag": "PSD-Betrachter",
+  "ver": "1.5.0",
+  "file": "CX-Canvas-Windows.zip",
+  "size": "30 MB",
+  "text": "Photoshop-Dateien ohne Photoshop öffnen: Ebenen durchsehen, ein- und ausblenden, exportieren.",
+  "chips": [
+   "PSD",
+   "Ebenen",
+   "PNG-Export"
+  ],
+  "page": true
+ },
+ {
+  "id": "convert",
+  "name": "CX Convert",
+  "tag": "Bildkonverter",
+  "ver": "1.3.0",
+  "file": "CX-Convert-Windows.zip",
+  "size": "32 MB",
+  "text": "Bilder umwandeln, in der Größe ändern und stapelweise speichern – vorher mit Vorschau.",
+  "chips": [
+   "WebP · AVIF · JPG · PNG",
+   "Größe ändern",
+   "Stapelbearbeitung"
+  ],
+  "page": true
+ }
+];
+// @apps-end
+const dl = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>';
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function card(a){
+  const page = a.page ? `apps/${a.id}/` : "";
+  const title = page ? `<a class="stretch" href="${page}">${esc(a.name)}</a>` : esc(a.name);
+  return `<article class="card">${a.isNew?'<span class="badge">Neu</span>':''}
+    <div class="top"><img src="${a.icon||"../assets/icons/"+a.id+".png"}" alt=""><div><h3>${title}</h3><div class="tag">${esc(a.tag)}</div></div></div>
+    <p>${esc(a.text)}</p>
+    <ul>${a.chips.map(c=>`<li>${esc(c)}</li>`).join("")}</ul>
+    <div class="foot"><span class="ver">v${a.ver} · ${SIZES[a.file]||""}</span><span class="acts">${page?`<a class="btn ghost" href="${page}">Details</a>`:""}<a class="btn" href="${REL+a.file}">${dl}Download</a></span></div>
+  </article>`;
+}
+document.getElementById("grid").innerHTML = APPS.map(card).join("");
+const pageOf = id => id==="hub" ? (HUB_PAGE?"apps/hub/":"#apps") : (APPS.find(a=>a.id===id)?.page ? `apps/${id}/` : "#apps");
+document.getElementById("dock").innerHTML = ["hub",...APPS.map(a=>a.id)].map(id=>`<a href="${pageOf(id)}"><img src="../assets/icons/${id}.png" alt="${id}"></a>`).join("");
+if (HUB_PAGE) document.getElementById("hubmore").hidden = false;
+document.querySelectorAll("[data-dl]").forEach(a => a.href = REL + a.dataset.dl);
+document.querySelectorAll("[data-size]").forEach(s => s.textContent = SIZES[s.dataset.size] || "");
+</script>
+</body>
+</html>

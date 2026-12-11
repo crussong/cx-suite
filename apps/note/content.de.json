@@ -1,0 +1,161 @@
+{
+  "id": "note",
+  "card": {
+    "tag": "Texteditor",
+    "text": "Ein schneller Texteditor mit Tabs, Formatierung und Live-Vorschau. Behält die Kodierung deiner Dateien und holt ungespeicherte Notizen zurück.",
+    "chips": [
+      "Tabs",
+      "Live-Vorschau",
+      "Vorlagen",
+      "UTF-8 · ANSI · UTF-16"
+    ]
+  },
+  "tagline": "Ein schneller Texteditor mit Formatierung und Live-Vorschau",
+  "intro": "CX Note ist ein schlanker Texteditor fürs tägliche Schreiben: Notizen, Listen, Pläne, Briefe und Beiträge. Er öffnet reine Textdateien, ohne ihre Kodierung oder Zeilenenden anzufassen – und wenn du mehr willst, gibt es Formatierung, Tabellen und Bilder mit einer Live-Vorschau direkt neben deinem Text.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Geteilte Ansicht: links dein Text, rechts das formatierte Ergebnis",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Reine Textdateien öffnen sich, wie sie sind, samt Kodierung und Zeilenenden",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Die Vorschau zum Lesen des fertigen Dokuments",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Suchen und Ersetzen mit Trefferzahl",
+      "mock": false
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Export: formatiert, als HTML oder als reiner Text kopieren oder als Datei speichern",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "text",
+      "title": "Ein richtiger Texteditor",
+      "text": "Öffnet und speichert TXT, MD, LOG, INI, CSV, JSON und andere Textdateien, mit Tabs, Zeilenumbruch, Zoom und wahlweise Festbreiten- oder normaler Schrift."
+    },
+    {
+      "icon": "shield",
+      "title": "Behält deine Kodierung",
+      "text": "Liest und schreibt UTF-8, UTF-8 mit BOM, ANSI (Windows-1252) und UTF-16, mit CRLF- oder LF-Zeilenenden. Beides stellst du in der Statusleiste um."
+    },
+    {
+      "icon": "eye",
+      "title": "Live-Vorschau",
+      "text": "Ansicht Text, Geteilt oder Vorschau. Formatierungen werden im Editor hervorgehoben und daneben schon beim Tippen fertig angezeigt."
+    },
+    {
+      "icon": "edit",
+      "title": "Formatierungsleiste",
+      "text": "Fett, kursiv, Farben, Größen, Überschriften, Links, Bilder, Zitate, Code, Listen, Ausrichtung und Tabellen mit einem Klick oder Strg+B / I / U / K."
+    },
+    {
+      "icon": "list",
+      "title": "Vorlagen",
+      "text": "Starte mit einer fertigen Vorlage und füll ein kurzes Formular aus, oder speichere einen beliebigen Tab als eigene Vorlage mit Platzhaltern."
+    },
+    {
+      "icon": "share",
+      "title": "Export",
+      "text": "Kopier formatierten Text für Word oder E-Mails, kopier als HTML oder ganz ohne Tags, oder speichere eine HTML-Datei."
+    },
+    {
+      "icon": "search",
+      "title": "Suchen und Ersetzen",
+      "text": "Suche mit Trefferzahl, optional mit Groß-/Kleinschreibung, einen oder alle Treffer ersetzen."
+    },
+    {
+      "icon": "refresh",
+      "title": "Nichts geht verloren",
+      "text": "Ungespeicherte Notizen sind beim nächsten Start der App wieder da. Schaltest du das ab, fragt CX Note stattdessen vor dem Schließen nach."
+    },
+    {
+      "icon": "copy",
+      "title": "Ein Fenster, viele Tabs",
+      "text": "Dateien, die du aus dem Explorer öffnest, kommen als neue Tabs ins schon offene Fenster."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Strg+N",
+      "Neuer Tab"
+    ],
+    [
+      "Strg+O",
+      "Öffnen"
+    ],
+    [
+      "Strg+S",
+      "Speichern (Strg+Umschalt+S: Speichern unter)"
+    ],
+    [
+      "Strg+W",
+      "Tab schließen"
+    ],
+    [
+      "Strg+Tab",
+      "Nächster Tab"
+    ],
+    [
+      "Strg+Umschalt+N",
+      "Neu aus Vorlage"
+    ],
+    [
+      "Strg+F / Strg+H",
+      "Suchen / Ersetzen"
+    ],
+    [
+      "F3",
+      "Weitersuchen"
+    ],
+    [
+      "Strg+B / I / U",
+      "Fett, kursiv, unterstrichen"
+    ],
+    [
+      "Strg+K",
+      "Link einfügen"
+    ],
+    [
+      "Strg+E",
+      "Ansicht wechseln: Text, Geteilt, Vorschau"
+    ],
+    [
+      "F1",
+      "BB-Code-Hilfe"
+    ]
+  ],
+  "details": [
+    [
+      "Öffnet",
+      "TXT, BBCode, MD, LOG, INI, NFO, CSV, JSON und andere Textdateien"
+    ],
+    [
+      "Kodierungen",
+      "UTF-8, UTF-8 mit BOM, ANSI (Windows-1252), UTF-16 LE/BE"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 oder 11 (64 Bit) mit der WebView2 Runtime"
+    ],
+    [
+      "Download",
+      "Etwa 30 MB (ZIP), eine einzelne EXE, keine Installation"
+    ],
+    [
+      "Daten",
+      "Einstellungen und ungespeicherte Notizen in %LOCALAPPDATA%\\CX Note"
+    ]
+  ]
+}

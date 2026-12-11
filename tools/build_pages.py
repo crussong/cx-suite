@@ -4,8 +4,10 @@
 Sources:  apps/apps.json            list of apps (name, version, download, card text)
           apps/<id>/content.json   page content (tagline, intro, screenshots, features, ...)
           apps/<id>/shot-N.webp    screenshots
-Output:   apps/<id>/index.html     one page per app
-          index.html               the app data between the @apps-begin / @apps-end markers
+          apps/<id>/content.de.json German text of the page plus the German card ("card": tag/text/chips)
+Output:   apps/<id>/index.html     one page per app (English)
+          de/apps/<id>/index.html  the same page in German (screenshots are shared)
+          index.html, de/index.html the app data between the @apps-begin / @apps-end markers
 
 Run from anywhere:  python3 tools/build_pages.py
 """
@@ -122,11 +124,65 @@ PAGE_CSS = """
 
 DL_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>'
 
-def page(a, c, apps):
+SITE = "https://crussong.github.io/cx-suite/"
+# Page chrome in both languages. English pages live in apps/<id>/, German ones in de/apps/<id>/.
+UI = {
+ "en": dict(all_apps="All apps", install="Install", faq="FAQ", apps="Apps", shots_label="Screenshots", shots_h="A closer look",
+            feat_label="Features", feat_h="What it does", keys_h="Keyboard shortcuts", det_h="Details", more_h="More apps",
+            version="Version", lang_k="Language", lang_v="German or English – switch it in the app (default: the Windows language)",
+            hub_note="Tip: with CX Hub, just download the ZIP – the Hub installs it.", win="Windows 10 &amp; 11",
+            mock="Preview", mock_t="Recreated from the app’s layout – the real window looks the same",
+            footer="CX Suite · German &amp; English · built for my own desktop, shared with everyone.", releases="All releases",
+            close="Close", prev="Previous", next="Next", other="Deutsch", other_short="DE", other_code="de"),
+ "de": dict(all_apps="Alle Apps", install="Installieren", faq="FAQ", apps="Apps", shots_label="Screenshots", shots_h="Genauer hingeschaut",
+            feat_label="Funktionen", feat_h="Was sie kann", keys_h="Tastenkürzel", det_h="Details", more_h="Weitere Apps",
+            version="Version", lang_k="Sprache", lang_v="Deutsch oder Englisch – umschaltbar in der App (Standard: die Windows-Sprache)",
+            hub_note="Tipp: Mit CX Hub lädst du einfach die ZIP herunter – der Hub installiert sie.", win="Windows 10 &amp; 11",
+            mock="Vorschau", mock_t="Nach dem Layout der App nachgebaut – das echte Fenster sieht genauso aus",
+            footer="CX Suite · Deutsch &amp; Englisch · für meinen eigenen Desktop gebaut, mit allen geteilt.", releases="Alle Releases",
+            close="Schließen", prev="Zurück", next="Weiter", other="English", other_short="EN", other_code="en"),
+}
+
+def og_meta(title, desc, url, img, lang):
+    """Link previews (Discord, Slack, X, …): large image card in the CX accent colour."""
+    return "\n".join([
+        '<meta name="theme-color" content="#ff5a3c">',
+        '<meta property="og:type" content="website">',
+        '<meta property="og:site_name" content="CX Suite">',
+        f'<meta property="og:locale" content="{"de_DE" if lang == "de" else "en_US"}">',
+        f'<meta property="og:title" content="{e(title)}">',
+        f'<meta property="og:description" content="{e(desc)}">',
+        f'<meta property="og:url" content="{e(url)}">',
+        f'<meta property="og:image" content="{e(img)}">',
+        '<meta property="og:image:width" content="1200">',
+        '<meta property="og:image:height" content="630">',
+        f'<meta property="og:image:alt" content="{e(title)}">',
+        '<meta name="twitter:card" content="summary_large_image">'])
+
+def size_txt(size, lang):
+    return size.replace(".", ",") if lang == "de" else size
+
+# Language switch: remembers the choice; English pages send German browsers to /de/ once, unless English was chosen.
+def lang_head(lang, other_href):
+    if lang != "en":
+        return ""
+    return ('<script>try{if(!localStorage.getItem("cx-lang")&&/^de\\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||""))'
+            f'location.replace("{other_href}"+location.hash)}}catch(e){{}}</script>')
+
+def lang_link(L, href):
+    return (f'<a class="lang" href="{href}" hreflang="{L["other_code"]}" lang="{L["other_code"]}" title="{L["other"]}" '
+            f'onclick="try{{localStorage.setItem(\'cx-lang\',\'{L["other_code"]}\')}}catch(e){{}}">{L["other_short"]}</a>')
+
+def page(a, c, apps, lang="en"):
+    L = UI[lang]
+    up = "../../" if lang == "en" else "../../../"          # to the site root
+    home = "../../"                                           # to this language's start page
+    shotdir = "" if lang == "en" else f"{up}apps/{a['id']}/"
+    other_href = f"../../de/apps/{a['id']}/" if lang == "en" else f"../../../apps/{a['id']}/"
     shots = c.get("screenshots", [])
     def fig(i, s, cls=""):
-        mock = '<span class="mock" title="Recreated from the app’s layout – the real window looks the same">Preview</span>' if s.get("mock") else ""
-        return (f'<figure class="shot {cls}" data-i="{i}"><img src="{e(s["file"])}" alt="{e(s.get("caption",""))}" loading="{"eager" if i==0 else "lazy"}" width="1440" height="900">'
+        mock = f'<span class="mock" title="{L["mock_t"]}">{L["mock"]}</span>' if s.get("mock") else ""
+        return (f'<figure class="shot {cls}" data-i="{i}"><img src="{e(shotdir + s["file"])}" alt="{e(s.get("caption",""))}" loading="{"eager" if i==0 else "lazy"}" width="1440" height="900">'
                 f'{mock}<figcaption>{e(s.get("caption",""))}</figcaption></figure>')
     hero = fig(0, shots[0], "lead") if shots else ""
     gallery = "".join(fig(i, s) for i, s in enumerate(shots) if i > 0)
@@ -134,56 +190,60 @@ def page(a, c, apps):
     sc = c.get("shortcuts") or []
     det = c.get("details") or []
     det_rows = "".join(f"<tr><td>{e(k)}</td><td>{e(v)}</td></tr>" for k, v in det)
-    det_rows += f'<tr><td>Version</td><td>{e(a["ver"])}</td></tr>' if not any(k.lower()=="version" for k,_ in det) else ""
-    sc_html = ('<div class="box"><h3>Keyboard shortcuts</h3><table class="rows">' +
+    det_rows += f'<tr><td>{L["lang_k"]}</td><td>{L["lang_v"]}</td></tr>'
+    det_rows += f'<tr><td>{L["version"]}</td><td>{e(a["ver"])}</td></tr>' if not any(k.lower()=="version" for k,_ in det) else ""
+    sc_html = (f'<div class="box"><h3>{L["keys_h"]}</h3><table class="rows">' +
                "".join(f"<tr><td>{keys(k)}</td><td>{e(d)}</td></tr>" for k, d in sc) + "</table></div>") if sc else ""
-    det_html = f'<div class="box"><h3>Details</h3><table class="rows">{det_rows}</table></div>'
+    det_html = f'<div class="box"><h3>{L["det_h"]}</h3><table class="rows">{det_rows}</table></div>'
     lower = f'<div class="two">{sc_html}{det_html}</div>' if sc else f'<div class="two">{det_html}</div>'
-    more = "".join(f'<a href="../{o["id"]}/"><img src="../../assets/icons/{o["id"]}.png" alt="">{e(o["name"])}</a>' for o in apps if o["id"] != a["id"])
-    hub_note = "" if a.get("hub") else '<div class="meta" style="color:var(--dim);font-size:13px">Tip: with CX Hub, just download the ZIP – the Hub installs it.</div>'
-    shots_js = json.dumps([{"src": s["file"], "cap": s.get("caption", "")} for s in shots], ensure_ascii=False).replace("</", "<\\/")
+    more = "".join(f'<a href="../{o["id"]}/"><img src="{up}assets/icons/{o["id"]}.png" alt="">{e(o["name"])}</a>' for o in apps if o["id"] != a["id"])
+    hub_note = "" if a.get("hub") else f'<div class="meta" style="color:var(--dim);font-size:13px">{L["hub_note"]}</div>'
+    shots_js = json.dumps([{"src": shotdir + s["file"], "cap": s.get("caption", "")} for s in shots], ensure_ascii=False).replace("</", "<\\/")
     desc = c.get("tagline") or a["text"]
+    en_url, de_url = f'{SITE}apps/{a["id"]}/', f'{SITE}de/apps/{a["id"]}/'
     return f"""<!doctype html>
-<html lang="en">
+<html lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(a["name"])} · CX Suite</title>
+{lang_head(lang, other_href)}
 <meta name="description" content="{e(a["name"])} – {e(desc)}">
-<meta property="og:title" content="{e(a["name"])} · CX Suite">
-<meta property="og:description" content="{e(desc)}">
-{f'<meta property="og:image" content="{e(shots[0]["file"])}">' if shots else ""}
-<link rel="icon" href="../../assets/icons/{a["id"]}.png">
+{og_meta(f'{a["name"]} · CX Suite', desc, de_url if lang == "de" else en_url, f'{SITE}og/{a["id"]}-{lang}.jpg', lang)}
+<link rel="alternate" hreflang="en" href="{en_url}">
+<link rel="alternate" hreflang="de" href="{de_url}">
+<link rel="icon" href="{up}assets/icons/{a["id"]}.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/site.css">
-<link rel="stylesheet" href="../../assets/app.css">
+<link rel="stylesheet" href="{up}assets/site.css">
+<link rel="stylesheet" href="{up}assets/app.css">
 </head>
 <body>
 
 <nav><div class="wrap">
-  <a class="brand" href="../../"><img src="../../assets/cx-logo-orange.svg" alt="">CX Suite</a>
+  <a class="brand" href="{home}"><img src="{up}assets/cx-logo-orange.svg" alt="">CX Suite</a>
   <div class="links">
-    <a href="../../#apps" class="keep">All apps</a>
-    <a href="../../#start">Install</a>
-    <a href="../../#fragen">FAQ</a>
+    <a href="{home}#apps" class="keep">{L["all_apps"]}</a>
+    <a href="{home}#start">{L["install"]}</a>
+    <a href="{home}#fragen">{L["faq"]}</a>
+    {lang_link(L, other_href)}
   </div>
 </div></nav>
 
 <header class="apphero"><div class="wrap">
-  <div class="crumbs"><a href="../../#apps">Apps</a> / {e(a["name"])}</div>
+  <div class="crumbs"><a href="{home}#apps">{L["apps"]}</a> / {e(a["name"])}</div>
   <div style="height:22px"></div>
   <div class="apphead">
-    <img class="icon" src="../../assets/icons/{a["id"]}.png" alt="">
+    <img class="icon" src="{up}assets/icons/{a["id"]}.png" alt="">
     <div>
       <span class="label">{e(a["tag"])}</span>
       <h1>{e(a["name"])}</h1>
       <p class="tagline">{e(c.get("tagline", ""))}</p>
     </div>
     <div class="side">
-      <a class="btn primary" href="{REL + a["file"]}">{DL_SVG}Download · {e(a["size"])}</a>
-      <span class="ver">v{e(a["ver"])} · Windows 10 &amp; 11</span>
+      <a class="btn primary" href="{REL + a["file"]}">{DL_SVG}Download · {e(size_txt(a["size"], lang))}</a>
+      <span class="ver">v{e(a["ver"])} · {L["win"]}</span>
     </div>
   </div>
   <p class="intro">{e(c.get("intro", ""))}</p>
@@ -191,10 +251,10 @@ def page(a, c, apps):
   {hero}
 </div></header>
 
-{f'<section><div class="wrap"><div class="head"><div><span class="label">Screenshots</span><h2>A closer look</h2></div></div><div class="gallery">{gallery}</div></div></section>' if gallery else ""}
+{f'<section><div class="wrap"><div class="head"><div><span class="label">{L["shots_label"]}</span><h2>{L["shots_h"]}</h2></div></div><div class="gallery">{gallery}</div></div></section>' if gallery else ""}
 
 <section><div class="wrap">
-  <div class="head"><div><span class="label">Features</span><h2>What it does</h2></div></div>
+  <div class="head"><div><span class="label">{L["feat_label"]}</span><h2>{L["feat_h"]}</h2></div></div>
   <div class="feats">{feats}</div>
 </div></section>
 
@@ -203,16 +263,16 @@ def page(a, c, apps):
 </div></section>
 
 <section><div class="wrap">
-  <div class="head"><div><span class="label">CX Suite</span><h2>More apps</h2></div></div>
+  <div class="head"><div><span class="label">CX Suite</span><h2>{L["more_h"]}</h2></div></div>
   <div class="more">{more}</div>
 </div></section>
 
 <footer><div class="wrap">
-  <span>CX Suite · German &amp; English · built for my own desktop, shared with everyone.</span>
-  <span><a href="https://github.com/crussong/cx-suite/releases">All releases</a></span>
+  <span>{L["footer"]}</span>
+  <span><a href="https://github.com/crussong/cx-suite/releases">{L["releases"]}</a></span>
 </div></footer>
 
-<div class="lb" id="lb" role="dialog" aria-modal="true"><button class="x" aria-label="Close">×</button><button class="prev" aria-label="Previous">‹</button><img alt=""><div class="cap"></div><button class="next" aria-label="Next">›</button></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true"><button class="x" aria-label="{L["close"]}">×</button><button class="prev" aria-label="{L["prev"]}">‹</button><img alt=""><div class="cap"></div><button class="next" aria-label="{L["next"]}">›</button></div>
 <script>
 const SHOTS = {shots_js};
 const lb = document.getElementById("lb"), im = lb.querySelector("img"), cap = lb.querySelector(".cap");
@@ -231,23 +291,27 @@ addEventListener("keydown", ev => {{ if (!lb.classList.contains("on")) return;
 </html>
 """
 
-def main():
-    apps = json.load(open(os.path.join(ROOT, "apps", "apps.json"), encoding="utf-8"))
-    open(os.path.join(ROOT, "assets", "app.css"), "w", encoding="utf-8").write(PAGE_CSS.lstrip())
-    built, missing = [], []
-    for a in apps:
-        p = os.path.join(ROOT, "apps", a["id"], "content.json")
-        if not os.path.exists(p):
-            missing.append(a["id"]); continue
-        c = json.load(open(p, encoding="utf-8"))
-        for s in c.get("screenshots", []):
-            if not os.path.exists(os.path.join(ROOT, "apps", a["id"], s["file"])):
-                sys.exit(f"{a['id']}: missing {s['file']}")
-        open(os.path.join(ROOT, "apps", a["id"], "index.html"), "w", encoding="utf-8").write(page(a, c, apps))
-        built.append(a["id"])
-    # app data for the start page
-    idx = os.path.join(ROOT, "index.html")
-    h = open(idx, encoding="utf-8").read()
+def de_app(a, cde):
+    """The apps.json entry with the German card text."""
+    d = dict(a)
+    card = cde.get("card") or {}
+    for k in ("tag", "text", "chips"):
+        if k in card: d[k] = card[k]
+    d["size"] = size_txt(a["size"], "de")
+    return d
+
+def check_de(a, c, cde):
+    """content.de.json must mirror content.json, so a page can't silently miss a translation."""
+    for k in ("screenshots", "features", "shortcuts", "details"):
+        if len(c.get(k) or []) != len(cde.get(k) or []):
+            sys.exit(f"{a['id']}: content.de.json has {len(cde.get(k) or [])} {k}, content.json {len(c.get(k) or [])}")
+    for s, t in zip(c.get("screenshots", []), cde.get("screenshots", [])):
+        if s["file"] != t["file"]: sys.exit(f"{a['id']}: German screenshot list differs ({t['file']})")
+    if not all(k in (cde.get("card") or {}) for k in ("tag", "text", "chips")):
+        sys.exit(f"{a['id']}: content.de.json needs card.tag/text/chips")
+
+def fill(path, apps, built):
+    h = open(path, encoding="utf-8").read()
     grid = [{k: v for k, v in a.items() if k != "hub"} for a in apps if not a.get("hub")]
     for a in grid: a["page"] = a["id"] in built
     sizes = {a["file"]: a["size"] for a in apps}
@@ -256,8 +320,37 @@ def main():
             f"const HUB_PAGE = {json.dumps('hub' in built)};\n"
             f"const APPS = {json.dumps(grid, ensure_ascii=False, indent=1)};\n// @apps-end")
     h, n = re.subn(r"// @apps-begin.*?// @apps-end", lambda m: data, h, flags=re.S)
-    if n != 1: sys.exit("index.html: markers not found")
-    open(idx, "w", encoding="utf-8").write(h)
+    if n != 1: sys.exit(f"{path}: markers not found")
+    open(path, "w", encoding="utf-8").write(h)
+
+def main():
+    apps = json.load(open(os.path.join(ROOT, "apps", "apps.json"), encoding="utf-8"))
+    open(os.path.join(ROOT, "assets", "app.css"), "w", encoding="utf-8").write(PAGE_CSS.lstrip())
+    built, missing, apps_de = [], [], []
+    for a in apps:
+        p = os.path.join(ROOT, "apps", a["id"], "content.json")
+        pde = os.path.join(ROOT, "apps", a["id"], "content.de.json")
+        if not os.path.exists(p):
+            missing.append(a["id"]); apps_de.append(de_app(a, {})); continue
+        c = json.load(open(p, encoding="utf-8"))
+        for s in c.get("screenshots", []):
+            if not os.path.exists(os.path.join(ROOT, "apps", a["id"], s["file"])):
+                sys.exit(f"{a['id']}: missing {s['file']}")
+        if not os.path.exists(pde):
+            sys.exit(f"{a['id']}: missing content.de.json")
+        cde = json.load(open(pde, encoding="utf-8"))
+        check_de(a, c, cde)
+        apps_de.append(de_app(a, cde))
+        open(os.path.join(ROOT, "apps", a["id"], "index.html"), "w", encoding="utf-8").write(page(a, c, apps))
+        os.makedirs(os.path.join(ROOT, "de", "apps", a["id"]), exist_ok=True)
+        built.append(a["id"])
+    for a, ade in zip(apps, apps_de):
+        if a["id"] not in built: continue
+        cde = json.load(open(os.path.join(ROOT, "apps", a["id"], "content.de.json"), encoding="utf-8"))
+        open(os.path.join(ROOT, "de", "apps", a["id"], "index.html"), "w", encoding="utf-8").write(page(ade, cde, apps_de, "de"))
+    # app data for the start pages
+    fill(os.path.join(ROOT, "index.html"), apps, built)
+    fill(os.path.join(ROOT, "de", "index.html"), apps_de, built)
     print("built:", ", ".join(built) or "-", "| no content yet:", ", ".join(missing) or "-")
 
 if __name__ == "__main__":

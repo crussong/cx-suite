@@ -1,0 +1,129 @@
+{
+  "id": "sound",
+  "card": {
+    "tag": "Ton",
+    "text": "Lautsprecher und Kopfhörer mit einem Klick wechseln, die Lautstärke pro App einstellen und das Mikrofon per Tastenkürzel stumm schalten – direkt aus dem Infobereich.",
+    "chips": [
+      "Ausgabe wechseln",
+      "Lautstärke pro App",
+      "Mikrofon-Kürzel",
+      "Infobereich"
+    ]
+  },
+  "tagline": "Dein Ton, nur einen Klick entfernt",
+  "intro": "CX Sound wechselt mit einem Klick oder Tastenkürzel zwischen Lautsprechern, Kopfhörern, Headset und Monitor, gibt jeder App einen eigenen Lautstärkeregler mit Live-Pegelanzeige und schaltet dein Mikrofon von überall mit einer einzigen Tastenkombination stumm. Es sitzt still im Infobereich, blendet kurz ein, was sich gerade geändert hat, und hält sich ansonsten raus. Eine einzelne kleine EXE, ohne Installation, ohne Werbung, ohne Nerverei.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Ausgabe- und Eingabegeräte, die Gesamtlautstärke und jede App mit eigenem Schieber und Pegel",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Einstellungen: ein neues Tastenkürzel aufnehmen, Autostart und die Bildschirmanzeige",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Das Menü im Infobereich wechselt Geräte direkt; der orange Punkt bedeutet, dass das Mikrofon stumm ist",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Die Bildschirmanzeige nach dem Wechsel der Ausgabe mit Strg+Alt+F11",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "monitor",
+      "title": "Wechseln mit einem Klick",
+      "text": "Lautsprecher, Kopfhörer, Headset oder Monitor: Klick auf ein Gerät, und es wird zum Standard für alle Apps – und auf Wunsch auch für Anrufe. Oder wechsle direkt über das Menü im Infobereich."
+    },
+    {
+      "icon": "sliders",
+      "title": "Lautstärke pro App",
+      "text": "Jede App, die Ton ausgibt, bekommt einen eigenen Schieber, eine Stumm-Taste und eine Pegelanzeige, egal über welches Gerät sie spielt. Mehrere Tonkanäle eines Programms werden zusammengefasst."
+    },
+    {
+      "icon": "keyboard",
+      "title": "Tastenkürzel überall",
+      "text": "Strg+Alt+F11 schaltet reihum durch deine Ausgabegeräte, Strg+Alt+F12 schaltet das Mikrofon stumm – in Spielen, Anrufen und Vollbild-Apps. Beide lassen sich in Sekunden ändern."
+    },
+    {
+      "icon": "eye",
+      "title": "Mikrofon-Status immer im Blick",
+      "text": "Eine kurze Bildschirmanzeige bestätigt jedes Tastenkürzel, und das Symbol im Infobereich trägt einen orangen Punkt, solange das Mikrofon stumm ist."
+    },
+    {
+      "icon": "tag",
+      "title": "Geräte, wie du sie willst",
+      "text": "Gib Geräten eigene Namen, etwa „Schreibtisch“ statt des Treibernamens, und lass das Tastenkürzel die überspringen, die du nie benutzt."
+    },
+    {
+      "icon": "zap",
+      "title": "Leicht im Infobereich",
+      "text": "Startet auf Wunsch still mit Windows und braucht praktisch keine Rechenzeit, solange das Fenster zu ist. Pegelanzeige und App-Liste laufen nur, während du hinschaust."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Strg+Alt+F11",
+      "Nächstes Ausgabegerät (überall, änderbar)"
+    ],
+    [
+      "Strg+Alt+F12",
+      "Mikrofon stumm / an (überall, änderbar)"
+    ],
+    [
+      "Pfeil hoch / runter",
+      "Gesamtlautstärke ± 2 %"
+    ],
+    [
+      "Bild auf / Bild ab",
+      "Gesamtlautstärke ± 10 %"
+    ],
+    [
+      "M",
+      "Ton stumm / an"
+    ],
+    [
+      "Mausrad",
+      "Über einem Schieber oder Symbol: diese Lautstärke ändern"
+    ],
+    [
+      "Strg+,",
+      "Einstellungen"
+    ],
+    [
+      "Esc",
+      "Fenster ausblenden"
+    ]
+  ],
+  "details": [
+    [
+      "Geräte",
+      "Alle aktiven Ausgabe- und Eingabegeräte; Standard- und Kommunikationsgerät; eigene Namen; Geräte beim Wechseln überspringen"
+    ],
+    [
+      "Apps",
+      "Lautstärke, Stummschaltung und Pegel für jede App mit Audiositzung, auf allen Ausgabegeräten"
+    ],
+    [
+      "Infobereich",
+      "Linksklick zeigt oder versteckt das Fenster, Rechtsklick wechselt Geräte, schaltet das Mikrofon stumm oder beendet die App"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 oder 11 (64 Bit), keine Administratorrechte nötig"
+    ],
+    [
+      "Download",
+      "Etwa 0,3 MB (ZIP), eine einzelne EXE, keine Installation"
+    ],
+    [
+      "Daten",
+      "Einstellungen unter HKEY_CURRENT_USER\\Software\\CX\\CX Sound; Gerätenamen in %LOCALAPPDATA%\\CX\\CX Sound. Funktioniert offline, kein Konto"
+    ]
+  ]
+}

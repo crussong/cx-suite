@@ -1,0 +1,168 @@
+{
+  "id": "write",
+  "card": {
+    "tag": "Textverarbeitung",
+    "text": "Schreib auf echten Seiten: Formatvorlagen, Listen, Tabellen, Bilder, Kopf- und Fußzeilen, ein Inhaltsverzeichnis, Rechtschreibprüfung, PDF-Export und Word-Dateien (.docx).",
+    "chips": [
+      "Word-Dateien",
+      "PDF",
+      "Rechtschreibprüfung",
+      "Inhaltsverzeichnis"
+    ]
+  },
+  "tagline": "Eine ruhige Textverarbeitung, die auf echten Seiten schreibt",
+  "intro": "CX Write ist eine schlanke Textverarbeitung für Briefe, Berichte und Hausarbeiten. Du schreibst direkt auf Seiten – A4, Letter oder in deinem eigenen Format – mit Formatvorlagen, Listen, Tabellen, Bildern, Kopf- und Fußzeilen und einem automatischen Inhaltsverzeichnis. CX Write öffnet und speichert Word-Dateien (.docx), exportiert PDF und prüft deine Rechtschreibung mit den Wörterbüchern, die Windows schon mitbringt. Kein Konto, kein Abo, kein Menüband.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Ein Bericht im Letter-Format: Inhaltsverzeichnis, Überschriften, ein Bild, Listen und eine Tabelle, links die Gliederung",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Rechtschreibprüfung mit den Windows-Wörterbüchern: Vorschläge direkt im Kontextmenü",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Seite einrichten: Papierformat, Ausrichtung, Ränder sowie Kopf- und Fußzeile mit Seitenzahl, Titel und Datum",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Herausgezoomt: jede Seite mit Kopf- und Fußzeile, genau wie sie gedruckt wird",
+      "mock": false
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Suchen und Ersetzen, jeder Treffer im Text hervorgehoben",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "text",
+      "title": "Echte Seiten",
+      "text": "Du siehst die Seiten so, wie sie gedruckt werden: A4, A5, A3, Letter, Legal oder ein eigenes Format, hoch oder quer, mit deinen Rändern. Überschriften bleiben beim nächsten Absatz, und Zeilen werden nie über zwei Seiten zerteilt."
+    },
+    {
+      "icon": "edit",
+      "title": "Formatvorlagen und Formatierung",
+      "text": "Titel, Untertitel, drei Überschriftenebenen, Zitat und Code, dazu Schriftarten, Größen, Farben, Markierungen, Ausrichtung, Zeilenabstand und Einzüge."
+    },
+    {
+      "icon": "list",
+      "title": "Listen, Tabellen, Bilder",
+      "text": "Aufzählungen und Nummerierungen mit mehreren Ebenen und Nummerierungsarten, Tabellen mit Kopfzeilen und Zellschattierung, Bilder, deren Größe du per Ziehen änderst, Links und Seitenumbrüche."
+    },
+    {
+      "icon": "layers",
+      "title": "Inhaltsverzeichnis und Gliederung",
+      "text": "Ein automatisches Inhaltsverzeichnis mit Seitenzahlen, das sich selbst aktuell hält, und eine Gliederung, mit der du zwischen Überschriften springst."
+    },
+    {
+      "icon": "copy",
+      "title": "Word-Dateien rein, Word-Dateien raus",
+      "text": "Öffnet und speichert .docx: Text, Formatvorlagen, Listen, Tabellen, Bilder, Kopf- und Fußzeilen und das Seitenformat werden übernommen. Was CX Write nicht darstellen kann, nennt es, bevor du die Datei überschreibst."
+    },
+    {
+      "icon": "download",
+      "title": "PDF und Drucken",
+      "text": "Speichert ein PDF mit genau den Seiten, die du siehst, oder druckt sie. Export als Webseite oder reiner Text geht auch."
+    },
+    {
+      "icon": "search",
+      "title": "Rechtschreibung, Suchen und Wörter zählen",
+      "text": "Die Rechtschreibprüfung von Windows mit ihren eigenen Wörterbüchern und deinen hinzugefügten Wörtern, Suchen und Ersetzen mit hervorgehobenen Treffern und eine Wortzählung für den ganzen Text oder eine Auswahl."
+    },
+    {
+      "icon": "shield",
+      "title": "Nichts geht verloren",
+      "text": "Jede Minute eine Wiederherstellungskopie ungespeicherter Arbeit: Nach einem Absturz oder Stromausfall bietet CX Write an, sie zurückzuholen. Jedes Dokument öffnet in einem eigenen Fenster."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Strg+S",
+      "Speichern"
+    ],
+    [
+      "Strg+Umschalt+S",
+      "Speichern unter"
+    ],
+    [
+      "Strg+P",
+      "Drucken"
+    ],
+    [
+      "Strg+B / I / U",
+      "Fett / kursiv / unterstrichen"
+    ],
+    [
+      "Strg+Alt+1–3",
+      "Überschrift 1, 2 oder 3"
+    ],
+    [
+      "Strg+Umschalt+N",
+      "Standard-Absatz"
+    ],
+    [
+      "Strg+E / R / J",
+      "Zentriert / rechts / Blocksatz"
+    ],
+    [
+      "Strg+Umschalt+L",
+      "Aufzählung"
+    ],
+    [
+      "Strg+Eingabe",
+      "Seitenumbruch"
+    ],
+    [
+      "Strg+K",
+      "Link"
+    ],
+    [
+      "Strg+F / H",
+      "Suchen / Ersetzen"
+    ],
+    [
+      "Strg+Umschalt+V",
+      "Als reinen Text einfügen"
+    ],
+    [
+      "F7",
+      "Rechtschreibprüfung an oder aus"
+    ]
+  ],
+  "details": [
+    [
+      "Öffnet",
+      "DOCX, CXW (das eigene Format von CX Write), HTML, TXT und MD"
+    ],
+    [
+      "Speichert",
+      "DOCX (Standard) und CXW; exportiert PDF, HTML und reinen Text"
+    ],
+    [
+      "Nicht enthalten",
+      "Änderungsverfolgung und Kommentare, Fußnoten, Textfelder, mehrspaltiger Satz und Makros; Word-Dateien damit öffnen sich vereinfacht"
+    ],
+    [
+      "Rechtschreibprüfung",
+      "Rechtschreibprüfung von Windows; weitere Sprachen unter Einstellungen > Zeit und Sprache > Sprache"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 Version 2004 oder neuer (64 Bit) oder Windows 11, WebView2 Runtime"
+    ],
+    [
+      "Download",
+      "Etwa 29 MB (ZIP), eine einzelne EXE, keine Installation"
+    ],
+    [
+      "Daten",
+      "Dokumente dort, wo du sie speicherst; Wiederherstellungskopien und zuletzt geöffnete Dateien in %LOCALAPPDATA%\\CX Write. Funktioniert offline, ohne Konto"
+    ]
+  ]
+}

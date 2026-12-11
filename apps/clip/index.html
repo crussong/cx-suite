@@ -4,10 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CX Clip · CX Suite</title>
+<script>try{if(!localStorage.getItem("cx-lang")&&/^de\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||""))location.replace("../../de/apps/clip/"+location.hash)}catch(e){}</script>
 <meta name="description" content="CX Clip – Screen recording with instant replay, no account">
+<meta name="theme-color" content="#ff5a3c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CX Suite">
+<meta property="og:locale" content="en_US">
 <meta property="og:title" content="CX Clip · CX Suite">
 <meta property="og:description" content="Screen recording with instant replay, no account">
-<meta property="og:image" content="shot-1.webp">
+<meta property="og:url" content="https://crussong.github.io/cx-suite/apps/clip/">
+<meta property="og:image" content="https://crussong.github.io/cx-suite/og/clip-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CX Clip · CX Suite">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://crussong.github.io/cx-suite/apps/clip/">
+<link rel="alternate" hreflang="de" href="https://crussong.github.io/cx-suite/de/apps/clip/">
 <link rel="icon" href="../../assets/icons/clip.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,6 +35,7 @@
     <a href="../../#apps" class="keep">All apps</a>
     <a href="../../#start">Install</a>
     <a href="../../#fragen">FAQ</a>
+    <a class="lang" href="../../de/apps/clip/" hreflang="de" lang="de" title="Deutsch" onclick="try{localStorage.setItem('cx-lang','de')}catch(e){}">DE</a>
   </div>
 </div></nav>
 
@@ -38,7 +51,7 @@
     </div>
     <div class="side">
       <a class="btn primary" href="https://github.com/crussong/cx-suite/releases/latest/download/CX-Clip-Windows.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download · 37 MB</a>
-      <span class="ver">v1.0.0 · Windows 10 &amp; 11</span>
+      <span class="ver">v1.1.0 · Windows 10 &amp; 11</span>
     </div>
   </div>
   <p class="intro">CX Clip records your screen, a window or a region as MP4 and keeps the last seconds ready in a replay buffer: when something worth keeping happens, press one key and exactly that moment is saved. No account, no internet needed. Clips land in your Videos folder, sorted by game, where you can trim them or turn them into GIFs.</p>
@@ -54,7 +67,7 @@
 </div></section>
 
 <section><div class="wrap">
-  <div class="two"><div class="box"><h3>Keyboard shortcuts</h3><table class="rows"><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd><span class="plus">+</span><kbd>F9</kbd></span></td><td>Start / stop recording (global)</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd><span class="plus">+</span><kbd>F10</kbd></span></td><td>Save replay (global)</td></tr><tr><td><span class="keys"><kbd>Space</kbd></span></td><td>Play / pause in the editor</td></tr><tr><td><span class="keys"><kbd>← / →</kbd></span></td><td>One frame back / forward</td></tr><tr><td><span class="keys"><kbd>Shift</kbd><span class="plus">+</span><kbd>← / →</kbd></span></td><td>One second back / forward</td></tr><tr><td><span class="keys"><kbd>I</kbd></span></td><td>Set in point</td></tr><tr><td><span class="keys"><kbd>O</kbd></span></td><td>Set out point</td></tr><tr><td><span class="keys"><kbd>Home / End</kbd></span></td><td>Jump to in / out point</td></tr><tr><td><span class="keys"><kbd>F2</kbd></span></td><td>Rename clip</td></tr><tr><td><span class="keys"><kbd>Del</kbd></span></td><td>Delete clip (to the Recycle Bin)</td></tr><tr><td><span class="keys"><kbd>Esc</kbd></span></td><td>Back to the library</td></tr></table></div><div class="box"><h3>Details</h3><table class="rows"><tr><td>Formats</td><td>MP4 (H.264 video, AAC sound) at up to 60 fps; animated GIF export</td></tr><tr><td>Requirements</td><td>Windows 10 version 2004 or newer (64-bit) or Windows 11, WebView2 Runtime; an H.264-capable graphics card recommended</td></tr><tr><td>Size</td><td>Single .exe, about 43 MB</td></tr><tr><td>Data</td><td>Clips in Videos\CX Clip (one folder per game, changeable); settings, log, thumbnails and the replay buffer in %LOCALAPPDATA%\CX Clip</td></tr><tr><td>Privacy</td><td>Works fully offline, no account; the recording bar and the &quot;Replay saved&quot; notice never show up in your clips</td></tr><tr><td>Version</td><td>1.0.0</td></tr></table></div></div>
+  <div class="two"><div class="box"><h3>Keyboard shortcuts</h3><table class="rows"><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd><span class="plus">+</span><kbd>F9</kbd></span></td><td>Start / stop recording (global)</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd><span class="plus">+</span><kbd>F10</kbd></span></td><td>Save replay (global)</td></tr><tr><td><span class="keys"><kbd>Space</kbd></span></td><td>Play / pause in the editor</td></tr><tr><td><span class="keys"><kbd>← / →</kbd></span></td><td>One frame back / forward</td></tr><tr><td><span class="keys"><kbd>Shift</kbd><span class="plus">+</span><kbd>← / →</kbd></span></td><td>One second back / forward</td></tr><tr><td><span class="keys"><kbd>I</kbd></span></td><td>Set in point</td></tr><tr><td><span class="keys"><kbd>O</kbd></span></td><td>Set out point</td></tr><tr><td><span class="keys"><kbd>Home / End</kbd></span></td><td>Jump to in / out point</td></tr><tr><td><span class="keys"><kbd>F2</kbd></span></td><td>Rename clip</td></tr><tr><td><span class="keys"><kbd>Del</kbd></span></td><td>Delete clip (to the Recycle Bin)</td></tr><tr><td><span class="keys"><kbd>Esc</kbd></span></td><td>Back to the library</td></tr></table></div><div class="box"><h3>Details</h3><table class="rows"><tr><td>Formats</td><td>MP4 (H.264 video, AAC sound) at up to 60 fps; animated GIF export</td></tr><tr><td>Requirements</td><td>Windows 10 version 2004 or newer (64-bit) or Windows 11, WebView2 Runtime; an H.264-capable graphics card recommended</td></tr><tr><td>Size</td><td>Single .exe, about 43 MB</td></tr><tr><td>Data</td><td>Clips in Videos\CX Clip (one folder per game, changeable); settings, log, thumbnails and the replay buffer in %LOCALAPPDATA%\CX Clip</td></tr><tr><td>Privacy</td><td>Works fully offline, no account; the recording bar and the &quot;Replay saved&quot; notice never show up in your clips</td></tr><tr><td>Language</td><td>German or English – switch it in the app (default: the Windows language)</td></tr><tr><td>Version</td><td>1.1.0</td></tr></table></div></div>
 </div></section>
 
 <section><div class="wrap">

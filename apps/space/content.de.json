@@ -1,0 +1,133 @@
+{
+  "id": "space",
+  "card": {
+    "tag": "Speicherplatz",
+    "text": "Sieh, was deine Laufwerke füllt: eine Treemap, nach Dateityp gefärbt, die größten Dateien, Duplikate und was seit dem letzten Scan gewachsen ist.",
+    "chips": [
+      "Treemap",
+      "Duplikate",
+      "Verlauf",
+      "Aufräumen"
+    ]
+  },
+  "tagline": "Sieh, was deine Laufwerke füllt",
+  "intro": "CX Space scannt ein Laufwerk in Sekunden und zeichnet es als Karte: Jede Datei ist so groß wie der Platz, den sie belegt, gefärbt nach Dateityp. Zoom in jeden Ordner und sieh dir die größten Dateien, die Dateitypen, doppelte Dateien und das an, was seit letzter Woche gewachsen ist – und schick, was du nicht brauchst, in den Papierkorb. Ist CX Find installiert, steht das Bild schon beim Öffnen da. Eine kleine native App, ohne Installation, ohne Konto, nichts verlässt deinen PC.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Ein ganzes Laufwerk als Treemap, nach Dateityp gefärbt, mit der Ordnerliste daneben",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "In einen Ordner hineingezoomt; darunter die größten Dateien",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Doppelte Dateien, am Inhalt verglichen, die Kopien für den Papierkorb markiert",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Was seit dem letzten Scan gewachsen ist, auf der Ebene, wo es passiert ist",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "grid",
+      "title": "Das ganze Laufwerk auf einen Blick",
+      "text": "Eine Treemap mit möglichst quadratischen Kacheln: Große Blöcke sind große Dateien. Videos, Bilder, Musik, Dokumente, Archive und Programme haben jeweils ihre eigene Farbe, und die Legende zählt sie zusammen."
+    },
+    {
+      "icon": "search",
+      "title": "Hinein und wieder heraus",
+      "text": "Doppelklick oder Mausrad zoomt in jeden Ordner, Rücktaste oder die Maus-Zurück-Taste geht eine Ebene hoch, die Pfadleiste springt direkt. Die Liste neben der Karte geht mit."
+    },
+    {
+      "icon": "zap",
+      "title": "Schnell, mit CX Find noch schneller",
+      "text": "Ein Scan mit mehreren Threads liest Hunderttausende Dateien in Sekunden. Ist CX Find installiert, zeigt dessen Index das Laufwerk sofort, während der frische Scan läuft."
+    },
+    {
+      "icon": "copy",
+      "title": "Duplikate am Inhalt erkannt",
+      "text": "Gleich große Dateien werden per Prüfsumme am Inhalt verglichen. Ein Klick markiert alle Kopien bis auf die älteste; versteckte und Systemdateien werden nie vorgeschlagen."
+    },
+    {
+      "icon": "clock",
+      "title": "Was ist gewachsen?",
+      "text": "Jeder vollständige Scan wird gemerkt. Der Verlauf zeigt, welche Ordner seit einem früheren Tag gewachsen oder geschrumpft sind – genau dort, wo es passiert ist, nicht nur ganz oben."
+    },
+    {
+      "icon": "refresh",
+      "title": "Sicher aufräumen",
+      "text": "Alles landet nach einer klaren Rückfrage im Papierkorb, bei Systemordnern mit Warnung. Dazu alte Downloads, temporäre Dateien, leere Ordner, Windows.old und eine laufende Summe dessen, was du frei gemacht hast."
+    }
+  ],
+  "shortcuts": [
+    [
+      "F5 / Esc",
+      "Neu scannen / abbrechen"
+    ],
+    [
+      "Strg+O",
+      "Ordner analysieren"
+    ],
+    [
+      "Doppelklick / Mausrad",
+      "In einen Ordner zoomen"
+    ],
+    [
+      "Rücktaste / Alt+Pfeil links",
+      "Herauszoomen"
+    ],
+    [
+      "Eingabe",
+      "Hineinzoomen oder Datei im Explorer zeigen"
+    ],
+    [
+      "Entf",
+      "In den Papierkorb verschieben"
+    ],
+    [
+      "Strg+C",
+      "Pfad kopieren"
+    ],
+    [
+      "Strg+A",
+      "Alles in der Liste auswählen"
+    ],
+    [
+      "Strg+1 … Strg+6",
+      "Ordner, Dateien, Typen, Duplikate, Aufräumen, Verlauf"
+    ]
+  ],
+  "details": [
+    [
+      "Scannt",
+      "Jedes feste Laufwerk und jeden Wechseldatenträger oder einen einzelnen Ordner; Junctions und symbolische Links werden nicht verfolgt, Dateien, die nur in der Cloud liegen, zählen mit 0"
+    ],
+    [
+      "Duplikate",
+      "Dateien ab 1 MB (oder 10 / 100 MB), am Inhalt verglichen"
+    ],
+    [
+      "Verlauf",
+      "Ein Schnappschuss pro Tag, bis zu 40; nur Ordnergrößen"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 oder 11 (64 Bit), keine Administratorrechte nötig"
+    ],
+    [
+      "Download",
+      "Etwa 0,4 MB (ZIP), eine einzelne EXE, keine Installation"
+    ],
+    [
+      "Daten",
+      "Verlauf in %LOCALAPPDATA%\\CX\\CX Space; Einstellungen unter HKEY_CURRENT_USER\\Software\\CX\\CX Space. Funktioniert offline, kein Konto"
+    ]
+  ]
+}

@@ -4,10 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CX Player · CX Suite</title>
+<script>try{if(!localStorage.getItem("cx-lang")&&/^de\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||""))location.replace("../../de/apps/player/"+location.hash)}catch(e){}</script>
 <meta name="description" content="CX Player – A calm music player for your own files">
+<meta name="theme-color" content="#ff5a3c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CX Suite">
+<meta property="og:locale" content="en_US">
 <meta property="og:title" content="CX Player · CX Suite">
 <meta property="og:description" content="A calm music player for your own files">
-<meta property="og:image" content="shot-1.webp">
+<meta property="og:url" content="https://crussong.github.io/cx-suite/apps/player/">
+<meta property="og:image" content="https://crussong.github.io/cx-suite/og/player-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CX Player · CX Suite">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://crussong.github.io/cx-suite/apps/player/">
+<link rel="alternate" hreflang="de" href="https://crussong.github.io/cx-suite/de/apps/player/">
 <link rel="icon" href="../../assets/icons/player.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,6 +35,7 @@
     <a href="../../#apps" class="keep">All apps</a>
     <a href="../../#start">Install</a>
     <a href="../../#fragen">FAQ</a>
+    <a class="lang" href="../../de/apps/player/" hreflang="de" lang="de" title="Deutsch" onclick="try{localStorage.setItem('cx-lang','de')}catch(e){}">DE</a>
   </div>
 </div></nav>
 
@@ -38,7 +51,7 @@
     </div>
     <div class="side">
       <a class="btn primary" href="https://github.com/crussong/cx-suite/releases/latest/download/CX-Player-Windows.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download · 30 MB</a>
-      <span class="ver">v1.6.1 · Windows 10 &amp; 11</span>
+      <span class="ver">v1.7.0 · Windows 10 &amp; 11</span>
     </div>
   </div>
   <p class="intro">CX Player plays the music files on your PC: MP3, FLAC, M4A, OGG Vorbis, Opus and WAV. It is one window with a big cover, the controls you need and a playlist you fill by dropping files or picking a folder. No library to build, no account, no internet needed.</p>
@@ -54,7 +67,7 @@
 </div></section>
 
 <section><div class="wrap">
-  <div class="two"><div class="box"><h3>Keyboard shortcuts</h3><table class="rows"><tr><td><span class="keys"><kbd>Space</kbd></span></td><td>Play / pause</td></tr><tr><td><span class="keys"><kbd>N</kbd></span></td><td>Next song</td></tr><tr><td><span class="keys"><kbd>P</kbd></span></td><td>Previous song</td></tr><tr><td><span class="keys"><kbd>← / →</kbd></span></td><td>Skip 5 seconds (Shift: 30 seconds)</td></tr><tr><td><span class="keys"><kbd>↑ / ↓</kbd></span></td><td>Volume</td></tr><tr><td><span class="keys"><kbd>M</kbd></span></td><td>Mute</td></tr><tr><td><span class="keys"><kbd>S</kbd></span></td><td>Shuffle</td></tr><tr><td><span class="keys"><kbd>R</kbd></span></td><td>Repeat (off / all / one)</td></tr><tr><td><span class="keys"><kbd>L</kbd></span></td><td>Show or hide the playlist</td></tr><tr><td><span class="keys"><kbd>Del</kbd></span></td><td>Remove the selected song from the playlist</td></tr></table></div><div class="box"><h3>Details</h3><table class="rows"><tr><td>Formats</td><td>MP3, FLAC, M4A (AAC), OGG Vorbis, Opus, WAV</td></tr><tr><td>Requirements</td><td>Windows 10 or 11 (64-bit) with the WebView2 Runtime (usually already installed)</td></tr><tr><td>Size</td><td>About 35 MB, a single .exe (30 MB zip)</td></tr><tr><td>Data</td><td>Volume, shuffle, repeat and theme in %LocalAppData%\CX Player; every start begins with an empty playlist</td></tr><tr><td>Version</td><td>1.6.1</td></tr></table></div></div>
+  <div class="two"><div class="box"><h3>Keyboard shortcuts</h3><table class="rows"><tr><td><span class="keys"><kbd>Space</kbd></span></td><td>Play / pause</td></tr><tr><td><span class="keys"><kbd>N</kbd></span></td><td>Next song</td></tr><tr><td><span class="keys"><kbd>P</kbd></span></td><td>Previous song</td></tr><tr><td><span class="keys"><kbd>← / →</kbd></span></td><td>Skip 5 seconds (Shift: 30 seconds)</td></tr><tr><td><span class="keys"><kbd>↑ / ↓</kbd></span></td><td>Volume</td></tr><tr><td><span class="keys"><kbd>M</kbd></span></td><td>Mute</td></tr><tr><td><span class="keys"><kbd>S</kbd></span></td><td>Shuffle</td></tr><tr><td><span class="keys"><kbd>R</kbd></span></td><td>Repeat (off / all / one)</td></tr><tr><td><span class="keys"><kbd>L</kbd></span></td><td>Show or hide the playlist</td></tr><tr><td><span class="keys"><kbd>Del</kbd></span></td><td>Remove the selected song from the playlist</td></tr></table></div><div class="box"><h3>Details</h3><table class="rows"><tr><td>Formats</td><td>MP3, FLAC, M4A (AAC), OGG Vorbis, Opus, WAV</td></tr><tr><td>Requirements</td><td>Windows 10 or 11 (64-bit) with the WebView2 Runtime (usually already installed)</td></tr><tr><td>Size</td><td>About 35 MB, a single .exe (30 MB zip)</td></tr><tr><td>Data</td><td>Volume, shuffle, repeat and theme in %LocalAppData%\CX Player; every start begins with an empty playlist</td></tr><tr><td>Language</td><td>German or English – switch it in the app (default: the Windows language)</td></tr><tr><td>Version</td><td>1.7.0</td></tr></table></div></div>
 </div></section>
 
 <section><div class="wrap">

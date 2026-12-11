@@ -4,10 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CX Note · CX Suite</title>
+<script>try{if(!localStorage.getItem("cx-lang")&&/^de\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||""))location.replace("../../de/apps/note/"+location.hash)}catch(e){}</script>
 <meta name="description" content="CX Note – A fast text editor with formatting and live preview">
+<meta name="theme-color" content="#ff5a3c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CX Suite">
+<meta property="og:locale" content="en_US">
 <meta property="og:title" content="CX Note · CX Suite">
 <meta property="og:description" content="A fast text editor with formatting and live preview">
-<meta property="og:image" content="shot-1.webp">
+<meta property="og:url" content="https://crussong.github.io/cx-suite/apps/note/">
+<meta property="og:image" content="https://crussong.github.io/cx-suite/og/note-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CX Note · CX Suite">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://crussong.github.io/cx-suite/apps/note/">
+<link rel="alternate" hreflang="de" href="https://crussong.github.io/cx-suite/de/apps/note/">
 <link rel="icon" href="../../assets/icons/note.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,6 +35,7 @@
     <a href="../../#apps" class="keep">All apps</a>
     <a href="../../#start">Install</a>
     <a href="../../#fragen">FAQ</a>
+    <a class="lang" href="../../de/apps/note/" hreflang="de" lang="de" title="Deutsch" onclick="try{localStorage.setItem('cx-lang','de')}catch(e){}">DE</a>
   </div>
 </div></nav>
 
@@ -38,7 +51,7 @@
     </div>
     <div class="side">
       <a class="btn primary" href="https://github.com/crussong/cx-suite/releases/latest/download/CX-Note-Windows.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download · 30 MB</a>
-      <span class="ver">v1.3.1 · Windows 10 &amp; 11</span>
+      <span class="ver">v1.4.0 · Windows 10 &amp; 11</span>
     </div>
   </div>
   <p class="intro">CX Note is a lightweight text editor for everyday writing: notes, lists, plans, letters and posts. It opens plain text files without touching their encoding or line endings, and when you want more, it adds formatting, tables and images with a live preview right next to your text.</p>
@@ -54,7 +67,7 @@
 </div></section>
 
 <section><div class="wrap">
-  <div class="two"><div class="box"><h3>Keyboard shortcuts</h3><table class="rows"><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>N</kbd></span></td><td>New tab</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>O</kbd></span></td><td>Open</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>S</kbd></span></td><td>Save (Ctrl+Shift+S: Save as)</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>W</kbd></span></td><td>Close tab</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Tab</kbd></span></td><td>Next tab</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd><span class="plus">+</span><kbd>N</kbd></span></td><td>New from template</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>F / Ctrl</kbd><span class="plus">+</span><kbd>H</kbd></span></td><td>Find / replace</td></tr><tr><td><span class="keys"><kbd>F3</kbd></span></td><td>Find next</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>B / I / U</kbd></span></td><td>Bold, italic, underline</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>K</kbd></span></td><td>Insert link</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>E</kbd></span></td><td>Switch view: text, split, preview</td></tr><tr><td><span class="keys"><kbd>F1</kbd></span></td><td>BBCode help</td></tr></table></div><div class="box"><h3>Details</h3><table class="rows"><tr><td>Opens</td><td>TXT, BBCode, MD, LOG, INI, NFO, CSV, JSON and other text files</td></tr><tr><td>Encodings</td><td>UTF-8, UTF-8 with BOM, ANSI (Windows-1252), UTF-16 LE/BE</td></tr><tr><td>Requirements</td><td>Windows 10 or 11 (64-bit) with the WebView2 Runtime</td></tr><tr><td>Download</td><td>About 30 MB (ZIP), a single EXE, no installation</td></tr><tr><td>Data</td><td>Settings and unsaved notes in %LOCALAPPDATA%\CX Note</td></tr><tr><td>Version</td><td>1.3.1</td></tr></table></div></div>
+  <div class="two"><div class="box"><h3>Keyboard shortcuts</h3><table class="rows"><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>N</kbd></span></td><td>New tab</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>O</kbd></span></td><td>Open</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>S</kbd></span></td><td>Save (Ctrl+Shift+S: Save as)</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>W</kbd></span></td><td>Close tab</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Tab</kbd></span></td><td>Next tab</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd><span class="plus">+</span><kbd>N</kbd></span></td><td>New from template</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>F / Ctrl</kbd><span class="plus">+</span><kbd>H</kbd></span></td><td>Find / replace</td></tr><tr><td><span class="keys"><kbd>F3</kbd></span></td><td>Find next</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>B / I / U</kbd></span></td><td>Bold, italic, underline</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>K</kbd></span></td><td>Insert link</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>E</kbd></span></td><td>Switch view: text, split, preview</td></tr><tr><td><span class="keys"><kbd>F1</kbd></span></td><td>BBCode help</td></tr></table></div><div class="box"><h3>Details</h3><table class="rows"><tr><td>Opens</td><td>TXT, BBCode, MD, LOG, INI, NFO, CSV, JSON and other text files</td></tr><tr><td>Encodings</td><td>UTF-8, UTF-8 with BOM, ANSI (Windows-1252), UTF-16 LE/BE</td></tr><tr><td>Requirements</td><td>Windows 10 or 11 (64-bit) with the WebView2 Runtime</td></tr><tr><td>Download</td><td>About 30 MB (ZIP), a single EXE, no installation</td></tr><tr><td>Data</td><td>Settings and unsaved notes in %LOCALAPPDATA%\CX Note</td></tr><tr><td>Language</td><td>German or English – switch it in the app (default: the Windows language)</td></tr><tr><td>Version</td><td>1.4.0</td></tr></table></div></div>
 </div></section>
 
 <section><div class="wrap">

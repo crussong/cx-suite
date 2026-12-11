@@ -1,0 +1,155 @@
+{
+  "id": "shots",
+  "card": {
+    "tag": "Fotomodus-Galerie",
+    "text": "Spiele-Screenshots nach Spiel sortiert, mit Covern. Zuschneiden, umbenennen und direkt an Discord schicken.",
+    "chips": [
+      "Steam · NVIDIA · Xbox",
+      "Zuschneiden",
+      "Discord-Webhook"
+    ]
+  },
+  "tagline": "Eine aufgeräumte Galerie für deine Spiele-Screenshots",
+  "intro": "CX Shots sammelt die Screenshots und Fotomodus-Bilder aus all deinen Spielen in einer Bibliothek, sortiert nach Spiel und nach Tag. Aufnahmen von Steam, NVIDIA und der Xbox Game Bar erkennt es von selbst, du kannst einen Screenshot zuschneiden und aufpolieren, und mit einem Klick landet er in Discord oder auf deinem Desktop. Deine Bilder bleiben ganz normale Dateien in deinem Bilder-Ordner.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Die Seite eines Spiels: Cover, Statistik und jeder Screenshot nach Tag gruppiert",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Alle deine Spiele auf einen Blick, jedes mit eigenem Cover",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Der Bildbetrachter mit Infos und Schnellaktionen",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Einen Ordner importieren: Die Bilder sind schon nach Spiel sortiert",
+      "mock": false
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Zuschneiden auf 21:9 mit festen Seitenverhältnissen, Drehen und Spiegeln",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "sparkles",
+      "title": "Erkennt deine Spiele",
+      "text": "Zieh einen ganzen Ordner hinein, und CX Shots sortiert die Bilder anhand der Datei- und Ordnernamen von Steam, NVIDIA und Xbox Game Bar nach Spiel. Du prüfst nur noch den Vorschlag und importierst."
+    },
+    {
+      "icon": "folder",
+      "title": "Normale Dateien, ein Ordner pro Spiel",
+      "text": "Importe werden nach Bilder\\CX Shots\\<Spiel> kopiert – deine Originale bleiben, wo sie waren, und die Bibliothek lässt sich leicht sichern oder umziehen."
+    },
+    {
+      "icon": "grid",
+      "title": "Spiele mit Covern",
+      "text": "Jedes Spiel bekommt ein Cover: dein eigenes Bild, einen Ausschnitt eines Screenshots im Hochformat oder automatisch deinen neuesten Favoriten."
+    },
+    {
+      "icon": "eye",
+      "title": "Bildbetrachter und Diashow",
+      "text": "Blättere mit den Pfeiltasten, zoome mit dem Mausrad, sieh Auflösung, Größe und Datum in den Infos – oder lehn dich bei einer Diashow zurück."
+    },
+    {
+      "icon": "crop",
+      "title": "Zuschneiden, drehen, spiegeln",
+      "text": "Schneide frei zu oder auf 16:9, 21:9, 32:9, 1:1, 9:16 und mehr, dann speichere direkt oder als Kopie. Das Original vor dem Zuschneiden bleibt erhalten."
+    },
+    {
+      "icon": "share",
+      "title": "Direkt an Discord",
+      "text": "Hinterleg einmal einen Webhook des Kanals und schick Bilder mit einem Klick; Dateien über 10 MB werden automatisch verkleinert. Oder kopier das Bild oder die Datei und füg sie irgendwo ein."
+    },
+    {
+      "icon": "download",
+      "title": "Export und Hintergrundbild",
+      "text": "Exportier ein oder viele Bilder als PNG, JPG oder WebP, auf Wunsch verkleinert, oder setz einen Screenshot als Windows-Hintergrundbild."
+    },
+    {
+      "icon": "star",
+      "title": "Favoriten, Suche, Sortierung",
+      "text": "Markier Favoriten, durchsuch und sortier deine Spiele und Bilder, und wähl mehrere Bilder aus, um sie gemeinsam zu verschieben, zu kopieren, zu exportieren oder zu löschen."
+    }
+  ],
+  "shortcuts": [
+    [
+      "← / →",
+      "Vorheriges / nächstes Bild"
+    ],
+    [
+      "Leertaste",
+      "Diashow"
+    ],
+    [
+      "F",
+      "Favorit"
+    ],
+    [
+      "C",
+      "Zuschneiden"
+    ],
+    [
+      "Strg+C",
+      "Bild kopieren"
+    ],
+    [
+      "Strg+Umschalt+C",
+      "Datei kopieren"
+    ],
+    [
+      "I",
+      "Infos"
+    ],
+    [
+      "Entf",
+      "Löschen (in den Papierkorb)"
+    ],
+    [
+      "Strg+O",
+      "Bilder importieren"
+    ],
+    [
+      "Strg+N",
+      "Neues Spiel"
+    ],
+    [
+      "Strg+F",
+      "Suchen"
+    ],
+    [
+      "Strg+A",
+      "Alles auswählen"
+    ]
+  ],
+  "details": [
+    [
+      "Formate",
+      "PNG, JPG, WebP, AVIF, BMP, GIF (HDR-.jxr wird nicht unterstützt)"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 oder 11 (WebView2 ist eingebaut)"
+    ],
+    [
+      "Größe",
+      "Eine einzelne .exe, etwa 34 MB"
+    ],
+    [
+      "Daten",
+      "Bilder\\CX Shots: ein Ordner pro Spiel, cxshots-library.json und ein versteckter Ordner .cxshots für Vorschaubilder und Cover"
+    ],
+    [
+      "Löschen",
+      "Gelöschte Bilder landen im Papierkorb"
+    ]
+  ]
+}

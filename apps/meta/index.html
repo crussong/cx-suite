@@ -4,10 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CX Meta · CX Suite</title>
+<script>try{if(!localStorage.getItem("cx-lang")&&/^de\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||""))location.replace("../../de/apps/meta/"+location.hash)}catch(e){}</script>
 <meta name="description" content="CX Meta – Edit music tags and covers, one song or hundreds">
+<meta name="theme-color" content="#ff5a3c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CX Suite">
+<meta property="og:locale" content="en_US">
 <meta property="og:title" content="CX Meta · CX Suite">
 <meta property="og:description" content="Edit music tags and covers, one song or hundreds">
-<meta property="og:image" content="shot-1.webp">
+<meta property="og:url" content="https://crussong.github.io/cx-suite/apps/meta/">
+<meta property="og:image" content="https://crussong.github.io/cx-suite/og/meta-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CX Meta · CX Suite">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://crussong.github.io/cx-suite/apps/meta/">
+<link rel="alternate" hreflang="de" href="https://crussong.github.io/cx-suite/de/apps/meta/">
 <link rel="icon" href="../../assets/icons/meta.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,6 +35,7 @@
     <a href="../../#apps" class="keep">All apps</a>
     <a href="../../#start">Install</a>
     <a href="../../#fragen">FAQ</a>
+    <a class="lang" href="../../de/apps/meta/" hreflang="de" lang="de" title="Deutsch" onclick="try{localStorage.setItem('cx-lang','de')}catch(e){}">DE</a>
   </div>
 </div></nav>
 
@@ -38,7 +51,7 @@
     </div>
     <div class="side">
       <a class="btn primary" href="https://github.com/crussong/cx-suite/releases/latest/download/CX-Meta-Windows.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download · 30 MB</a>
-      <span class="ver">v1.6.1 · Windows 10 &amp; 11</span>
+      <span class="ver">v1.7.0 · Windows 10 &amp; 11</span>
     </div>
   </div>
   <p class="intro">CX Meta edits the tags of your music files: title, artist, album, track numbers, genre, lyrics, cover and more. Select one song or many at once, fix a whole album in a few clicks and save straight into the files. Handy for anyone who keeps their own music collection tidy.</p>
@@ -54,7 +67,7 @@
 </div></section>
 
 <section><div class="wrap">
-  <div class="two"><div class="box"><h3>Keyboard shortcuts</h3><table class="rows"><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>S</kbd></span></td><td>Save changes</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Z</kbd></span></td><td>Undo</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Y</kbd></span></td><td>Redo</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>A</kbd></span></td><td>Select all songs</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>C</kbd></span></td><td>Copy tags</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>X</kbd></span></td><td>Cut tags</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>V</kbd></span></td><td>Paste tags or a cover image</td></tr><tr><td><span class="keys"><kbd>F2</kbd></span></td><td>Rename the file</td></tr><tr><td><span class="keys"><kbd>Alt</kbd><span class="plus">+</span><kbd>Enter</kbd></span></td><td>Properties</td></tr><tr><td><span class="keys"><kbd>Del</kbd></span></td><td>Remove from the list</td></tr><tr><td><span class="keys"><kbd>↑ / ↓</kbd></span></td><td>Select the previous / next song</td></tr><tr><td><span class="keys"><kbd>Space</kbd></span></td><td>Play / pause the preview</td></tr></table></div><div class="box"><h3>Details</h3><table class="rows"><tr><td>Formats</td><td>MP3, FLAC, M4A (AAC and ALAC), OGG Vorbis, Opus, WAV, AIFF</td></tr><tr><td>Tags written</td><td>MP3: ID3v2.3 · FLAC, OGG, Opus: Vorbis comments · M4A: iTunes tags · WAV: ID3 + RIFF INFO · AIFF: ID3</td></tr><tr><td>Requirements</td><td>Windows 10 or 11 (64-bit) with the WebView2 Runtime (usually already installed)</td></tr><tr><td>Size</td><td>About 36 MB, a single .exe (30 MB zip)</td></tr><tr><td>Data</td><td>Writes only to your music files; settings stay in %LocalAppData%\CX Meta</td></tr><tr><td>Version</td><td>1.6.1</td></tr></table></div></div>
+  <div class="two"><div class="box"><h3>Keyboard shortcuts</h3><table class="rows"><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>S</kbd></span></td><td>Save changes</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Z</kbd></span></td><td>Undo</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Y</kbd></span></td><td>Redo</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>A</kbd></span></td><td>Select all songs</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>C</kbd></span></td><td>Copy tags</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>X</kbd></span></td><td>Cut tags</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>V</kbd></span></td><td>Paste tags or a cover image</td></tr><tr><td><span class="keys"><kbd>F2</kbd></span></td><td>Rename the file</td></tr><tr><td><span class="keys"><kbd>Alt</kbd><span class="plus">+</span><kbd>Enter</kbd></span></td><td>Properties</td></tr><tr><td><span class="keys"><kbd>Del</kbd></span></td><td>Remove from the list</td></tr><tr><td><span class="keys"><kbd>↑ / ↓</kbd></span></td><td>Select the previous / next song</td></tr><tr><td><span class="keys"><kbd>Space</kbd></span></td><td>Play / pause the preview</td></tr></table></div><div class="box"><h3>Details</h3><table class="rows"><tr><td>Formats</td><td>MP3, FLAC, M4A (AAC and ALAC), OGG Vorbis, Opus, WAV, AIFF</td></tr><tr><td>Tags written</td><td>MP3: ID3v2.3 · FLAC, OGG, Opus: Vorbis comments · M4A: iTunes tags · WAV: ID3 + RIFF INFO · AIFF: ID3</td></tr><tr><td>Requirements</td><td>Windows 10 or 11 (64-bit) with the WebView2 Runtime (usually already installed)</td></tr><tr><td>Size</td><td>About 36 MB, a single .exe (30 MB zip)</td></tr><tr><td>Data</td><td>Writes only to your music files; settings stay in %LocalAppData%\CX Meta</td></tr><tr><td>Language</td><td>German or English – switch it in the app (default: the Windows language)</td></tr><tr><td>Version</td><td>1.7.0</td></tr></table></div></div>
 </div></section>
 
 <section><div class="wrap">

@@ -1,0 +1,160 @@
+{
+  "id": "meta",
+  "card": {
+    "tag": "Musik-Tags",
+    "text": "Titel, Interpret, Album und Cover bearbeiten – auch für viele Dateien auf einmal.",
+    "chips": [
+      "ID3",
+      "FLAC · OGG · M4A",
+      "Stapelbearbeitung"
+    ]
+  },
+  "tagline": "Musik-Tags und Cover bearbeiten, für einen Song oder Hunderte",
+  "intro": "CX Meta bearbeitet die Tags deiner Musikdateien: Titel, Interpret, Album, Tracknummern, Genre, Songtext, Cover und mehr. Wähl einen Song oder viele auf einmal aus, bring ein ganzes Album mit ein paar Klicks in Ordnung und speichere direkt in die Dateien. Praktisch für alle, die ihre eigene Musiksammlung ordentlich halten.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Ein Musikordner geladen, ein Song im Editor geöffnet, ungespeicherte Änderungen markiert",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Fünf Songs ausgewählt: Gemeinsame Werte werden angezeigt, der Rest bleibt, wie er ist",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Tags aus Dateinamen, mit Live-Vorschau",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Dateien nach ihren Tags umbenennen",
+      "mock": false
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Eigenschaften: Datei, Audio, Tags, Cover und gespeicherte Felder",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "tag",
+      "title": "Alle üblichen Tags",
+      "text": "Titel, Interpret, Album, Albuminterpret, Track, CD, Jahr, Genre, Komponist, BPM, Kommentar und Songtext."
+    },
+    {
+      "icon": "image",
+      "title": "Cover",
+      "text": "Füg ein Cover per Klick hinzu, zieh ein Bild hinein oder füg es mit Strg+V ein; Größe und Format werden angezeigt."
+    },
+    {
+      "icon": "layers",
+      "title": "Viele Songs auf einmal",
+      "text": "Wähl mehrere Songs aus und tipp nur einmal: Der neue Wert geht an alle, Felder, die du nicht anfasst, bleiben, wie sie sind."
+    },
+    {
+      "icon": "wand",
+      "title": "Tags aus Dateinamen",
+      "text": "Beschreib, wie die Dateinamen aufgebaut sind, etwa %artist% - %title%, und prüf die Vorschau, bevor du es anwendest."
+    },
+    {
+      "icon": "edit",
+      "title": "Umbenennen und nummerieren",
+      "text": "Dateien nach einem Muster aus ihren Tags umbenennen und Tracks in der Reihenfolge der Liste durchnummerieren."
+    },
+    {
+      "icon": "copy",
+      "title": "Tags kopieren und einfügen",
+      "text": "Tags zwischen Songs kopieren, ausschneiden und einfügen, mit Rückgängig und Wiederholen für jede Änderung."
+    },
+    {
+      "icon": "list",
+      "title": "Trackliste exportieren",
+      "text": "Die Songliste als Text oder CSV kopieren oder speichern und festlegen, welche Spalten die Tabelle zeigt."
+    },
+    {
+      "icon": "folder",
+      "title": "Ordner und Suche",
+      "text": "Einen ganzen Ordner samt Unterordnern laden, die Liste durchsuchen und kurz in einen Song hineinhören."
+    },
+    {
+      "icon": "shield",
+      "title": "Die Musik bleibt unangetastet",
+      "text": "Beim Speichern werden nur die Tags neu geschrieben, in der Form, die jedes Format erwartet; der Ton selbst wird nicht verändert."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Strg+S",
+      "Änderungen speichern"
+    ],
+    [
+      "Strg+Z",
+      "Rückgängig"
+    ],
+    [
+      "Strg+Y",
+      "Wiederholen"
+    ],
+    [
+      "Strg+A",
+      "Alle Songs auswählen"
+    ],
+    [
+      "Strg+C",
+      "Tags kopieren"
+    ],
+    [
+      "Strg+X",
+      "Tags ausschneiden"
+    ],
+    [
+      "Strg+V",
+      "Tags oder ein Coverbild einfügen"
+    ],
+    [
+      "F2",
+      "Datei umbenennen"
+    ],
+    [
+      "Alt+Eingabe",
+      "Eigenschaften"
+    ],
+    [
+      "Entf",
+      "Aus der Liste entfernen"
+    ],
+    [
+      "↑ / ↓",
+      "Vorherigen / nächsten Song auswählen"
+    ],
+    [
+      "Leertaste",
+      "Hörprobe abspielen / pausieren"
+    ]
+  ],
+  "details": [
+    [
+      "Formate",
+      "MP3, FLAC, M4A (AAC und ALAC), OGG Vorbis, Opus, WAV, AIFF"
+    ],
+    [
+      "Geschriebene Tags",
+      "MP3: ID3v2.3 · FLAC, OGG, Opus: Vorbis-Kommentare · M4A: iTunes-Tags · WAV: ID3 + RIFF-INFO · AIFF: ID3"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 oder 11 (64 Bit) mit WebView2-Runtime (meist schon installiert)"
+    ],
+    [
+      "Größe",
+      "Etwa 36 MB, eine einzelne .exe (30 MB als ZIP)"
+    ],
+    [
+      "Daten",
+      "Schreibt nur in deine Musikdateien; die Einstellungen liegen in %LocalAppData%\\CX Meta"
+    ]
+  ]
+}

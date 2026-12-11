@@ -1,0 +1,118 @@
+{
+  "id": "shutdown",
+  "card": {
+    "tag": "Ausschalt-Timer",
+    "text": "Fährt den PC nach einem Countdown oder zu einer Uhrzeit herunter, startet neu, geht in den Energiesparmodus oder Ruhezustand, meldet ab oder sperrt – mit Vorwarnung in der letzten Minute.",
+    "chips": [
+      "Countdown",
+      "Uhrzeit",
+      "6 Aktionen",
+      "Infobereich"
+    ]
+  },
+  "tagline": "Schaltet den PC aus, wann du willst",
+  "intro": "CX Shutdown fährt deinen PC nach einem Countdown oder zu einer festen Uhrzeit herunter – oder startet ihn neu, schickt ihn in den Energiesparmodus oder Ruhezustand, meldet dich ab oder sperrt ihn. Wähl aus, was und wann, starte den Timer und schließ das Fenster; im Infobereich zählt er weiter. Eine Minute vorher kommt er wieder nach vorn, damit du noch abbrechen oder verlängern kannst. Eine winzige native App, ohne Installation, ohne Konto.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Wähl aus, was passieren soll und wann: ein Countdown mit Schnellwahl-Tasten, oder tipp die Zeit einfach ein",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Oder zu einer Uhrzeit – ist sie heute schon vorbei, gilt morgen",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Während er läuft: die Restzeit im Fenster, im Titel und auf dem Taskleisten-Symbol, dazu +10 Min. und +1 Std.",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Eine Minute vorher kommt das Fenster nach vorn, damit du noch abbrechen kannst",
+      "mock": false
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Schließ das Fenster, und der Timer läuft im Infobereich weiter",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "zap",
+      "title": "Sechs Aktionen",
+      "text": "Herunterfahren, Neu starten, Energie sparen, Ruhezustand, Abmelden oder Sperren. Ruhezustand ist ausgegraut, wenn er auf dem PC ausgeschaltet ist."
+    },
+    {
+      "icon": "clock",
+      "title": "Countdown oder Uhrzeit",
+      "text": "In 90 Minuten oder um 23:00 Uhr. Schnellwahl, − und + (gedrückt halten geht schneller), das Mausrad oder einfach die Ziffern tippen."
+    },
+    {
+      "icon": "eye",
+      "title": "Immer im Blick",
+      "text": "Die Restzeit im Fenster, im Titel, als Fortschritt auf dem Taskleisten-Symbol und im Tooltip im Infobereich."
+    },
+    {
+      "icon": "shield",
+      "title": "Keine Überraschungen",
+      "text": "Eine Minute vorher kommt das Fenster nach vorn, damit du abbrechen oder verlängern kannst. Windows fragt wie gewohnt nach nicht gespeicherter Arbeit – außer du setzt den Haken bei „Apps ohne Nachfrage schließen“."
+    },
+    {
+      "icon": "sun",
+      "title": "Bleibt bis dahin wach",
+      "text": "Solange der Timer läuft, geht der PC nicht von selbst in den Energiesparmodus und verpasst ihn. Schläft er trotzdem ein und wacht erst nach der eingestellten Zeit auf, passiert nichts."
+    },
+    {
+      "icon": "keyboard",
+      "title": "Befehlszeile",
+      "text": "Verknüpfungen wie CX-Shutdown.exe --in 30 oder --at 23:00 --action sleep starten sofort einen Timer; --cancel bricht ihn ab."
+    }
+  ],
+  "shortcuts": [
+    [
+      "0–9",
+      "Stunden und Minuten tippen"
+    ],
+    [
+      "Tab / ← →",
+      "Zwischen Stunden und Minuten wechseln"
+    ],
+    [
+      "↑ / ↓",
+      "Eine Minute (oder Stunde) mehr / weniger"
+    ],
+    [
+      "Mausrad",
+      "Fünf Minuten mehr / weniger"
+    ],
+    [
+      "Eingabe",
+      "Timer starten"
+    ]
+  ],
+  "details": [
+    [
+      "Aktionen",
+      "Herunterfahren, Neu starten, Energie sparen, Ruhezustand, Abmelden, Sperren"
+    ],
+    [
+      "Befehlszeile",
+      "--in 30 oder --in 1:30, --at 23:00, --action shutdown|restart|sleep|hibernate|signout|lock, --force, --cancel"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 oder 11 (64 Bit)"
+    ],
+    [
+      "Download",
+      "Etwa 0,2 MB (ZIP), eine einzelne EXE, keine Installation"
+    ],
+    [
+      "Daten",
+      "Die letzten Einstellungen in der Registry unter HKEY_CURRENT_USER\\Software\\CX\\CX Shutdown. Funktioniert offline, kein Konto"
+    ]
+  ]
+}

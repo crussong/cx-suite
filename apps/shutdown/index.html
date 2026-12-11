@@ -4,10 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CX Shutdown · CX Suite</title>
+<script>try{if(!localStorage.getItem("cx-lang")&&/^de\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||""))location.replace("../../de/apps/shutdown/"+location.hash)}catch(e){}</script>
 <meta name="description" content="CX Shutdown – Turns the PC off when you say so">
+<meta name="theme-color" content="#ff5a3c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CX Suite">
+<meta property="og:locale" content="en_US">
 <meta property="og:title" content="CX Shutdown · CX Suite">
 <meta property="og:description" content="Turns the PC off when you say so">
-<meta property="og:image" content="shot-1.webp">
+<meta property="og:url" content="https://crussong.github.io/cx-suite/apps/shutdown/">
+<meta property="og:image" content="https://crussong.github.io/cx-suite/og/shutdown-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CX Shutdown · CX Suite">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://crussong.github.io/cx-suite/apps/shutdown/">
+<link rel="alternate" hreflang="de" href="https://crussong.github.io/cx-suite/de/apps/shutdown/">
 <link rel="icon" href="../../assets/icons/shutdown.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,6 +35,7 @@
     <a href="../../#apps" class="keep">All apps</a>
     <a href="../../#start">Install</a>
     <a href="../../#fragen">FAQ</a>
+    <a class="lang" href="../../de/apps/shutdown/" hreflang="de" lang="de" title="Deutsch" onclick="try{localStorage.setItem('cx-lang','de')}catch(e){}">DE</a>
   </div>
 </div></nav>
 
@@ -38,7 +51,7 @@
     </div>
     <div class="side">
       <a class="btn primary" href="https://github.com/crussong/cx-suite/releases/latest/download/CX-Shutdown-Windows.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download · 0.2 MB</a>
-      <span class="ver">v1.0.0 · Windows 10 &amp; 11</span>
+      <span class="ver">v1.1.0 · Windows 10 &amp; 11</span>
     </div>
   </div>
   <p class="intro">CX Shutdown shuts your PC down after a countdown or at a set time – or restarts it, puts it to sleep or into hibernation, signs you out or locks it. Pick what and when, start the timer and close the window; it keeps counting in the notification area. A minute before, it comes back to the front so you can still cancel or add time. A tiny native app, no setup, no account.</p>
@@ -54,7 +67,7 @@
 </div></section>
 
 <section><div class="wrap">
-  <div class="two"><div class="box"><h3>Keyboard shortcuts</h3><table class="rows"><tr><td><span class="keys"><kbd>0–9</kbd></span></td><td>Type hours and minutes</td></tr><tr><td><span class="keys"><kbd>Tab / ← →</kbd></span></td><td>Switch between hours and minutes</td></tr><tr><td><span class="keys"><kbd>↑ / ↓</kbd></span></td><td>One minute (or hour) more / less</td></tr><tr><td><span class="keys"><kbd>Mouse wheel</kbd></span></td><td>Five minutes more / less</td></tr><tr><td><span class="keys"><kbd>Enter</kbd></span></td><td>Start the timer</td></tr></table></div><div class="box"><h3>Details</h3><table class="rows"><tr><td>Actions</td><td>Shut down, restart, sleep, hibernate, sign out, lock</td></tr><tr><td>Command line</td><td>--in 30 or --in 1:30, --at 23:00, --action shutdown|restart|sleep|hibernate|signout|lock, --force, --cancel</td></tr><tr><td>Requirements</td><td>Windows 10 or 11 (64-bit)</td></tr><tr><td>Download</td><td>About 0.2 MB (ZIP), a single EXE, no installation</td></tr><tr><td>Data</td><td>The last settings in the registry under HKEY_CURRENT_USER\Software\CX\CX Shutdown. Works offline, no account</td></tr><tr><td>Version</td><td>1.0.0</td></tr></table></div></div>
+  <div class="two"><div class="box"><h3>Keyboard shortcuts</h3><table class="rows"><tr><td><span class="keys"><kbd>0–9</kbd></span></td><td>Type hours and minutes</td></tr><tr><td><span class="keys"><kbd>Tab / ← →</kbd></span></td><td>Switch between hours and minutes</td></tr><tr><td><span class="keys"><kbd>↑ / ↓</kbd></span></td><td>One minute (or hour) more / less</td></tr><tr><td><span class="keys"><kbd>Mouse wheel</kbd></span></td><td>Five minutes more / less</td></tr><tr><td><span class="keys"><kbd>Enter</kbd></span></td><td>Start the timer</td></tr></table></div><div class="box"><h3>Details</h3><table class="rows"><tr><td>Actions</td><td>Shut down, restart, sleep, hibernate, sign out, lock</td></tr><tr><td>Command line</td><td>--in 30 or --in 1:30, --at 23:00, --action shutdown|restart|sleep|hibernate|signout|lock, --force, --cancel</td></tr><tr><td>Requirements</td><td>Windows 10 or 11 (64-bit)</td></tr><tr><td>Download</td><td>About 0.2 MB (ZIP), a single EXE, no installation</td></tr><tr><td>Data</td><td>The last settings in the registry under HKEY_CURRENT_USER\Software\CX\CX Shutdown. Works offline, no account</td></tr><tr><td>Language</td><td>German or English – switch it in the app (default: the Windows language)</td></tr><tr><td>Version</td><td>1.1.0</td></tr></table></div></div>
 </div></section>
 
 <section><div class="wrap">

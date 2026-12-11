@@ -1,0 +1,121 @@
+{
+  "id": "find",
+  "card": {
+    "tag": "Dateisuche",
+    "text": "Findet Dateien und Ordner auf allen Laufwerken, während du tippst, hält seinen Index selbst aktuell und zeigt eine Vorschau von Bildern, Videos, Musik und Text.",
+    "chips": [
+      "Sofort",
+      "Live-Index",
+      "Vorschau",
+      "Filter"
+    ]
+  },
+  "tagline": "Jede Datei auf deinem PC, während du tippst",
+  "intro": "CX Find durchsucht alle deine Laufwerke, während du tippst – Namen, Ordner, Platzhalter, Größen und Datumsangaben – und zeigt die Ergebnisse in Millisekunden. Es legt seinen Index einmal an und verfolgt danach jede Änderung auf der Platte selbst, sodass neue, umbenannte und gelöschte Dateien sofort auftauchen. Eine Vorschau neben der Liste zeigt Bilder (auch PSD), Videos, Musik, Text und Code. Eine kleine native App, ohne Installation, ohne Konto, nichts verlässt deinen PC.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Ergebnisse schon beim Tippen, mit hervorgehobenem Treffer und einer Vorschau des Bildes",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Eine leere Suche zeigt, was sich zuletzt geändert hat; Textdateien und Code erscheinen in der Vorschau als Text",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Filter wie size:>1gb mit dem Chip „Videos“, nach Größe sortiert, und das Kontextmenü",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Laufwerke wählen, Ordner ausschließen, mit Windows starten und das Tastenkürzel festlegen",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "zap",
+      "title": "Sofort Ergebnisse",
+      "text": "Über eine Million Dateien in wenigen Millisekunden durchsucht. Mehrere Wörter müssen alle vorkommen, in beliebiger Reihenfolge; der passende Teil wird hervorgehoben."
+    },
+    {
+      "icon": "refresh",
+      "title": "Immer aktuell",
+      "text": "Nach dem ersten Einlesen überwacht CX Find die Laufwerke und aktualisiert den Index laufend. Beim nächsten Start lädt es den gespeicherten Index und gleicht ihn im Hintergrund ab."
+    },
+    {
+      "icon": "sliders",
+      "title": "Suchsprache",
+      "text": "Platzhalter (*.psd), Anführungszeichen, | für oder, ! für nicht und Filter für Endung, Größe, Datum, Art und Pfad – auf Deutsch oder Englisch."
+    },
+    {
+      "icon": "eye",
+      "title": "Vorschau",
+      "text": "Bilder und Photoshop-Dateien, Vorschaubilder von Videos, Musik mit Titel, Interpret und Länge, Text und Code und alles, wofür Windows ein Vorschaubild hat."
+    },
+    {
+      "icon": "folder",
+      "title": "Wie im Explorer",
+      "text": "Öffnen, Öffnen mit, Im Ordner anzeigen, Kopieren, Umbenennen, in den Papierkorb löschen, Eigenschaften, das komplette Windows-Kontextmenü und Ziehen in andere Apps."
+    },
+    {
+      "icon": "keyboard",
+      "title": "Immer griffbereit",
+      "text": "Strg+Alt+F holt es von überall nach vorn. Es kann mit Windows starten, im Infobereich warten und Ordnern im Explorer „Mit CX Find durchsuchen“ hinzufügen."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Strg+Alt+F",
+      "CX Find von überall öffnen (änderbar)"
+    ],
+    [
+      "↑ / ↓",
+      "Durch die Ergebnisse gehen"
+    ],
+    [
+      "Eingabe / Strg+Eingabe",
+      "Öffnen / im Ordner anzeigen"
+    ],
+    [
+      "Strg+C / Strg+Umschalt+C",
+      "Dateien kopieren / ihre Pfade kopieren"
+    ],
+    [
+      "F2 / Entf",
+      "Umbenennen / in den Papierkorb"
+    ],
+    [
+      "Alt+P",
+      "Vorschau ein- oder ausblenden"
+    ],
+    [
+      "Esc",
+      "Suche leeren"
+    ]
+  ],
+  "details": [
+    [
+      "Suchsyntax",
+      "wort wort, \"genaue Wortfolge\", a | b, !nicht, *.psd, ext:jpg;png, size:>100mb, dm:heute, dm:2024, type:video, folder:, file:, path:d:\\spiele"
+    ],
+    [
+      "Laufwerke",
+      "Feste Laufwerke und Wechseldatenträger (NTFS, exFAT, FAT32); Netzlaufwerke werden nicht indiziert"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 oder 11 (64 Bit), keine Administratorrechte nötig"
+    ],
+    [
+      "Download",
+      "Etwa 0,3 MB (ZIP), eine einzelne EXE, keine Installation"
+    ],
+    [
+      "Daten",
+      "Nur Namen, Größen und Datumsangaben – nie Dateiinhalte – in %LOCALAPPDATA%\\CX\\CX Find\\index.dat; Einstellungen unter HKEY_CURRENT_USER\\Software\\CX\\CX Find. Funktioniert offline, kein Konto"
+    ]
+  ]
+}

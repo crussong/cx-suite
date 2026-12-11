@@ -1,0 +1,172 @@
+{
+  "id": "sheet",
+  "card": {
+    "tag": "Tabellenkalkulation",
+    "text": "Rechne mit mehr als 150 Funktionen, mehreren Blättern, Zahlenformaten, bedingter Formatierung, Filtern, Diagrammen, PDF-Export und Excel-Dateien (.xlsx).",
+    "chips": [
+      "Excel-Dateien",
+      "Diagramme",
+      "Filtern & Sortieren",
+      "PDF"
+    ]
+  },
+  "tagline": "Eine schnelle Tabellenkalkulation, die Excel versteht",
+  "intro": "CX Sheet ist eine schlanke Tabellenkalkulation für Haushaltsbuch, Listen, Auswertungen und Rechnungen. Sie bietet Formeln mit über 150 Funktionen, Zahlenformate, bedingte Formatierung, Sortieren und Filtern, Diagramme und Drucken mit echten Seitenumbrüchen. Sie öffnet und speichert Excel-Dateien (.xlsx) und CSV, scrollt flüssig durch Hunderttausende Zeilen und nutzt auf einem deutschen Windows deutsche Funktionsnamen. Kein Konto, kein Abo, kein Menüband.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Ein Haushaltsbuch: Formeln, Währungsformate, fixierte Kopfzeile, Datenbalken und ein Diagramm",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Eine Formel eingeben: Bezüge sind im Blatt farbig markiert, dazu Vorschläge und die Argumente der Funktion",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Eine Liste direkt im Spaltenkopf filtern und sortieren",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Bedingte Formatierung: Regeln, Farbskalen und Datenbalken",
+      "mock": false
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Drucken und PDF: Papier, Ausrichtung, Ränder und „Alle Spalten auf einer Seite“",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "grid",
+      "title": "Schnell auch bei großen Tabellen",
+      "text": "Das Raster wird gezeichnet statt aus Seitenelementen gebaut, deshalb scrollen auch Hunderttausende Zeilen flüssig. Mehrere Blätter, fixierte Zeilen und Spalten, ausgeblendete Zeilen und Spalten, farbige Blattregister und Zoom."
+    },
+    {
+      "icon": "edit",
+      "title": "Formeln, die mitrechnen",
+      "text": "Über 150 Funktionen: SUMME, WENN, SVERWEIS, XVERWEIS, ZÄHLENWENNS, SUMMEWENNS, INDEX und VERGLEICH, Text-, Datums- und Finanzfunktionen. Bezüge auf andere Blätter und benannte Bereiche, neu berechnet schon beim Tippen."
+    },
+    {
+      "icon": "text",
+      "title": "Formate und Gestaltung",
+      "text": "Währung, Prozent, Datum, Uhrzeit, Brüche und eigene Formatcodes, Schriften und Farben, Rahmen, Ausrichtung, Zeilenumbruch und verbundene Zellen. Format übertragen inklusive."
+    },
+    {
+      "icon": "list",
+      "title": "Sortieren, filtern, ausfüllen",
+      "text": "Nach mehreren Spalten sortieren, Listen über die Kopfzeile filtern, suchen und ersetzen und Reihen durch Ziehen ausfüllen: Zahlen, Datumswerte, Wochentage und Monate."
+    },
+    {
+      "icon": "layers",
+      "title": "Bedingte Formatierung",
+      "text": "Heb Werte über oder unter einer Grenze hervor, Duplikate, die Top 10 oder alles, was eine Formel bestimmt – oder zeig Farbskalen und Datenbalken."
+    },
+    {
+      "icon": "image",
+      "title": "Diagramme",
+      "text": "Säulen-, Balken-, Linien-, Flächen-, Kreis-, Ring- und Punktdiagramme, die sich mit den Daten aktualisieren. Verschieb sie und änder ihre Größe direkt im Blatt."
+    },
+    {
+      "icon": "copy",
+      "title": "Excel-Dateien rein, Excel-Dateien raus",
+      "text": "Öffnet und speichert .xlsx mit Formeln, Formaten, verbundenen Zellen, fixierten Bereichen, Filtern, bedingter Formatierung und Diagrammen. Was CX Sheet nicht übernehmen kann, nennt es, bevor du die Datei überschreibst. CSV rein und raus geht auch."
+    },
+    {
+      "icon": "download",
+      "title": "Drucken und PDF",
+      "text": "Seitenumbrüche über Zeilen und Spalten, Hoch- oder Querformat, „An Seitenbreite anpassen“, Gitternetzlinien, Überschriften und Seitenzahlen. Speichert ein PDF mit einem Klick."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Strg+S",
+      "Speichern"
+    ],
+    [
+      "Strg+P",
+      "Drucken und PDF"
+    ],
+    [
+      "F2",
+      "Zelle bearbeiten"
+    ],
+    [
+      "Alt+Eingabe",
+      "Zeilenumbruch in der Zelle"
+    ],
+    [
+      "Strg+Eingabe",
+      "In alle markierten Zellen eintragen"
+    ],
+    [
+      "F4",
+      "Bezug absolut / relativ"
+    ],
+    [
+      "Strg+D / R",
+      "Nach unten / nach rechts ausfüllen"
+    ],
+    [
+      "Alt+=",
+      "AutoSumme"
+    ],
+    [
+      "Strg+;",
+      "Heutiges Datum"
+    ],
+    [
+      "Strg+Pfeiltaste",
+      "Zum Rand des Datenbereichs springen"
+    ],
+    [
+      "Strg+Bild auf / Bild ab",
+      "Voriges / nächstes Blatt"
+    ],
+    [
+      "Strg+1",
+      "Zellen formatieren"
+    ],
+    [
+      "Strg+Umschalt+L",
+      "Filter ein oder aus"
+    ],
+    [
+      "Strg+F / H",
+      "Suchen / Ersetzen"
+    ]
+  ],
+  "details": [
+    [
+      "Öffnet",
+      "XLSX, XLSM (ohne Makros), CXS (das eigene Format von CX Sheet), CSV, TSV und TXT"
+    ],
+    [
+      "Speichert",
+      "XLSX (Standard) und CXS; exportiert CSV, TSV und PDF"
+    ],
+    [
+      "Funktionen",
+      "Über 150, auf einem deutschen Windows mit deutschen Namen (in der Datei auf Englisch, wie bei Excel)"
+    ],
+    [
+      "Nicht enthalten",
+      "Pivot-Tabellen, Makros, Power Query, dynamische Arrayformeln, Bilder und Kommentare; Excel-Dateien damit öffnen sich ohne diese Teile"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 Version 2004 oder neuer (64 Bit) oder Windows 11, WebView2 Runtime"
+    ],
+    [
+      "Download",
+      "Etwa 29 MB (ZIP), eine einzelne EXE, keine Installation"
+    ],
+    [
+      "Daten",
+      "Tabellen dort, wo du sie speicherst; Wiederherstellungskopien und zuletzt geöffnete Dateien in %LOCALAPPDATA%\\CX Sheet. Funktioniert offline, ohne Konto"
+    ]
+  ]
+}
