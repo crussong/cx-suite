@@ -3,7 +3,7 @@
     "id": "hub",
     "name": "CX Hub",
     "tag": "Launcher & updater",
-    "ver": "1.16.0",
+    "ver": "1.17.0",
     "file": "CX-Hub-Windows.zip",
     "size": "0.4 MB",
     "hub": true,
@@ -241,6 +241,22 @@
       "RAR",
       "Preview",
       "Explorer menu"
+    ]
+  },
+  {
+    "id": "sound",
+    "name": "CX Sound",
+    "tag": "Sound",
+    "ver": "1.0.0",
+    "file": "CX-Sound-Windows.zip",
+    "size": "0.3 MB",
+    "isNew": true,
+    "text": "Switch speakers and headphones in one click, set the volume per app and mute the microphone with a hotkey – right from the tray.",
+    "chips": [
+      "Output switch",
+      "Per-app volume",
+      "Mic hotkey",
+      "Tray"
     ]
   },
   {

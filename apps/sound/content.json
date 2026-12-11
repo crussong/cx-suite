@@ -1,0 +1,119 @@
+{
+  "id": "sound",
+  "tagline": "Your sound, one click away",
+  "intro": "CX Sound switches between speakers, headphones, headset and monitor with one click or a hotkey, gives every app its own volume slider with a live level meter and mutes your microphone from anywhere with a single key combination. It lives quietly in the notification area, shows briefly on screen what just changed and stays out of the way otherwise. A single small EXE, no setup, no ads, no nagging.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Output and input devices, the overall volume and every app with its own slider and level meter",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Settings: recording a new hotkey, autostart and the on-screen display",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "The tray menu switches devices directly; the orange dot means the microphone is muted",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "The on-screen display after switching the output with Ctrl+Alt+F11",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "monitor",
+      "title": "Switch in one click",
+      "text": "Speakers, headphones, headset or monitor: click a device and it becomes the default for every app – and, if you like, for calls too. Or switch from the tray menu."
+    },
+    {
+      "icon": "sliders",
+      "title": "Volume per app",
+      "text": "Every app that plays sound gets its own slider, mute button and level meter, whichever device it plays on. Several streams of one program are combined."
+    },
+    {
+      "icon": "keyboard",
+      "title": "Hotkeys everywhere",
+      "text": "Ctrl+Alt+F11 cycles through your output devices, Ctrl+Alt+F12 mutes the microphone – in games, calls and full-screen apps. Both can be changed in seconds."
+    },
+    {
+      "icon": "eye",
+      "title": "Always know the mic state",
+      "text": "A short on-screen display confirms every hotkey, and the tray icon carries an orange dot while the microphone is muted."
+    },
+    {
+      "icon": "tag",
+      "title": "Devices your way",
+      "text": "Give devices your own names, such as “Desk” instead of a driver name, and let the hotkey skip the ones you never use."
+    },
+    {
+      "icon": "zap",
+      "title": "Light in the tray",
+      "text": "Starts quietly with Windows if you want and uses practically no CPU while the window is closed. Meters and the app list only run while you look at them."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Ctrl+Alt+F11",
+      "Next output device (anywhere, changeable)"
+    ],
+    [
+      "Ctrl+Alt+F12",
+      "Microphone mute / on (anywhere, changeable)"
+    ],
+    [
+      "Up / Down",
+      "Overall volume ± 2 %"
+    ],
+    [
+      "Page Up / Page Down",
+      "Overall volume ± 10 %"
+    ],
+    [
+      "M",
+      "Mute / unmute"
+    ],
+    [
+      "Mouse wheel",
+      "Over a slider or icon: change that volume"
+    ],
+    [
+      "Ctrl+,",
+      "Settings"
+    ],
+    [
+      "Esc",
+      "Hide the window"
+    ]
+  ],
+  "details": [
+    [
+      "Devices",
+      "All active output and input devices; default and communications device; own names; skip devices when switching"
+    ],
+    [
+      "Apps",
+      "Volume, mute and level for every app with an audio session, on all output devices"
+    ],
+    [
+      "Tray",
+      "Left click shows or hides the window, right click switches devices, mutes the microphone or quits"
+    ],
+    [
+      "Requirements",
+      "Windows 10 or 11 (64-bit), no administrator rights"
+    ],
+    [
+      "Download",
+      "About 0.3 MB (ZIP), a single EXE, no installation"
+    ],
+    [
+      "Data",
+      "Settings in HKEY_CURRENT_USER\\Software\\CX\\CX Sound; device names in %LOCALAPPDATA%\\CX\\CX Sound. Works offline, no account"
+    ]
+  ]
+}
