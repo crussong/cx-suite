@@ -1,0 +1,165 @@
+{
+  "id": "capture",
+  "card": {
+    "tag": "Screenshots",
+    "text": "Bereich, Fenster oder Vollbild aufnehmen, mit Pfeilen, Nummern, Text und Verpixeln beschriften und dann kopieren, speichern, anheften oder an Discord schicken.",
+    "chips": [
+      "Bereich & Fenster",
+      "Pfeile & Nummern",
+      "Verpixeln",
+      "Anheften"
+    ]
+  },
+  "tagline": "Bildschirm festhalten, beschriften, weitergeben",
+  "intro": "CX Capture nimmt einen Bereich, ein Fenster oder den ganzen Bildschirm auf, sobald du Druck drückst, friert den Desktop ein und lässt dich die Aufnahme direkt an Ort und Stelle beschriften: Pfeile, Text, Nummern und echtes Verpixeln. Danach kopierst du sie, speicherst sie, heftest sie über alles andere oder schickst sie an Discord. Es sitzt still im Infobereich – eine einzelne winzige EXE, ohne Installation, ohne Konto.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Einen Bereich auf dem eingefrorenen Desktop wählen: die Größenanzeige und die 8-fach-Lupe mit Position, Größe und der Farbe unter dem Mauszeiger",
+      "mock": true
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Direkt beschriften: ein Rahmen, Nummern, ein Pfeil mit Text und ein verpixelter API-Schlüssel – die Werkzeugleiste sitzt gleich unter der Auswahl",
+      "mock": true
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Eine angeheftete Aufnahme schwebt über den Notizen, die du gerade schreibst; Rechtsklick zum Kopieren, Speichern unter oder für die Originalgröße",
+      "mock": true
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Letzte Aufnahmen: Vorschaubilder mit Datum und Größe, beim Darüberfahren kopieren, anheften, im Ordner zeigen oder löschen",
+      "mock": true
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Einstellungen: die Druck-Taste vom Snipping Tool übernehmen und jedes Tastenkürzel festlegen",
+      "mock": true
+    }
+  ],
+  "features": [
+    {
+      "icon": "crop",
+      "title": "Bereich, Fenster oder Bildschirm",
+      "text": "Zieh einen Bereich auf, klick auf das hervorgehobene Fenster unter der Maus oder drück F für alle Bildschirme und M für den aktuellen. Mehrere Monitore mit unterschiedlicher Skalierung landen 1:1 in echten Pixeln im Bild."
+    },
+    {
+      "icon": "search",
+      "title": "Pixelgenaue Lupe",
+      "text": "Eine 8-fach-Lupe zeigt die Pixel unter dem Mauszeiger mit Position, Auswahlgröße und Farbe. Pfeiltasten schieben um einen Pixel, C kopiert die Farbe als Hex-Wert."
+    },
+    {
+      "icon": "edit",
+      "title": "Direkt beschriften",
+      "text": "Die Werkzeugleiste dockt neben der Auswahl an: Pfeil, Rechteck, Ellipse, Linie, Stift, Textmarker und Text in 8 Farben und 3 Stärken, mit Rückgängig und Wiederholen."
+    },
+    {
+      "icon": "list",
+      "title": "Nummerierte Schritte",
+      "text": "Ein Klick setzt nummerierte Kreise 1, 2, 3 … – ideal für schnelle Anleitungen und Fehlermeldungen."
+    },
+    {
+      "icon": "shield",
+      "title": "Wirklich verpixeln",
+      "text": "Verpixeln ersetzt die Pixel im gespeicherten Bild durch grobe Blöcke, Passwörter, Schlüssel und Adressen lassen sich also nicht zurückholen – es ist kein Weichzeichner, den man rückgängig rechnen kann."
+    },
+    {
+      "icon": "copy",
+      "title": "Kopieren, speichern, anheften",
+      "text": "Eingabe kopiert das Bild für jede App, Strg+S speichert es als PNG oder JPG nach deinem Dateinamen-Muster, Strg+P heftet es über alles andere – Zoom von 25 bis 400 %, durchsichtig, so viele du willst."
+    },
+    {
+      "icon": "share",
+      "title": "Direkt an Discord",
+      "text": "Einmal die Webhook-Adresse eines Kanals eintragen, dann schickt Strg+D die Aufnahme dorthin. Bilder über 10 MB gehen automatisch als kleineres JPG raus."
+    },
+    {
+      "icon": "keyboard",
+      "title": "Die Druck-Taste, wie du willst",
+      "text": "Druck, Strg+Druck und Umschalt+Druck nehmen Bereich, Fenster oder Vollbild auf. Gibt Windows die Druck-Taste an das Snipping Tool, holt ein Knopf sie zurück – bis dahin geht Strg+Alt+S immer."
+    },
+    {
+      "icon": "clock",
+      "title": "Letzte Aufnahmen und Verzögerung",
+      "text": "Die letzten 50 Aufnahmen als Vorschaubilder zum erneuten Kopieren, Anheften, Zeigen oder Löschen. Eine Verzögerung von 3, 5 oder 10 Sekunden aus dem Infobereich erwischt auch aufgeklappte Menüs."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Druck",
+      "Bereich aufnehmen (überall, änderbar)"
+    ],
+    [
+      "Strg+Alt+S",
+      "Bereich aufnehmen – zweites Kürzel, das immer geht"
+    ],
+    [
+      "Strg+Druck",
+      "Fenster aufnehmen"
+    ],
+    [
+      "Umschalt+Druck",
+      "Ganzen Bildschirm aufnehmen"
+    ],
+    [
+      "F / M",
+      "Beim Aufnehmen: alle Bildschirme / Bildschirm unter der Maus"
+    ],
+    [
+      "C",
+      "Beim Aufnehmen: Farbe unter dem Mauszeiger kopieren"
+    ],
+    [
+      "A, R, E, L, P, H, T, N, X",
+      "Pfeil, Rechteck, Ellipse, Linie, Stift, Textmarker, Text, Nummern, Verpixeln"
+    ],
+    [
+      "Strg+Z / Strg+Y",
+      "Rückgängig / wiederholen"
+    ],
+    [
+      "Eingabe / Strg+C",
+      "Aufnahme kopieren"
+    ],
+    [
+      "Strg+S / Strg+Umschalt+S",
+      "Speichern / speichern unter"
+    ],
+    [
+      "Strg+P",
+      "Anheften"
+    ],
+    [
+      "Strg+D",
+      "An Discord schicken (wenn ein Webhook eingetragen ist)"
+    ]
+  ],
+  "details": [
+    [
+      "Aufnahmen",
+      "Bereich, Fenster, Vollbild oder ein Monitor; Verzögerung von 3, 5 oder 10 Sekunden; Farbwähler; mehrere Monitore mit unterschiedlicher Skalierung"
+    ],
+    [
+      "Speichert",
+      "PNG oder JPG (Qualität 90) in Bilder\\CX Capture oder einem Ordner deiner Wahl; Dateinamen wie „Aufnahme 2026-12-11 214512.png“; Zwischenablage als Bild"
+    ],
+    [
+      "Infobereich",
+      "Linksklick startet eine Aufnahme; Rechtsklick bietet Bereich, Fenster, Vollbild, Verzögerung, Farbe wählen, letzte Aufnahmen und Einstellungen"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 oder 11 (64 Bit), keine Administratorrechte nötig"
+    ],
+    [
+      "Download",
+      "Etwa 0,3 MB (ZIP), eine einzelne EXE, keine Installation"
+    ],
+    [
+      "Daten",
+      "Einstellungen unter HKEY_CURRENT_USER\\Software\\CX\\CX Capture; Liste der letzten Aufnahmen in %LOCALAPPDATA%\\CX\\CX Capture. Sendet nichts, außer du wählst „An Discord schicken“ – und dann nur an deinen Webhook"
+    ]
+  ]
+}

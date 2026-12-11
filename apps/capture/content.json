@@ -1,0 +1,155 @@
+{
+  "id": "capture",
+  "tagline": "Grab the screen, mark it up, pass it on",
+  "intro": "CX Capture takes a region, a window or the whole screen the moment you press Print, freezes the desktop and lets you mark up the capture right where it is: arrows, text, numbered steps and real pixelation. Then copy it, save it, pin it on top of everything or send it to Discord. It lives quietly in the notification area – a single tiny EXE, no setup, no account.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Selecting a region on the frozen desktop: the size label and the 8× loupe with position, size and the colour under the pointer",
+      "mock": true
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Marking up in place: a frame, numbered steps, an arrow with text and a pixelated API key – the toolbar sits right under the selection",
+      "mock": true
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "A pinned capture floats above the notes you are typing; right-click to copy, save as or go back to the original size",
+      "mock": true
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Recent captures: thumbnails with date and size, and copy, pin, show in folder or delete on hover",
+      "mock": true
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Settings: take over the Print key from the Snipping Tool and set every hotkey",
+      "mock": true
+    }
+  ],
+  "features": [
+    {
+      "icon": "crop",
+      "title": "Region, window or screen",
+      "text": "Drag a region, click the highlighted window under the mouse, or press F for all screens and M for the current one. Several monitors with different scaling are captured 1:1 in real pixels."
+    },
+    {
+      "icon": "search",
+      "title": "Pixel-exact loupe",
+      "text": "An 8× loupe shows the pixels under the pointer with position, selection size and colour. Arrow keys nudge by one pixel, C copies the colour as a hex value."
+    },
+    {
+      "icon": "edit",
+      "title": "Mark up in place",
+      "text": "The toolbar docks next to the selection: arrow, rectangle, ellipse, line, pen, highlighter and text in 8 colours and 3 thicknesses, with undo and redo."
+    },
+    {
+      "icon": "list",
+      "title": "Numbered steps",
+      "text": "Click to drop numbered circles 1, 2, 3 … – ideal for quick instructions and bug reports."
+    },
+    {
+      "icon": "shield",
+      "title": "Pixelate for real",
+      "text": "Pixelation replaces the pixels with coarse blocks in the saved picture, so passwords, keys and addresses can't be recovered – it is not a blur that can be undone."
+    },
+    {
+      "icon": "copy",
+      "title": "Copy, save or pin",
+      "text": "Enter copies the picture for any app, Ctrl+S saves it as PNG or JPG with your file-name pattern, Ctrl+P pins it on top of everything – zoom 25 to 400 %, make it see-through, keep as many as you like."
+    },
+    {
+      "icon": "share",
+      "title": "Straight to Discord",
+      "text": "Paste a channel's webhook address once, then Ctrl+D posts the capture there. Pictures over 10 MB go out as a smaller JPG automatically."
+    },
+    {
+      "icon": "keyboard",
+      "title": "The Print key, your way",
+      "text": "Print, Ctrl+Print and Shift+Print capture a region, a window or the full screen. If Windows hands Print to the Snipping Tool, one button takes it over – until then Ctrl+Alt+S always works."
+    },
+    {
+      "icon": "clock",
+      "title": "Recent captures and delay",
+      "text": "The last 50 captures as thumbnails to copy, pin, show or delete again. A 3, 5 or 10 second delay from the tray catches open menus."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Print",
+      "Capture a region (anywhere, changeable)"
+    ],
+    [
+      "Ctrl+Alt+S",
+      "Capture a region – second hotkey that always works"
+    ],
+    [
+      "Ctrl+Print",
+      "Capture a window"
+    ],
+    [
+      "Shift+Print",
+      "Capture the full screen"
+    ],
+    [
+      "F / M",
+      "While capturing: all screens / the screen under the mouse"
+    ],
+    [
+      "C",
+      "While capturing: copy the colour under the pointer"
+    ],
+    [
+      "A, R, E, L, P, H, T, N, X",
+      "Arrow, rectangle, ellipse, line, pen, highlighter, text, steps, pixelate"
+    ],
+    [
+      "Ctrl+Z / Ctrl+Y",
+      "Undo / redo"
+    ],
+    [
+      "Enter / Ctrl+C",
+      "Copy the capture"
+    ],
+    [
+      "Ctrl+S / Ctrl+Shift+S",
+      "Save / save as"
+    ],
+    [
+      "Ctrl+P",
+      "Pin to the screen"
+    ],
+    [
+      "Ctrl+D",
+      "Send to Discord (when a webhook is set)"
+    ]
+  ],
+  "details": [
+    [
+      "Captures",
+      "Region, window, full screen or one monitor; delay of 3, 5 or 10 seconds; colour picker; multi-monitor setups with mixed scaling"
+    ],
+    [
+      "Saves",
+      "PNG or JPG (quality 90) in Pictures\\CX Capture or a folder of your choice; file names like “Capture 2026-12-11 214512.png”; clipboard as a picture"
+    ],
+    [
+      "Tray",
+      "Left click starts a capture; right click offers region, window, full screen, delay, colour picker, recent captures and settings"
+    ],
+    [
+      "Requirements",
+      "Windows 10 or 11 (64-bit), no administrator rights"
+    ],
+    [
+      "Download",
+      "About 0.3 MB (ZIP), a single EXE, no installation"
+    ],
+    [
+      "Data",
+      "Settings in HKEY_CURRENT_USER\\Software\\CX\\CX Capture; recent list in %LOCALAPPDATA%\\CX\\CX Capture. Sends nothing unless you choose “Send to Discord” – and then only to your webhook"
+    ]
+  ]
+}
