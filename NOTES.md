@@ -1,7 +1,5 @@
-**CX Overlay 1.0.1.**
-- After "Enable FPS (restart as administrator)" the tray icon didn't react to clicks – Windows blocks messages from Explorer to programs running as administrator. Fixed: left click, right-click menu and settings work again.
-- Starting CX Overlay again while it runs as administrator now brings its settings to the front reliably.
-- Removed the small ring in the live preview that looked like a glitch.
+**CX Overlay 1.0.2.**
+- After "Enable FPS (restart as administrator)" the settings didn't open any more – not from the tray icon, not from its menu. The restarted copy created its settings window invisible, and every later click only brought that invisible window to the front. Fixed: the window is always shown, and the restart no longer passes a "hidden" start state on.
 
 With CX Hub 1.9.0 the update shows up in the hub by itself.
 
@@ -11,7 +9,7 @@ With CX Hub 1.9.0 the update shows up in the hub by itself.
 | CX Video | 1.1.1 | – |
 | CX Clip | 1.0.0 | – |
 | CX Games | 1.0.1 | – |
-| CX Overlay | 1.0.1 | Tray icon works when running as administrator |
+| CX Overlay | 1.0.2 | Settings open again after the restart as administrator |
 | CX View | 1.3.2 | – |
 | CX Board | 1.1.2 | – |
 | CX Shots | 1.1.1 | – |
