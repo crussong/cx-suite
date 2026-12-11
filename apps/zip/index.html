@@ -4,10 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CX Zip · CX Suite</title>
+<script>try{if(!localStorage.getItem("cx-lang")&&/^de\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||""))location.replace("../../de/apps/zip/"+location.hash)}catch(e){}</script>
 <meta name="description" content="CX Zip – Archives, opened and made in a moment">
 <meta property="og:title" content="CX Zip · CX Suite">
 <meta property="og:description" content="Archives, opened and made in a moment">
-<meta property="og:image" content="shot-1.webp">
+<meta property="og:image" content="https://crussong.github.io/cx-suite/apps/zip/shot-1.webp">
+<link rel="alternate" hreflang="en" href="https://crussong.github.io/cx-suite/apps/zip/">
+<link rel="alternate" hreflang="de" href="https://crussong.github.io/cx-suite/de/apps/zip/">
 <link rel="icon" href="../../assets/icons/zip.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,6 +26,7 @@
     <a href="../../#apps" class="keep">All apps</a>
     <a href="../../#start">Install</a>
     <a href="../../#fragen">FAQ</a>
+    <a class="lang" href="../../de/apps/zip/" hreflang="de" lang="de" title="Deutsch" onclick="try{localStorage.setItem('cx-lang','de')}catch(e){}">DE</a>
   </div>
 </div></nav>
 
@@ -54,7 +58,7 @@
 </div></section>
 
 <section><div class="wrap">
-  <div class="two"><div class="box"><h3>Keyboard shortcuts</h3><table class="rows"><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>O</kbd></span></td><td>Open an archive</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>N</kbd></span></td><td>New archive from files</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>E</kbd></span></td><td>Extract (the selection, if any)</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd><span class="plus">+</span><kbd>E</kbd></span></td><td>Extract next to the archive</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>T</kbd></span></td><td>Test the archive</td></tr><tr><td><span class="keys"><kbd>Enter / double-click</kbd></span></td><td>Open a folder or file</td></tr><tr><td><span class="keys"><kbd>Backspace / Alt</kbd><span class="plus">+</span><kbd>Left</kbd></span></td><td>Up one folder</td></tr><tr><td><span class="keys"><kbd>Del</kbd></span></td><td>Delete from the archive</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>F or just type</kbd></span></td><td>Search the whole archive</td></tr><tr><td><span class="keys"><kbd>F3</kbd></span></td><td>Preview on or off</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>W</kbd></span></td><td>Close the archive</td></tr></table></div><div class="box"><h3>Details</h3><table class="rows"><tr><td>Opens</td><td>ZIP, ZIPX, JAR, APK, EPUB, 7z, RAR, TAR, GZ, BZ2, XZ, ZST, LZMA, ISO, UDF, CAB, WIM, ARJ, LZH, CPIO, RPM, DEB, XAR, .001 and more</td></tr><tr><td>Creates</td><td>ZIP and 7z, from store to ultra compression, optional AES-256 password; ZIP, 7z and TAR can be changed</td></tr><tr><td>Engine</td><td>7-Zip 26.06 by Igor Pavlov (GNU LGPL, unRAR restriction), built unmodified; a 7z.dll next to the EXE is used instead</td></tr><tr><td>Requirements</td><td>Windows 10 or 11 (64-bit), no administrator rights</td></tr><tr><td>Download</td><td>About 1.4 MB (ZIP), a single EXE, no installation</td></tr><tr><td>Data</td><td>Settings in HKEY_CURRENT_USER\Software\CX\CX Zip; library and temp files in %LOCALAPPDATA%\CX\CX Zip. Works offline, no account</td></tr><tr><td>Version</td><td>1.1.0</td></tr></table></div></div>
+  <div class="two"><div class="box"><h3>Keyboard shortcuts</h3><table class="rows"><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>O</kbd></span></td><td>Open an archive</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>N</kbd></span></td><td>New archive from files</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>E</kbd></span></td><td>Extract (the selection, if any)</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd><span class="plus">+</span><kbd>E</kbd></span></td><td>Extract next to the archive</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>T</kbd></span></td><td>Test the archive</td></tr><tr><td><span class="keys"><kbd>Enter / double-click</kbd></span></td><td>Open a folder or file</td></tr><tr><td><span class="keys"><kbd>Backspace / Alt</kbd><span class="plus">+</span><kbd>Left</kbd></span></td><td>Up one folder</td></tr><tr><td><span class="keys"><kbd>Del</kbd></span></td><td>Delete from the archive</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>F or just type</kbd></span></td><td>Search the whole archive</td></tr><tr><td><span class="keys"><kbd>F3</kbd></span></td><td>Preview on or off</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>W</kbd></span></td><td>Close the archive</td></tr></table></div><div class="box"><h3>Details</h3><table class="rows"><tr><td>Opens</td><td>ZIP, ZIPX, JAR, APK, EPUB, 7z, RAR, TAR, GZ, BZ2, XZ, ZST, LZMA, ISO, UDF, CAB, WIM, ARJ, LZH, CPIO, RPM, DEB, XAR, .001 and more</td></tr><tr><td>Creates</td><td>ZIP and 7z, from store to ultra compression, optional AES-256 password; ZIP, 7z and TAR can be changed</td></tr><tr><td>Engine</td><td>7-Zip 26.06 by Igor Pavlov (GNU LGPL, unRAR restriction), built unmodified; a 7z.dll next to the EXE is used instead</td></tr><tr><td>Requirements</td><td>Windows 10 or 11 (64-bit), no administrator rights</td></tr><tr><td>Download</td><td>About 1.4 MB (ZIP), a single EXE, no installation</td></tr><tr><td>Data</td><td>Settings in HKEY_CURRENT_USER\Software\CX\CX Zip; library and temp files in %LOCALAPPDATA%\CX\CX Zip. Works offline, no account</td></tr><tr><td>Language</td><td>German or English – switch it in the app (default: the Windows language)</td></tr><tr><td>Version</td><td>1.1.0</td></tr></table></div></div>
 </div></section>
 
 <section><div class="wrap">

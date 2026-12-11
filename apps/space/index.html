@@ -4,10 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CX Space · CX Suite</title>
+<script>try{if(!localStorage.getItem("cx-lang")&&/^de\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||""))location.replace("../../de/apps/space/"+location.hash)}catch(e){}</script>
 <meta name="description" content="CX Space – See what fills your drives">
 <meta property="og:title" content="CX Space · CX Suite">
 <meta property="og:description" content="See what fills your drives">
-<meta property="og:image" content="shot-1.webp">
+<meta property="og:image" content="https://crussong.github.io/cx-suite/apps/space/shot-1.webp">
+<link rel="alternate" hreflang="en" href="https://crussong.github.io/cx-suite/apps/space/">
+<link rel="alternate" hreflang="de" href="https://crussong.github.io/cx-suite/de/apps/space/">
 <link rel="icon" href="../../assets/icons/space.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,6 +26,7 @@
     <a href="../../#apps" class="keep">All apps</a>
     <a href="../../#start">Install</a>
     <a href="../../#fragen">FAQ</a>
+    <a class="lang" href="../../de/apps/space/" hreflang="de" lang="de" title="Deutsch" onclick="try{localStorage.setItem('cx-lang','de')}catch(e){}">DE</a>
   </div>
 </div></nav>
 
@@ -54,7 +58,7 @@
 </div></section>
 
 <section><div class="wrap">
-  <div class="two"><div class="box"><h3>Keyboard shortcuts</h3><table class="rows"><tr><td><span class="keys"><kbd>F5 / Esc</kbd></span></td><td>Scan again / cancel</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>O</kbd></span></td><td>Analyze a folder</td></tr><tr><td><span class="keys"><kbd>Double-click / scroll</kbd></span></td><td>Zoom into a folder</td></tr><tr><td><span class="keys"><kbd>Backspace / Alt</kbd><span class="plus">+</span><kbd>Left</kbd></span></td><td>Zoom out</td></tr><tr><td><span class="keys"><kbd>Enter</kbd></span></td><td>Zoom in, or show a file in Explorer</td></tr><tr><td><span class="keys"><kbd>Del</kbd></span></td><td>Move to the Recycle Bin</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>C</kbd></span></td><td>Copy path</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>A</kbd></span></td><td>Select all in the list</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>1 … Ctrl</kbd><span class="plus">+</span><kbd>6</kbd></span></td><td>Folders, files, types, duplicates, clean up, history</td></tr></table></div><div class="box"><h3>Details</h3><table class="rows"><tr><td>Scans</td><td>Any fixed or removable drive, or a single folder; junctions and symbolic links are not followed, cloud-only files count as 0</td></tr><tr><td>Duplicates</td><td>Files from 1 MB (or 10 / 100 MB), compared by content</td></tr><tr><td>History</td><td>One snapshot per day, up to 40; folder sizes only</td></tr><tr><td>Requirements</td><td>Windows 10 or 11 (64-bit), no administrator rights</td></tr><tr><td>Download</td><td>About 0.4 MB (ZIP), a single EXE, no installation</td></tr><tr><td>Data</td><td>History in %LOCALAPPDATA%\CX\CX Space; settings in HKEY_CURRENT_USER\Software\CX\CX Space. Works offline, no account</td></tr><tr><td>Version</td><td>1.0.0</td></tr></table></div></div>
+  <div class="two"><div class="box"><h3>Keyboard shortcuts</h3><table class="rows"><tr><td><span class="keys"><kbd>F5 / Esc</kbd></span></td><td>Scan again / cancel</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>O</kbd></span></td><td>Analyze a folder</td></tr><tr><td><span class="keys"><kbd>Double-click / scroll</kbd></span></td><td>Zoom into a folder</td></tr><tr><td><span class="keys"><kbd>Backspace / Alt</kbd><span class="plus">+</span><kbd>Left</kbd></span></td><td>Zoom out</td></tr><tr><td><span class="keys"><kbd>Enter</kbd></span></td><td>Zoom in, or show a file in Explorer</td></tr><tr><td><span class="keys"><kbd>Del</kbd></span></td><td>Move to the Recycle Bin</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>C</kbd></span></td><td>Copy path</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>A</kbd></span></td><td>Select all in the list</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>1 … Ctrl</kbd><span class="plus">+</span><kbd>6</kbd></span></td><td>Folders, files, types, duplicates, clean up, history</td></tr></table></div><div class="box"><h3>Details</h3><table class="rows"><tr><td>Scans</td><td>Any fixed or removable drive, or a single folder; junctions and symbolic links are not followed, cloud-only files count as 0</td></tr><tr><td>Duplicates</td><td>Files from 1 MB (or 10 / 100 MB), compared by content</td></tr><tr><td>History</td><td>One snapshot per day, up to 40; folder sizes only</td></tr><tr><td>Requirements</td><td>Windows 10 or 11 (64-bit), no administrator rights</td></tr><tr><td>Download</td><td>About 0.4 MB (ZIP), a single EXE, no installation</td></tr><tr><td>Data</td><td>History in %LOCALAPPDATA%\CX\CX Space; settings in HKEY_CURRENT_USER\Software\CX\CX Space. Works offline, no account</td></tr><tr><td>Language</td><td>German or English – switch it in the app (default: the Windows language)</td></tr><tr><td>Version</td><td>1.0.0</td></tr></table></div></div>
 </div></section>
 
 <section><div class="wrap">

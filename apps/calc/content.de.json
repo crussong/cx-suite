@@ -1,0 +1,141 @@
+{
+  "id": "calc",
+  "card": {
+    "tag": "Taschenrechner",
+    "text": "Ein Taschenrechner, der 0,1 + 0,2 richtig rechnet: exakt auf 40 Stellen, mit Standard-, Wissenschafts- und Programmierermodus, Verlauf und Speicher.",
+    "chips": [
+      "Exakt",
+      "Wissenschaftlich",
+      "Programmierer",
+      "Verlauf"
+    ]
+  },
+  "tagline": "Ein Taschenrechner, der richtig rechnet",
+  "intro": "CX Calc rechnet mit 40 Dezimalstellen statt mit binären Gleitkommazahlen – deshalb ergibt 0,1 + 0,2 genau 0,3 und 1 ÷ 3 × 3 genau 1. Die Modi Standard, Wissenschaftlich und Programmierer, Punkt vor Strich, Klammern, ein Verlauf aller Rechnungen und eine Speicherliste. Füg eine ganze Rechnung ein, und er rechnet sie aus. Eine winzige native App, ohne Installation, ohne Konto, nichts verlässt deinen PC.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Standardmodus mit der ganzen Rechnung über dem Ergebnis und dem Verlauf daneben",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Wissenschaftlicher Modus mit 2nd-Funktionen; √2 auf zwanzig Stellen",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Programmierermodus: HEX, DEC, OCT und BIN gleichzeitig, 32-Bit-Wortbreite, Bitoperationen",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Die Speicherliste mit eigenen MC-, M+- und M−-Knöpfen und das Modus-Menü",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "zap",
+      "title": "Exakte Dezimalzahlen",
+      "text": "40 signifikante Stellen, durchgehend dezimal: kein 0,30000000000000004, kein 0,9999999, wo eine ganze Zahl hingehört. Exakte Winkel bleiben exakt – sin 30° ist 0,5."
+    },
+    {
+      "icon": "list",
+      "title": "Sieht die ganze Rechnung",
+      "text": "Punkt vor Strich, Klammern, wiederholtes = und cleveres Prozent (200 + 10 % = 220). Die Zeile über dem Ergebnis zeigt die Rechnung, während du sie eingibst."
+    },
+    {
+      "icon": "sliders",
+      "title": "Wissenschaftlich",
+      "text": "Potenzen und Wurzeln, Fakultät bis 3248!, Logarithmen, Winkelfunktionen in Grad, Bogenmaß oder Gon, π, e, Exponent-Eingabe und die Umkehrfunktionen über 2nd."
+    },
+    {
+      "icon": "grid",
+      "title": "Programmierer",
+      "text": "HEX, DEC, OCT und BIN nebeneinander, Wortbreiten von 8 bis 64 Bit im Zweierkomplement, AND, OR, XOR, NOT und Bitverschiebungen. Ziffern, die nicht zur Basis passen, sind gesperrt."
+    },
+    {
+      "icon": "clock",
+      "title": "Verlauf und Speicher",
+      "text": "Jedes Ergebnis bleibt erhalten – ein Klick übernimmt es wieder. Speicher so viele Werte, wie du willst, und rechne zu jedem etwas dazu oder ab. Beides ist morgen noch da."
+    },
+    {
+      "icon": "copy",
+      "title": "Kopieren und Einfügen",
+      "text": "Strg+C kopiert das Ergebnis, Strg+V nimmt eine Zahl in jedem Format (1.234,5 oder 1,234.5 oder 0xFF) – oder eine ganze Rechnung wie 2*(3+4)^2, sogar mitten in einer anderen."
+    }
+  ],
+  "shortcuts": [
+    [
+      "0–9 , .",
+      "Ziffern und Dezimaltrennzeichen (A–F im Programmierermodus)"
+    ],
+    [
+      "Plus, −, *, /",
+      "Rechenarten"
+    ],
+    [
+      "Eingabe / =",
+      "Ergebnis"
+    ],
+    [
+      "Rücktaste / Entf / Esc",
+      "Ziffer löschen / CE / C"
+    ],
+    [
+      "% ^ ! ( )",
+      "Prozent, Potenz, Fakultät, Klammern"
+    ],
+    [
+      "F9",
+      "Vorzeichen wechseln"
+    ],
+    [
+      "Strg+C / Strg+V",
+      "Ergebnis kopieren / Zahl oder Rechnung einfügen"
+    ],
+    [
+      "Strg+M, R, P, Q, L",
+      "MS, MR, M+, M−, MC"
+    ],
+    [
+      "Alt+1 / 2 / 3",
+      "Standard / Wissenschaftlich / Programmierer"
+    ],
+    [
+      "Strg+H",
+      "Verlauf und Speicher"
+    ],
+    [
+      "Strg+T",
+      "Immer im Vordergrund"
+    ]
+  ],
+  "details": [
+    [
+      "Genauigkeit",
+      "40 signifikante Stellen (angezeigt: bis zu 20); wissenschaftliche Funktionen auf 17 Stellen"
+    ],
+    [
+      "Zahlenbereich",
+      "Bis 10^9999; Fakultät bis 3248!"
+    ],
+    [
+      "Programmierer",
+      "QWORD, DWORD, WORD, BYTE; Zweierkomplement"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 oder 11 (64 Bit), keine Administratorrechte nötig"
+    ],
+    [
+      "Download",
+      "Etwa 0,2 MB (ZIP), eine einzelne EXE, keine Installation"
+    ],
+    [
+      "Daten",
+      "Verlauf und Speicher in %LOCALAPPDATA%\\CX\\CX Calc; Einstellungen unter HKEY_CURRENT_USER\\Software\\CX\\CX Calc. Funktioniert offline, kein Konto"
+    ]
+  ]
+}

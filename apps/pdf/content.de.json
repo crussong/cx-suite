@@ -1,0 +1,149 @@
+{
+  "id": "pdf",
+  "card": {
+    "tag": "PDF",
+    "text": "PDFs lesen, durchsuchen und drucken, Seiten umsortieren, drehen und löschen, Dateien zusammenfügen und aufteilen und Bilder zu PDFs machen – schnell und ohne Werbung.",
+    "chips": [
+      "Betrachter",
+      "Seitenwerkzeuge",
+      "Zusammenfügen & Aufteilen",
+      "Bilder zu PDF"
+    ]
+  },
+  "tagline": "PDFs, schnell und aufgeräumt",
+  "intro": "CX PDF öffnet PDFs im Handumdrehen und zeigt sie bei jedem Zoom scharf, mit Miniaturen, Gliederung, Doppelseiten und Vollbild. Es findet jeden Treffer im ganzen Dokument, lässt dich Text auswählen und kopieren und erledigt die alltäglichen Seitenarbeiten: per Ziehen umsortieren, drehen, löschen, extrahieren, mehrere PDFs zusammenfügen, eine in Teile aufteilen, Bilder zu einer PDF machen und Seiten als Bilder exportieren. Passwortgeschützte PDFs und Drucken inklusive. Ohne Installation, ohne Konto, ohne Werbung, nichts wird irgendwohin geschickt.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Doppelseiten in Seitenbreite, mit Seitenminiaturen in der Seitenleiste",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Die Suche markiert jeden Treffer im Dokument; die Gliederung zeigt, wo du gerade bist",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Zwei Seiten in der Seitenleiste markiert – das Seitenmenü dreht, löscht oder extrahiert sie",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "PDFs zusammenfügen: Reihenfolge mit den Pfeilen festlegen, geschützte Dateien werden übersprungen",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "eye",
+      "title": "Schnell und scharf",
+      "text": "Seiten werden im Hintergrund gerendert, die sichtbaren zuerst, und bleiben bei jedem Zoom von 10 bis 800 % gestochen scharf. Seitenbreite, ganze Seite, zwei Seiten nebeneinander und ein Vollbildmodus mit einer Seite pro Bildschirm."
+    },
+    {
+      "icon": "search",
+      "title": "Suchen und kopieren",
+      "text": "Strg+F findet jeden Treffer im ganzen Dokument und markiert ihn, auf Wunsch mit Groß-/Kleinschreibung oder nur ganze Wörter. Mit der Maus über Text ziehen wählt ihn aus, Doppelklick wählt ein Wort, Strg+C kopiert."
+    },
+    {
+      "icon": "layers",
+      "title": "Seitenwerkzeuge",
+      "text": "Miniaturen ziehen, um Seiten umzusortieren, mit Strg+R drehen, mit Entf löschen, Seiten als neue PDF extrahieren oder eine andere PDF vor oder nach einer Seite einfügen. Strg+Z macht jeden Schritt rückgängig."
+    },
+    {
+      "icon": "scissors",
+      "title": "Zusammenfügen und aufteilen",
+      "text": "Mehrere PDFs in der Reihenfolge deiner Wahl zu einer verbinden. Aufteilen nach Bereichen wie „1-3, 4-10, 11-“, alle N Seiten oder jede Seite einzeln."
+    },
+    {
+      "icon": "image",
+      "title": "Bilder rein und raus",
+      "text": "Fotos und Scans zu einer PDF machen, in Bildgröße oder auf A4 oder Letter – JPGs bleiben unverändert, Handyfotos richtig herum. Seiten als PNG oder JPG mit bis zu 600 dpi exportieren."
+    },
+    {
+      "icon": "lock",
+      "title": "Sorgsam mit deinen Dateien",
+      "text": "Öffnet passwortgeschützte PDFs und behält den Schutz beim Speichern. Beim Speichern wird erst eine neue Datei geschrieben und erst am Ende ausgetauscht. Weblinks öffnen sich erst nach einer Rückfrage."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Strg+O",
+      "PDF öffnen"
+    ],
+    [
+      "Strg+S / Strg+Umschalt+S",
+      "Speichern / Speichern unter"
+    ],
+    [
+      "Strg+F",
+      "Suchen; F3 / Umschalt+F3 nächster / vorheriger Treffer"
+    ],
+    [
+      "Strg+G",
+      "Zu Seite springen"
+    ],
+    [
+      "Strg+Plus / Minus",
+      "Vergrößern / verkleinern (auch Strg+Mausrad)"
+    ],
+    [
+      "Strg+0 / Strg+1 / Strg+2",
+      "Ganze Seite / 100 % / Seitenbreite"
+    ],
+    [
+      "Strg+R / Strg+Umschalt+R",
+      "Markierte Seiten nach rechts / links drehen"
+    ],
+    [
+      "Entf",
+      "Markierte Seiten löschen"
+    ],
+    [
+      "Strg+Z / Strg+Y",
+      "Rückgängig / Wiederholen"
+    ],
+    [
+      "Strg+C / Strg+A",
+      "Ausgewählten Text kopieren / allen Text auswählen"
+    ],
+    [
+      "Strg+P",
+      "Drucken"
+    ],
+    [
+      "F11",
+      "Vollbild"
+    ]
+  ],
+  "details": [
+    [
+      "Öffnet",
+      "PDF-Dateien jeder Version, auch passwortgeschützte (RC4 und AES); für „Bilder zu PDF“ Bilder in allen Formaten, die Windows lesen kann"
+    ],
+    [
+      "Speichert",
+      "PDF; Seiten als PNG oder JPG mit 72, 150, 300 oder 600 dpi"
+    ],
+    [
+      "Explorer",
+      "Trägt sich unter „Öffnen mit“ für .pdf ein, nur für dein Konto; kann zur Standard-App für PDFs gemacht werden"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 oder 11 (64 Bit), keine Administratorrechte nötig"
+    ],
+    [
+      "Download",
+      "Etwa 4,3 MB (ZIP): CX-PDF.exe und pdfium.dll, keine Installation"
+    ],
+    [
+      "Daten",
+      "Einstellungen unter HKEY_CURRENT_USER\\Software\\CX\\CX PDF; zuletzt geöffnete Dateien in %LOCALAPPDATA%\\CX\\CX PDF. Funktioniert offline, kein Konto"
+    ],
+    [
+      "Lizenzen",
+      "PDF-Engine: PDFium (BSD-Lizenz) mit den darin enthaltenen Bibliotheken; alle Lizenztexte liegen in CX-PDF-NOTICES.txt bei"
+    ]
+  ]
+}

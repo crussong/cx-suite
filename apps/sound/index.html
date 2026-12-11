@@ -4,10 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CX Sound · CX Suite</title>
+<script>try{if(!localStorage.getItem("cx-lang")&&/^de\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||""))location.replace("../../de/apps/sound/"+location.hash)}catch(e){}</script>
 <meta name="description" content="CX Sound – Your sound, one click away">
 <meta property="og:title" content="CX Sound · CX Suite">
 <meta property="og:description" content="Your sound, one click away">
-<meta property="og:image" content="shot-1.webp">
+<meta property="og:image" content="https://crussong.github.io/cx-suite/apps/sound/shot-1.webp">
+<link rel="alternate" hreflang="en" href="https://crussong.github.io/cx-suite/apps/sound/">
+<link rel="alternate" hreflang="de" href="https://crussong.github.io/cx-suite/de/apps/sound/">
 <link rel="icon" href="../../assets/icons/sound.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,6 +26,7 @@
     <a href="../../#apps" class="keep">All apps</a>
     <a href="../../#start">Install</a>
     <a href="../../#fragen">FAQ</a>
+    <a class="lang" href="../../de/apps/sound/" hreflang="de" lang="de" title="Deutsch" onclick="try{localStorage.setItem('cx-lang','de')}catch(e){}">DE</a>
   </div>
 </div></nav>
 
@@ -54,7 +58,7 @@
 </div></section>
 
 <section><div class="wrap">
-  <div class="two"><div class="box"><h3>Keyboard shortcuts</h3><table class="rows"><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Alt</kbd><span class="plus">+</span><kbd>F11</kbd></span></td><td>Next output device (anywhere, changeable)</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Alt</kbd><span class="plus">+</span><kbd>F12</kbd></span></td><td>Microphone mute / on (anywhere, changeable)</td></tr><tr><td><span class="keys"><kbd>Up / Down</kbd></span></td><td>Overall volume ± 2 %</td></tr><tr><td><span class="keys"><kbd>Page Up / Page Down</kbd></span></td><td>Overall volume ± 10 %</td></tr><tr><td><span class="keys"><kbd>M</kbd></span></td><td>Mute / unmute</td></tr><tr><td><span class="keys"><kbd>Mouse wheel</kbd></span></td><td>Over a slider or icon: change that volume</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>,</kbd></span></td><td>Settings</td></tr><tr><td><span class="keys"><kbd>Esc</kbd></span></td><td>Hide the window</td></tr></table></div><div class="box"><h3>Details</h3><table class="rows"><tr><td>Devices</td><td>All active output and input devices; default and communications device; own names; skip devices when switching</td></tr><tr><td>Apps</td><td>Volume, mute and level for every app with an audio session, on all output devices</td></tr><tr><td>Tray</td><td>Left click shows or hides the window, right click switches devices, mutes the microphone or quits</td></tr><tr><td>Requirements</td><td>Windows 10 or 11 (64-bit), no administrator rights</td></tr><tr><td>Download</td><td>About 0.3 MB (ZIP), a single EXE, no installation</td></tr><tr><td>Data</td><td>Settings in HKEY_CURRENT_USER\Software\CX\CX Sound; device names in %LOCALAPPDATA%\CX\CX Sound. Works offline, no account</td></tr><tr><td>Version</td><td>1.0.0</td></tr></table></div></div>
+  <div class="two"><div class="box"><h3>Keyboard shortcuts</h3><table class="rows"><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Alt</kbd><span class="plus">+</span><kbd>F11</kbd></span></td><td>Next output device (anywhere, changeable)</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Alt</kbd><span class="plus">+</span><kbd>F12</kbd></span></td><td>Microphone mute / on (anywhere, changeable)</td></tr><tr><td><span class="keys"><kbd>Up / Down</kbd></span></td><td>Overall volume ± 2 %</td></tr><tr><td><span class="keys"><kbd>Page Up / Page Down</kbd></span></td><td>Overall volume ± 10 %</td></tr><tr><td><span class="keys"><kbd>M</kbd></span></td><td>Mute / unmute</td></tr><tr><td><span class="keys"><kbd>Mouse wheel</kbd></span></td><td>Over a slider or icon: change that volume</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>,</kbd></span></td><td>Settings</td></tr><tr><td><span class="keys"><kbd>Esc</kbd></span></td><td>Hide the window</td></tr></table></div><div class="box"><h3>Details</h3><table class="rows"><tr><td>Devices</td><td>All active output and input devices; default and communications device; own names; skip devices when switching</td></tr><tr><td>Apps</td><td>Volume, mute and level for every app with an audio session, on all output devices</td></tr><tr><td>Tray</td><td>Left click shows or hides the window, right click switches devices, mutes the microphone or quits</td></tr><tr><td>Requirements</td><td>Windows 10 or 11 (64-bit), no administrator rights</td></tr><tr><td>Download</td><td>About 0.3 MB (ZIP), a single EXE, no installation</td></tr><tr><td>Data</td><td>Settings in HKEY_CURRENT_USER\Software\CX\CX Sound; device names in %LOCALAPPDATA%\CX\CX Sound. Works offline, no account</td></tr><tr><td>Language</td><td>German or English – switch it in the app (default: the Windows language)</td></tr><tr><td>Version</td><td>1.0.0</td></tr></table></div></div>
 </div></section>
 
 <section><div class="wrap">

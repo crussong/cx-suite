@@ -1,0 +1,128 @@
+{
+  "id": "convert",
+  "card": {
+    "tag": "Bildkonverter",
+    "text": "Bilder umwandeln, in der Größe ändern und stapelweise speichern – vorher mit Vorschau.",
+    "chips": [
+      "WebP · AVIF · JPG · PNG",
+      "Größe ändern",
+      "Stapelbearbeitung"
+    ]
+  },
+  "tagline": "Bilder umwandeln und skalieren, eins oder hundert auf einmal",
+  "intro": "CX Convert wandelt Bilder in andere Formate und Größen um. Zieh Fotos, Screenshots oder Icons hinein, wähl ein Format und vergleich das Original mit dem Ergebnis, bevor du speicherst. Alles passiert auf deinem PC, ohne Internet, und deine Originale werden nie überschrieben.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Ein Stapel Fotos, bereit für WebP, mit Vorher-nachher-Regler und der neuen Dateigröße",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Fertig: jedes Bild in den Unterordner „Konvertiert“ umgewandelt, von 16 MB auf 300 KB",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Exakte Größe mit Zuschneiden, Einpassen oder Strecken, dazu schnelle Größenvorlagen",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "ICO mit mehreren Symbolgrößen in einer Datei, die Transparenz bleibt erhalten",
+      "mock": false
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Einen ganzen Ordner mit Bildern auf einmal öffnen",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "image",
+      "title": "Liest fast alles",
+      "text": "JPEG, PNG, WebP, AVIF, HEIC vom iPhone, GIF, BMP, TIFF, ICO, SVG und sogar Photoshop-Dateien (PSD)."
+    },
+    {
+      "icon": "refresh",
+      "title": "Neun Ausgabeformate",
+      "text": "JPG, PNG, WebP, AVIF, GIF, BMP, TIFF, ICO und PDF, jeweils mit einem kurzen Hinweis, wofür das Format gut ist."
+    },
+    {
+      "icon": "eye",
+      "title": "Vorher und nachher",
+      "text": "Zieh den Regler über die Vorschau, um Original und Ergebnis zu vergleichen, und sieh schon vor dem Umwandeln die neue Größe und wie viel du sparst."
+    },
+    {
+      "icon": "crop",
+      "title": "Größe nach Wunsch",
+      "text": "In Prozent, in einen Rahmen eingepasst, feste Breite oder Höhe oder eine exakte Größe mit Zuschneiden, Einpassen oder Strecken. Vorlagen von 4K bis 256 px, und kleine Bilder werden nicht vergrößert."
+    },
+    {
+      "icon": "sliders",
+      "title": "Qualität und Hintergrund",
+      "text": "Qualität für JPG, WebP, AVIF und PDF einstellen, Transparenz behalten oder mit einer Farbe füllen, 16 bis 256 Farben für GIF wählen."
+    },
+    {
+      "icon": "layers",
+      "title": "Alle auf einmal",
+      "text": "Einzelne Bilder hinzufügen, ins Fenster ziehen oder einen ganzen Ordner öffnen und dann alle mit einem Klick umwandeln."
+    },
+    {
+      "icon": "folder",
+      "title": "Speichert, wo du willst",
+      "text": "Neben dem Original, im Unterordner „Konvertiert“ oder in einem Ordner deiner Wahl, auf Wunsch mit einem Zusatz im Dateinamen."
+    },
+    {
+      "icon": "shield",
+      "title": "Sicher und privat",
+      "text": "Originale werden nie überschrieben, ein schon vorhandener Name bekommt „(2)“. Kamera- und Standortdaten werden entfernt, und nichts verlässt deinen PC."
+    },
+    {
+      "icon": "grid",
+      "title": "Icons leicht gemacht",
+      "text": "ICO-Dateien enthalten mehrere Größen von 16 bis 256 Pixeln in einer Datei, für Windows-Symbole und Favicons."
+    }
+  ],
+  "shortcuts": [
+    [
+      "↑ / ↓",
+      "Vorheriges / nächstes Bild auswählen"
+    ],
+    [
+      "Entf",
+      "Bild aus der Liste entfernen"
+    ],
+    [
+      "← / →",
+      "Vergleichsregler verschieben (wenn fokussiert)"
+    ],
+    [
+      "Esc",
+      "Menü oder Dialog schließen"
+    ]
+  ],
+  "details": [
+    [
+      "Liest",
+      "JPEG, PNG, WebP, AVIF, HEIC, GIF, BMP, TIFF, ICO, SVG, PSD"
+    ],
+    [
+      "Schreibt",
+      "JPEG, PNG, WebP, AVIF, GIF, BMP, TIFF, ICO, PDF"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 oder 11 (64 Bit) mit WebView2-Runtime, funktioniert offline"
+    ],
+    [
+      "Download",
+      "Etwa 32 MB (ZIP), eine einzelne EXE, keine Installation"
+    ],
+    [
+      "Daten",
+      "Umgewandelte Dateien landen neben dem Original, in „Konvertiert“ oder in einem Ordner deiner Wahl; Einstellungen in %LOCALAPPDATA%\\CX Convert"
+    ]
+  ]
+}

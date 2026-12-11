@@ -4,10 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CX Calc · CX Suite</title>
+<script>try{if(!localStorage.getItem("cx-lang")&&/^de\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||""))location.replace("../../de/apps/calc/"+location.hash)}catch(e){}</script>
 <meta name="description" content="CX Calc – A calculator that gets it right">
 <meta property="og:title" content="CX Calc · CX Suite">
 <meta property="og:description" content="A calculator that gets it right">
-<meta property="og:image" content="shot-1.webp">
+<meta property="og:image" content="https://crussong.github.io/cx-suite/apps/calc/shot-1.webp">
+<link rel="alternate" hreflang="en" href="https://crussong.github.io/cx-suite/apps/calc/">
+<link rel="alternate" hreflang="de" href="https://crussong.github.io/cx-suite/de/apps/calc/">
 <link rel="icon" href="../../assets/icons/calc.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,6 +26,7 @@
     <a href="../../#apps" class="keep">All apps</a>
     <a href="../../#start">Install</a>
     <a href="../../#fragen">FAQ</a>
+    <a class="lang" href="../../de/apps/calc/" hreflang="de" lang="de" title="Deutsch" onclick="try{localStorage.setItem('cx-lang','de')}catch(e){}">DE</a>
   </div>
 </div></nav>
 
@@ -54,7 +58,7 @@
 </div></section>
 
 <section><div class="wrap">
-  <div class="two"><div class="box"><h3>Keyboard shortcuts</h3><table class="rows"><tr><td><span class="keys"><kbd>0–9 , .</kbd></span></td><td>Digits and decimal point (A–F in programmer mode)</td></tr><tr><td><span class="keys"><kbd>Plus, −, *, /</kbd></span></td><td>Operators</td></tr><tr><td><span class="keys"><kbd>Enter / =</kbd></span></td><td>Result</td></tr><tr><td><span class="keys"><kbd>Backspace / Del / Esc</kbd></span></td><td>Delete a digit / CE / C</td></tr><tr><td><span class="keys"><kbd>% ^ ! ( )</kbd></span></td><td>Percent, power, factorial, parentheses</td></tr><tr><td><span class="keys"><kbd>F9</kbd></span></td><td>Change sign</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>C / Ctrl</kbd><span class="plus">+</span><kbd>V</kbd></span></td><td>Copy the result / paste a number or calculation</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>M, R, P, Q, L</kbd></span></td><td>MS, MR, M+, M−, MC</td></tr><tr><td><span class="keys"><kbd>Alt</kbd><span class="plus">+</span><kbd>1 / 2 / 3</kbd></span></td><td>Standard / scientific / programmer</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>H</kbd></span></td><td>History and memory</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>T</kbd></span></td><td>Always on top</td></tr></table></div><div class="box"><h3>Details</h3><table class="rows"><tr><td>Precision</td><td>40 significant digits (shown: up to 20); scientific functions to 17 digits</td></tr><tr><td>Range</td><td>Up to 10^9999; factorial up to 3248!</td></tr><tr><td>Programmer</td><td>QWORD, DWORD, WORD, BYTE; two&#x27;s complement</td></tr><tr><td>Requirements</td><td>Windows 10 or 11 (64-bit), no administrator rights</td></tr><tr><td>Download</td><td>About 0.2 MB (ZIP), a single EXE, no installation</td></tr><tr><td>Data</td><td>History and memory in %LOCALAPPDATA%\CX\CX Calc; settings in HKEY_CURRENT_USER\Software\CX\CX Calc. Works offline, no account</td></tr><tr><td>Version</td><td>1.0.2</td></tr></table></div></div>
+  <div class="two"><div class="box"><h3>Keyboard shortcuts</h3><table class="rows"><tr><td><span class="keys"><kbd>0–9 , .</kbd></span></td><td>Digits and decimal point (A–F in programmer mode)</td></tr><tr><td><span class="keys"><kbd>Plus, −, *, /</kbd></span></td><td>Operators</td></tr><tr><td><span class="keys"><kbd>Enter / =</kbd></span></td><td>Result</td></tr><tr><td><span class="keys"><kbd>Backspace / Del / Esc</kbd></span></td><td>Delete a digit / CE / C</td></tr><tr><td><span class="keys"><kbd>% ^ ! ( )</kbd></span></td><td>Percent, power, factorial, parentheses</td></tr><tr><td><span class="keys"><kbd>F9</kbd></span></td><td>Change sign</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>C / Ctrl</kbd><span class="plus">+</span><kbd>V</kbd></span></td><td>Copy the result / paste a number or calculation</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>M, R, P, Q, L</kbd></span></td><td>MS, MR, M+, M−, MC</td></tr><tr><td><span class="keys"><kbd>Alt</kbd><span class="plus">+</span><kbd>1 / 2 / 3</kbd></span></td><td>Standard / scientific / programmer</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>H</kbd></span></td><td>History and memory</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>T</kbd></span></td><td>Always on top</td></tr></table></div><div class="box"><h3>Details</h3><table class="rows"><tr><td>Precision</td><td>40 significant digits (shown: up to 20); scientific functions to 17 digits</td></tr><tr><td>Range</td><td>Up to 10^9999; factorial up to 3248!</td></tr><tr><td>Programmer</td><td>QWORD, DWORD, WORD, BYTE; two&#x27;s complement</td></tr><tr><td>Requirements</td><td>Windows 10 or 11 (64-bit), no administrator rights</td></tr><tr><td>Download</td><td>About 0.2 MB (ZIP), a single EXE, no installation</td></tr><tr><td>Data</td><td>History and memory in %LOCALAPPDATA%\CX\CX Calc; settings in HKEY_CURRENT_USER\Software\CX\CX Calc. Works offline, no account</td></tr><tr><td>Language</td><td>German or English – switch it in the app (default: the Windows language)</td></tr><tr><td>Version</td><td>1.0.2</td></tr></table></div></div>
 </div></section>
 
 <section><div class="wrap">

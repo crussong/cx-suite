@@ -4,10 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CX Find · CX Suite</title>
+<script>try{if(!localStorage.getItem("cx-lang")&&/^de\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||""))location.replace("../../de/apps/find/"+location.hash)}catch(e){}</script>
 <meta name="description" content="CX Find – Every file on your PC, as you type">
 <meta property="og:title" content="CX Find · CX Suite">
 <meta property="og:description" content="Every file on your PC, as you type">
-<meta property="og:image" content="shot-1.webp">
+<meta property="og:image" content="https://crussong.github.io/cx-suite/apps/find/shot-1.webp">
+<link rel="alternate" hreflang="en" href="https://crussong.github.io/cx-suite/apps/find/">
+<link rel="alternate" hreflang="de" href="https://crussong.github.io/cx-suite/de/apps/find/">
 <link rel="icon" href="../../assets/icons/find.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,6 +26,7 @@
     <a href="../../#apps" class="keep">All apps</a>
     <a href="../../#start">Install</a>
     <a href="../../#fragen">FAQ</a>
+    <a class="lang" href="../../de/apps/find/" hreflang="de" lang="de" title="Deutsch" onclick="try{localStorage.setItem('cx-lang','de')}catch(e){}">DE</a>
   </div>
 </div></nav>
 
@@ -54,7 +58,7 @@
 </div></section>
 
 <section><div class="wrap">
-  <div class="two"><div class="box"><h3>Keyboard shortcuts</h3><table class="rows"><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Alt</kbd><span class="plus">+</span><kbd>F</kbd></span></td><td>Open CX Find from anywhere (changeable)</td></tr><tr><td><span class="keys"><kbd>↑ / ↓</kbd></span></td><td>Move through the results</td></tr><tr><td><span class="keys"><kbd>Enter / Ctrl</kbd><span class="plus">+</span><kbd>Enter</kbd></span></td><td>Open / show in folder</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>C / Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd><span class="plus">+</span><kbd>C</kbd></span></td><td>Copy the files / copy their paths</td></tr><tr><td><span class="keys"><kbd>F2 / Del</kbd></span></td><td>Rename / move to the Recycle Bin</td></tr><tr><td><span class="keys"><kbd>Alt</kbd><span class="plus">+</span><kbd>P</kbd></span></td><td>Show or hide the preview</td></tr><tr><td><span class="keys"><kbd>Esc</kbd></span></td><td>Clear the search</td></tr></table></div><div class="box"><h3>Details</h3><table class="rows"><tr><td>Search syntax</td><td>word word, &quot;exact phrase&quot;, a | b, !not, *.psd, ext:jpg;png, size:&gt;100mb, dm:today, dm:2024, type:video, folder:, file:, path:d:\games</td></tr><tr><td>Drives</td><td>Fixed and removable drives (NTFS, exFAT, FAT32); network drives are not indexed</td></tr><tr><td>Requirements</td><td>Windows 10 or 11 (64-bit), no administrator rights</td></tr><tr><td>Download</td><td>About 0.3 MB (ZIP), a single EXE, no installation</td></tr><tr><td>Data</td><td>Only names, sizes and dates – never file contents – in %LOCALAPPDATA%\CX\CX Find\index.dat; settings in HKEY_CURRENT_USER\Software\CX\CX Find. Works offline, no account</td></tr><tr><td>Version</td><td>1.0.0</td></tr></table></div></div>
+  <div class="two"><div class="box"><h3>Keyboard shortcuts</h3><table class="rows"><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Alt</kbd><span class="plus">+</span><kbd>F</kbd></span></td><td>Open CX Find from anywhere (changeable)</td></tr><tr><td><span class="keys"><kbd>↑ / ↓</kbd></span></td><td>Move through the results</td></tr><tr><td><span class="keys"><kbd>Enter / Ctrl</kbd><span class="plus">+</span><kbd>Enter</kbd></span></td><td>Open / show in folder</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><span class="plus">+</span><kbd>C / Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd><span class="plus">+</span><kbd>C</kbd></span></td><td>Copy the files / copy their paths</td></tr><tr><td><span class="keys"><kbd>F2 / Del</kbd></span></td><td>Rename / move to the Recycle Bin</td></tr><tr><td><span class="keys"><kbd>Alt</kbd><span class="plus">+</span><kbd>P</kbd></span></td><td>Show or hide the preview</td></tr><tr><td><span class="keys"><kbd>Esc</kbd></span></td><td>Clear the search</td></tr></table></div><div class="box"><h3>Details</h3><table class="rows"><tr><td>Search syntax</td><td>word word, &quot;exact phrase&quot;, a | b, !not, *.psd, ext:jpg;png, size:&gt;100mb, dm:today, dm:2024, type:video, folder:, file:, path:d:\games</td></tr><tr><td>Drives</td><td>Fixed and removable drives (NTFS, exFAT, FAT32); network drives are not indexed</td></tr><tr><td>Requirements</td><td>Windows 10 or 11 (64-bit), no administrator rights</td></tr><tr><td>Download</td><td>About 0.3 MB (ZIP), a single EXE, no installation</td></tr><tr><td>Data</td><td>Only names, sizes and dates – never file contents – in %LOCALAPPDATA%\CX\CX Find\index.dat; settings in HKEY_CURRENT_USER\Software\CX\CX Find. Works offline, no account</td></tr><tr><td>Language</td><td>German or English – switch it in the app (default: the Windows language)</td></tr><tr><td>Version</td><td>1.0.0</td></tr></table></div></div>
 </div></section>
 
 <section><div class="wrap">

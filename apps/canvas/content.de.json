@@ -1,0 +1,115 @@
+{
+  "id": "canvas",
+  "card": {
+    "tag": "PSD-Betrachter",
+    "text": "Photoshop-Dateien ohne Photoshop öffnen: Ebenen durchsehen, ein- und ausblenden, exportieren.",
+    "chips": [
+      "PSD",
+      "Ebenen",
+      "PNG-Export"
+    ]
+  },
+  "tagline": "In PSD-Dateien schauen, ohne Photoshop zu öffnen",
+  "intro": "CX Canvas zeigt in einer Sekunde, was in einer Photoshop-Datei steckt: die komplette Vorschau, jede Ebene, die Texte und Schriften und die Farben. Für alle, die PSDs bekommen, aber nicht extra Photoshop starten wollen, nur um eine Schrift nachzusehen, eine Überschrift zu kopieren oder eine Ebene als PNG herauszuholen.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Eine PSD auf einen Blick: Vorschau, Dateiinfos, Anzahl der Ebenen, Farben und Schriften",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Das Ebenenbedienfeld mit Gruppen, ausgeblendeten Ebenen, Füllmethoden und den Effekten der ausgewählten Ebene",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Mehrere PSDs als Galerie geöffnet, mit Vorschauen und Größen",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Alle Textebenen in einer Liste, zum Kopieren oder Speichern als TXT",
+      "mock": false
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Ordner auf deinem PC durchstöbern und alle PSDs darin auf einmal als Galerie öffnen",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "eye",
+      "title": "Sofortige Vorschau",
+      "text": "Öffnet PSD- und PSB-Dateien und zeigt das fertige Bild mit Abmessungen, Farbmodus, Farbtiefe und Dateigröße. Ein Klick wechselt zwischen eingepasst und 100 %."
+    },
+    {
+      "icon": "layers",
+      "title": "Alle Ebenen",
+      "text": "Gruppen, Text-, Pixel- und Einstellungsebenen in Photoshop-Reihenfolge, mit Deckkraft, Füllmethode und Effekten. Wähl eine aus, um Größe und Position zu sehen, oder blende sie aus, um darunterzuschauen."
+    },
+    {
+      "icon": "text",
+      "title": "Texte und Schriften",
+      "text": "Listet jede verwendete Schrift und jede Textebene mit Schrift, Größe und Farbe. Einzelne Texte kopieren, alle auf einmal kopieren oder als TXT-Datei speichern."
+    },
+    {
+      "icon": "palette",
+      "title": "Farben",
+      "text": "Sammelt die Farben von Texten, Formen und Farbüberlagerungen sowie die häufigsten Farben im Bild. Ein Klick auf ein Farbfeld kopiert den Hex-Code."
+    },
+    {
+      "icon": "download",
+      "title": "Export als PNG",
+      "text": "Speichere das ganze Bild, eine einzelne Ebene oder alle Ebenen auf einmal in einen Ordner „<Name> - Ebenen“ neben der PSD."
+    },
+    {
+      "icon": "grid",
+      "title": "Galerie",
+      "text": "Öffne mehrere PSDs auf einmal oder einen ganzen Ordner und bekomm eine Galerie mit Vorschauen, Abmessungen und Dateigrößen."
+    },
+    {
+      "icon": "folder",
+      "title": "Durchstöbern und Zuletzt",
+      "text": "Ordner auf deinem PC direkt in der App durchstöbern und Dateien aus der Liste der zuletzt geöffneten PSDs wieder öffnen."
+    },
+    {
+      "icon": "link",
+      "title": "In Photoshop öffnen",
+      "text": "Ein Klick übergibt die Datei an Photoshop, wenn du sie doch bearbeiten musst. Ohne Photoshop öffnet sie sich in deinem Standardprogramm."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Eingabe / Leertaste",
+      "Fokussierte Ebene auswählen"
+    ],
+    [
+      "Esc",
+      "Dialog schließen"
+    ]
+  ],
+  "details": [
+    [
+      "Formate",
+      "PSD und PSB (große Photoshop-Dokumente)"
+    ],
+    [
+      "Exporte",
+      "PNG (Bild, einzelne Ebenen, alle Ebenen), TXT (alle Texte)"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 oder 11 (64 Bit) mit WebView2-Runtime"
+    ],
+    [
+      "Download",
+      "Etwa 30 MB (ZIP), eine einzelne EXE, keine Installation"
+    ],
+    [
+      "Daten",
+      "Exporte landen neben der PSD; die Liste „Zuletzt“ liegt in %LOCALAPPDATA%\\CX Canvas"
+    ]
+  ]
+}

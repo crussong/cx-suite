@@ -1,0 +1,141 @@
+{
+  "id": "zip",
+  "card": {
+    "tag": "Archive",
+    "text": "Archive öffnen, entpacken und erstellen – ZIP, 7z, RAR, TAR, ISO und mehr – mit Vorschau, AES-256-Passwörtern und Einträgen im Explorer-Menü.",
+    "chips": [
+      "ZIP & 7z",
+      "RAR",
+      "Vorschau",
+      "Explorer-Menü"
+    ]
+  },
+  "tagline": "Archive, im Nu geöffnet und erstellt",
+  "intro": "CX Zip öffnet ZIP, 7z, RAR, TAR, ISO und Dutzende weitere Archivformate, zeigt mit Live-Vorschau für Bilder und Texte, was drinsteckt, und entpackt genau dorthin, wo du es erwartest. Es erstellt ZIP- und 7z-Archive, auf Wunsch mit AES-256-Passwort, ändert ZIP-, 7z- und TAR-Archive direkt und trägt sich ins Kontextmenü des Explorers ein. Gebaut auf der 7-Zip-Engine, eine einzelne kleine EXE, ohne Installation, ohne Werbung, ohne Nerverei.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Ein Archiv mit seinen Ordnern, Größen und einer Bildvorschau daneben",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Entpacken: ein schlau gewählter Zielordner und was mit vorhandenen Dateien passieren soll",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Ein 7z-Archiv mit Passwort und verschlüsselten Dateinamen erstellen",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Die Startseite mit den zuletzt geöffneten Archiven",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "folder",
+      "title": "Öffnet fast alles",
+      "text": "ZIP, 7z, RAR 4 und 5, TAR, GZ, BZ2, XZ, ZST, ISO, CAB, WIM, geteilte und mehrteilige Archive. Umbenannte Dateien werden am Inhalt erkannt, .tar.gz öffnet sich als ein Archiv."
+    },
+    {
+      "icon": "search",
+      "title": "Erst schauen, dann entpacken",
+      "text": "Ordner durchblättern, nach Größe oder Datum sortieren, beim Tippen das ganze Archiv durchsuchen und Bilder und Textdateien direkt aus dem Archiv ansehen."
+    },
+    {
+      "icon": "download",
+      "title": "Entpackt, wo du es erwartest",
+      "text": "Ein einzelner Ordner auf oberster Ebene landet neben dem Archiv, lose Dateien bekommen einen eigenen Ordner. Mehrere Archive werden in einem Durchgang entpackt. Nachfragen, Ersetzen, Überspringen oder Beide behalten – oder Dateien einfach in den Explorer ziehen."
+    },
+    {
+      "icon": "lock",
+      "title": "Passwörter, aber richtig",
+      "text": "ZIP- und 7z-Archive mit AES-256 erstellen, bei 7z auf Wunsch mit verschlüsselten Dateinamen. Verschlüsselte Archive fragen erst nach dem Passwort, wenn es gebraucht wird."
+    },
+    {
+      "icon": "shield",
+      "title": "Von Haus aus sicher",
+      "text": "Einträge, die aus dem Zielordner ausbrechen wollen, bleiben darin, Verknüpfungen aus Archiven werden nie angelegt, und heruntergeladene Archive geben ihre Mark of the Web an die entpackten Dateien weiter."
+    },
+    {
+      "icon": "menu",
+      "title": "Direkt im Explorer",
+      "text": "Hier entpacken, in eigenen Ordner entpacken, prüfen, als ZIP oder 7z packen – aus dem Kontextmenü, auch für viele markierte Archive auf einmal, in einem Durchgang mit einer Zusammenfassung. Unter Windows 11 holt ein Schalter das vollständige Menü direkt auf den Rechtsklick."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Strg+O",
+      "Archiv öffnen"
+    ],
+    [
+      "Strg+N",
+      "Neues Archiv aus Dateien"
+    ],
+    [
+      "Strg+E",
+      "Entpacken (nur die Auswahl, falls vorhanden)"
+    ],
+    [
+      "Strg+Umschalt+E",
+      "Neben das Archiv entpacken"
+    ],
+    [
+      "Strg+T",
+      "Archiv prüfen"
+    ],
+    [
+      "Eingabe / Doppelklick",
+      "Ordner oder Datei öffnen"
+    ],
+    [
+      "Rücktaste / Alt+Pfeil links",
+      "Einen Ordner nach oben"
+    ],
+    [
+      "Entf",
+      "Aus dem Archiv löschen"
+    ],
+    [
+      "Strg+F oder einfach lostippen",
+      "Das ganze Archiv durchsuchen"
+    ],
+    [
+      "F3",
+      "Vorschau ein oder aus"
+    ],
+    [
+      "Strg+W",
+      "Archiv schließen"
+    ]
+  ],
+  "details": [
+    [
+      "Öffnet",
+      "ZIP, ZIPX, JAR, APK, EPUB, 7z, RAR, TAR, GZ, BZ2, XZ, ZST, LZMA, ISO, UDF, CAB, WIM, ARJ, LZH, CPIO, RPM, DEB, XAR, .001 und mehr"
+    ],
+    [
+      "Erstellt",
+      "ZIP und 7z, von „Speichern“ bis „Ultra“, optional mit AES-256-Passwort; ZIP, 7z und TAR lassen sich ändern"
+    ],
+    [
+      "Engine",
+      "7-Zip 26.06 von Igor Pavlov (GNU LGPL, unRAR-Einschränkung), unverändert gebaut; liegt eine 7z.dll neben der EXE, wird stattdessen diese verwendet"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 oder 11 (64 Bit), keine Administratorrechte nötig"
+    ],
+    [
+      "Download",
+      "Etwa 1,4 MB (ZIP), eine einzelne EXE, keine Installation"
+    ],
+    [
+      "Daten",
+      "Einstellungen unter HKEY_CURRENT_USER\\Software\\CX\\CX Zip; Bibliothek und temporäre Dateien in %LOCALAPPDATA%\\CX\\CX Zip. Funktioniert offline, kein Konto"
+    ]
+  ]
+}
