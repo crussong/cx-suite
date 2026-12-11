@@ -1,17 +1,17 @@
-**New: CX Calc 1.0.0** – a calculator in the CX style.
-- Exact decimal arithmetic with 40 digits: 0.1 + 0.2 is 0.3, 1 ÷ 3 × 3 is 1
-- Standard, scientific and programmer modes (Alt+1/2/3)
-- Multiplication before addition, parentheses, repeated =, smart percent; the whole calculation is shown above the result
-- Scientific: powers, roots, factorial, logarithms, trigonometry in DEG/RAD/GRAD, 2nd functions; exact angles stay exact
-- Programmer: HEX, DEC, OCT and BIN at once, 8 to 64-bit words, AND, OR, XOR, NOT, shifts
-- History and a memory list, both kept between starts; paste a number in any format or a whole calculation
-- Small native app (about 0.5 MB), no runtime, no administrator rights, nothing leaves your PC
+**New: CX Space 1.0.0** – see what fills your drives.
+- Scans a drive in seconds and draws it as a treemap: every file as large as the space it takes, coloured by type
+- Zoom into any folder; lists of folders, the largest files and totals per file type and extension
+- Duplicate files found by content (checksums); one click marks every copy but the oldest
+- Clean up: Recycle Bin, temporary files, old downloads, empty folders, Windows.old, Disk Cleanup and Storage Sense
+- History: what grew or shrank since an earlier scan, at the level where it happened
+- With CX Find installed the picture is there the moment you open it
+- Deletes only to the Recycle Bin after asking; small native app (about 0.4 MB), nothing leaves your PC
 
-**CX Hub 1.14.0** knows CX Calc and can install it.
+**CX Hub 1.15.0** knows CX Space and can install it.
 
 | App | Version | What's new |
 |---|---|---|
-| CX Hub | 1.14.0 | Knows CX Calc |
+| CX Hub | 1.15.0 | Knows CX Space |
 | CX Video | 1.1.1 | – |
 | CX Clip | 1.0.0 | – |
 | CX Games | 1.0.1 | – |
@@ -24,7 +24,8 @@
 | CX Sheet | 1.0.0 | – |
 | CX Shutdown | 1.0.0 | – |
 | CX Find | 1.0.0 | – |
-| CX Calc | 1.0.0 | New |
+| CX Calc | 1.0.0 | – |
+| CX Space | 1.0.0 | New |
 | CX Player | 1.6.1 | – |
 | CX Meta | 1.6.1 | – |
 | CX Canvas | 1.4.1 | – |
