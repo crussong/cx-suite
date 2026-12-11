@@ -1,8 +1,8 @@
-**New: CX PDF 1.0.0** – a fast PDF viewer with thumbnails, outline, two-page view, full screen and search across the whole document, plus the everyday page work: rearrange by dragging, rotate, delete, extract, merge PDFs, split by ranges, pictures to PDF and pages as PNG/JPG. Opens password-protected PDFs and prints. **CX Hub 1.18.0** knows CX PDF.
+**New: CX Zip 1.1.0** – select many archives in Explorer and extract them all in one go, with one summary at the end (no more one window per file, no 15-file limit). Also in the app: *Extract several archives…*. On Windows 11 a new switch puts the full context menu – with CX Zip – right on the right-click.
 
 | App | Version | What's new |
 |---|---|---|
-| CX Hub | 1.18.0 | Knows CX PDF |
+| CX Hub | 1.18.0 | – |
 | CX Video | 1.1.1 | – |
 | CX Clip | 1.0.0 | – |
 | CX Games | 1.0.1 | – |
@@ -17,9 +17,9 @@
 | CX Find | 1.0.0 | – |
 | CX Calc | 1.0.2 | – |
 | CX Space | 1.0.0 | – |
-| CX Zip | 1.0.0 | – |
+| CX Zip | 1.1.0 | Extract many archives at once; Windows 11 full-menu switch |
 | CX Sound | 1.0.0 | – |
-| CX PDF | 1.0.0 | New: viewer, search, page tools, merge and split |
+| CX PDF | 1.0.0 | – |
 | CX Player | 1.6.1 | – |
 | CX Meta | 1.6.1 | – |
 | CX Canvas | 1.4.1 | – |
