@@ -1,16 +1,17 @@
-**New: CX Write 1.0.0** – a word processor in the CX style.
-- Styles (Title, Subtitle, Heading 1–3, Quote, Code) with an automatic table of contents
-- Tables, images, links, page breaks
-- Page view in A4 or Letter with margins, header and footer with page numbers
-- Find and replace, word count, Windows spell check
-- PDF export and print
-- Opens and saves Word files (.docx) and its own format (.cxw); restores unsaved documents after a crash
+**New: CX Sheet 1.0.0** – a spreadsheet in the CX style.
+- Formulas with more than 150 functions, references across sheets, automatic recalculation
+- Several sheets, frozen rows and columns, smooth scrolling through hundreds of thousands of rows
+- Number formats, borders, merged cells, conditional formatting with colour scales and data bars
+- Sort, filter from the header row, find and replace, fill by dragging
+- Charts: column, bar, line, area, pie, doughnut, scatter
+- Opens and saves Excel files (.xlsx) and CSV; print and PDF with page breaks
+- German function names on a German Windows; restores unsaved workbooks after a crash
 
-**CX Hub 1.10.0** knows CX Write and can install it.
+**CX Hub 1.11.0** knows CX Sheet and can install it.
 
 | App | Version | What's new |
 |---|---|---|
-| CX Hub | 1.10.0 | Knows CX Write |
+| CX Hub | 1.11.0 | Knows CX Sheet |
 | CX Video | 1.1.1 | – |
 | CX Clip | 1.0.0 | – |
 | CX Games | 1.0.1 | – |
@@ -19,7 +20,8 @@
 | CX Board | 1.1.2 | – |
 | CX Shots | 1.1.1 | – |
 | CX Note | 1.3.1 | – |
-| CX Write | 1.0.0 | New |
+| CX Write | 1.0.0 | – |
+| CX Sheet | 1.0.0 | New |
 | CX Player | 1.6.1 | – |
 | CX Meta | 1.6.1 | – |
 | CX Canvas | 1.4.1 | – |
