@@ -65,7 +65,7 @@
   <div class="steps">
     <div class="step"><h3>Get the Hub</h3><p>Download <b>CX-Hub-Windows.zip</b>, unzip it and put <code>CX-Hub.exe</code> into <code>C:\CX</code> (just create the folder). Run it.</p></div>
     <div class="step"><h3>Get apps</h3><p>Click a grey app in the Hub to install it. Or download ZIPs from this page and leave them in your Downloads folder – the Hub notices them and installs them.</p></div>
-    <div class="step"><h3>Go</h3><p>Launch apps from the Hub icon in the tray. Updates: download the new ZIP, the Hub does the rest.</p></div>
+    <div class="step"><h3>Go</h3><p>Launch apps from the Hub icon in the tray. When there’s an update, the Hub tells you – one click installs it.</p></div>
   </div>
 </div></section>
 
@@ -78,7 +78,7 @@
     <p>No. Hub, View and Video are native Windows programs. The other apps bring their own runtime and use WebView2, which is already part of Windows 10 and 11.</p>
     <p>CX Video needs an up-to-date graphics driver (NVIDIA, AMD or Intel).</p></div></details>
   <details><summary>Where does my data go?</summary><div class="a">
-    <p>Only on your PC: settings in <code>%LOCALAPPDATA%</code>, boards in <code>Documents\CX Board</code>, screenshots in <code>Pictures\CX Shots</code> and <code>Pictures\CX Video</code>, recordings in <code>Videos\CX Clip</code>, optional overlay session logs in <code>Documents\CX Overlay</code>. No account, no cloud, no telemetry. Online only when you ask for it: CX Hub downloads apps you click to install, and CX Games can load missing Steam covers from Steam (you can switch that off).</p></div></details>
+    <p>Only on your PC: settings in <code>%LOCALAPPDATA%</code>, boards in <code>Documents\CX Board</code>, screenshots in <code>Pictures\CX Shots</code> and <code>Pictures\CX Video</code>, recordings in <code>Videos\CX Clip</code>, optional overlay session logs in <code>Documents\CX Overlay</code>. No account, no cloud, no telemetry. Online only for what you’d expect: CX Hub checks GitHub for updates and downloads the apps you install (the check can be switched off), and CX Games can load missing Steam covers from Steam (also switchable).</p></div></details>
   <details><summary>How do I remove an app?</summary><div class="a">
     <p>Delete its exe from <code>C:\CX</code>. The “Open with” entries are removed by the <code>…-unregister.reg</code> file in its ZIP.</p></div></details>
   <details><summary>Licenses</summary><div class="a">

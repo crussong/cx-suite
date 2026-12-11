@@ -1,7 +1,7 @@
 {
   "id": "hub",
-  "tagline": "Launcher, installer and one-click updater for all CX apps",
-  "intro": "CX Hub sits next to the clock in the taskbar and keeps all CX apps in one small panel: click a tile to start an app or bring it to the front, or click a grey tile to download and install an app you don't have yet. When you download a new CX ZIP, the hub spots it in your Downloads folder and installs it with one click, keeping the previous version just in case.",
+  "tagline": "Launcher, installer and updater for all CX apps",
+  "intro": "CX Hub sits next to the clock in the taskbar and keeps all CX apps in one small panel: click a tile to start an app or bring it to the front, or click a grey tile to install an app you don't have yet. It checks the latest release for new versions and updates an app with one click, keeping the previous version just in case.",
   "screenshots": [
     {
       "file": "shot-1.webp",
@@ -43,12 +43,12 @@
     {
       "icon": "download",
       "title": "Install apps from the hub",
-      "text": "Apps you don’t have yet appear greyed out. Click one and the hub downloads it from the latest release and installs it – or install all missing apps at once. It only goes online when you click."
+      "text": "Apps you don’t have yet appear greyed out. Click one and the hub downloads it from the latest release and installs it – or install all missing apps at once."
     },
     {
       "icon": "search",
-      "title": "Finds updates in Downloads",
-      "text": "Download a CX ZIP as usual: the hub notices it, shows a notification and puts an Install button at the top of the panel."
+      "title": "Tells you about updates",
+      "text": "After starting and every 6 hours the hub checks the latest release. New versions show on the tile and at the top – one click updates. ZIPs you download yourself are found in Downloads too."
     },
     {
       "icon": "zap",
@@ -110,6 +110,10 @@
     [
       "Data",
       "Settings in the registry (HKCU\\Software\\CX\\CX Hub); previous versions in C:\\CX\\.backup"
+    ],
+    [
+      "Online",
+      "Only to github.com: the update check (can be turned off) and downloads you click"
     ]
   ]
 }
