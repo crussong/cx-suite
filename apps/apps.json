@@ -3,7 +3,7 @@
     "id": "hub",
     "name": "CX Hub",
     "tag": "Launcher & updater",
-    "ver": "1.17.0",
+    "ver": "1.18.0",
     "file": "CX-Hub-Windows.zip",
     "size": "0.4 MB",
     "hub": true,
@@ -257,6 +257,22 @@
       "Per-app volume",
       "Mic hotkey",
       "Tray"
+    ]
+  },
+  {
+    "id": "pdf",
+    "name": "CX PDF",
+    "tag": "PDF",
+    "ver": "1.0.0",
+    "file": "CX-PDF-Windows.zip",
+    "size": "4.3 MB",
+    "isNew": true,
+    "text": "Read, search and print PDFs, rearrange, rotate and delete pages, merge and split files and turn pictures into PDFs – fast and without ads.",
+    "chips": [
+      "Viewer",
+      "Page tools",
+      "Merge & split",
+      "Pictures to PDF"
     ]
   },
   {

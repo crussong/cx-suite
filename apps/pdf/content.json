@@ -1,0 +1,139 @@
+{
+  "id": "pdf",
+  "tagline": "PDFs, quick and tidy",
+  "intro": "CX PDF opens PDFs in a blink and shows them sharp at any zoom, with thumbnails, the outline, two-page view and full screen. It finds every match in the whole document, lets you select and copy text and handles the everyday page jobs: rearrange by dragging, rotate, delete, extract, merge several PDFs, split one into parts, turn pictures into a PDF and export pages as pictures. Password-protected PDFs and printing included. No setup, no account, no ads, nothing sent anywhere.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Two-page view at fit width, with page thumbnails in the sidebar",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Search highlights every match in the document; the outline shows where you are",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Two pages marked in the sidebar, the page menu rotates, deletes or extracts them",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Merging PDFs: put them in order with the arrows, protected files are skipped",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "eye",
+      "title": "Fast and sharp",
+      "text": "Pages render in the background, the visible ones first, and stay crisp at every zoom from 10 to 800 %. Fit width, fit page, two pages side by side and a full-screen mode that shows one page per screen."
+    },
+    {
+      "icon": "search",
+      "title": "Search and copy",
+      "text": "Ctrl+F finds every match in the whole document and highlights it, optionally case-sensitive or whole words only. Drag over text to select it, double-click picks a word, Ctrl+C copies."
+    },
+    {
+      "icon": "layers",
+      "title": "Page tools",
+      "text": "Drag thumbnails to rearrange pages, rotate with Ctrl+R, delete with Del, extract pages as a new PDF or insert another PDF before or after a page. Ctrl+Z undoes every step."
+    },
+    {
+      "icon": "scissors",
+      "title": "Merge and split",
+      "text": "Combine several PDFs into one in the order you choose. Split by ranges such as “1-3, 4-10, 11-”, every N pages or every page on its own."
+    },
+    {
+      "icon": "image",
+      "title": "Pictures in and out",
+      "text": "Turn photos and scans into a PDF, at picture size or on A4 or Letter – JPGs stay untouched and phone photos the right way up. Export pages as PNG or JPG at up to 600 dpi."
+    },
+    {
+      "icon": "lock",
+      "title": "Safe with your files",
+      "text": "Opens password-protected PDFs and keeps the protection when you save. Saving writes a new file first and swaps it in only at the end. Web links open only after asking."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Ctrl+O",
+      "Open a PDF"
+    ],
+    [
+      "Ctrl+S / Ctrl+Shift+S",
+      "Save / save as"
+    ],
+    [
+      "Ctrl+F",
+      "Search; F3 / Shift+F3 next / previous match"
+    ],
+    [
+      "Ctrl+G",
+      "Go to page"
+    ],
+    [
+      "Ctrl+plus / minus",
+      "Zoom in / out (also Ctrl+mouse wheel)"
+    ],
+    [
+      "Ctrl+0 / Ctrl+1 / Ctrl+2",
+      "Fit page / 100 % / fit width"
+    ],
+    [
+      "Ctrl+R / Ctrl+Shift+R",
+      "Rotate the marked pages right / left"
+    ],
+    [
+      "Del",
+      "Delete the marked pages"
+    ],
+    [
+      "Ctrl+Z / Ctrl+Y",
+      "Undo / redo"
+    ],
+    [
+      "Ctrl+C / Ctrl+A",
+      "Copy the selected text / select all text"
+    ],
+    [
+      "Ctrl+P",
+      "Print"
+    ],
+    [
+      "F11",
+      "Full screen"
+    ]
+  ],
+  "details": [
+    [
+      "Opens",
+      "PDF files of any version, including password-protected ones (RC4 and AES); pictures in all formats Windows can read for “Pictures to PDF”"
+    ],
+    [
+      "Saves",
+      "PDF; pages as PNG or JPG at 72, 150, 300 or 600 dpi"
+    ],
+    [
+      "Explorer",
+      "Adds itself to “Open with” for .pdf, for your account only; can be made the default PDF app"
+    ],
+    [
+      "Requirements",
+      "Windows 10 or 11 (64-bit), no administrator rights"
+    ],
+    [
+      "Download",
+      "About 4.3 MB (ZIP): CX-PDF.exe and pdfium.dll, no installation"
+    ],
+    [
+      "Data",
+      "Settings in HKEY_CURRENT_USER\\Software\\CX\\CX PDF; recent files in %LOCALAPPDATA%\\CX\\CX PDF. Works offline, no account"
+    ],
+    [
+      "Licenses",
+      "PDF engine: PDFium (BSD license) with its bundled libraries; all license texts ship in CX-PDF-NOTICES.txt"
+    ]
+  ]
+}
