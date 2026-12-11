@@ -3,7 +3,7 @@
     "id": "hub",
     "name": "CX Hub",
     "tag": "Launcher & updater",
-    "ver": "1.15.0",
+    "ver": "1.16.0",
     "file": "CX-Hub-Windows.zip",
     "size": "0.4 MB",
     "hub": true,
@@ -225,6 +225,22 @@
       "Duplicates",
       "History",
       "Clean up"
+    ]
+  },
+  {
+    "id": "zip",
+    "name": "CX Zip",
+    "tag": "Archives",
+    "ver": "1.0.0",
+    "file": "CX-Zip-Windows.zip",
+    "size": "1.4 MB",
+    "isNew": true,
+    "text": "Open, extract and create archives – ZIP, 7z, RAR, TAR, ISO and more – with a preview, AES-256 passwords and Explorer menu entries.",
+    "chips": [
+      "ZIP & 7z",
+      "RAR",
+      "Preview",
+      "Explorer menu"
     ]
   },
   {

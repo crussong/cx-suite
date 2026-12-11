@@ -1,0 +1,131 @@
+{
+  "id": "zip",
+  "tagline": "Archives, opened and made in a moment",
+  "intro": "CX Zip opens ZIP, 7z, RAR, TAR, ISO and dozens of other archive formats, shows what is inside with a live preview of pictures and text, and extracts it exactly where you expect. It creates ZIP and 7z archives with an optional AES-256 password, changes ZIP, 7z and TAR archives in place and adds itself to the Explorer context menu. Built on the 7-Zip engine, a single small EXE, no setup, no ads, no nagging.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "An archive with its folders, sizes and a picture preview beside it",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Extracting: a smart target folder and what to do with existing files",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Creating a 7z archive with a password and encrypted file names",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "The start page with recent archives",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "folder",
+      "title": "Opens almost anything",
+      "text": "ZIP, 7z, RAR 4 and 5, TAR, GZ, BZ2, XZ, ZST, ISO, CAB, WIM, split and multi-part archives. Renamed files are recognised by their content, .tar.gz opens as one archive."
+    },
+    {
+      "icon": "search",
+      "title": "Look before you extract",
+      "text": "Browse folders, sort by size or date, search the whole archive as you type and preview pictures and text files straight from the archive."
+    },
+    {
+      "icon": "download",
+      "title": "Extracts where you expect",
+      "text": "One top-level folder goes next to the archive, loose files get their own folder. Ask, replace, skip or keep both – or just drag files out to Explorer."
+    },
+    {
+      "icon": "lock",
+      "title": "Passwords done right",
+      "text": "Create ZIP and 7z archives with AES-256, optionally with encrypted file names in 7z. Encrypted archives ask for the password only when it's needed."
+    },
+    {
+      "icon": "shield",
+      "title": "Safe by default",
+      "text": "Entries that try to escape the target folder stay inside it, links from archives are never created and downloaded archives pass their Mark of the Web on to the extracted files."
+    },
+    {
+      "icon": "menu",
+      "title": "Right in Explorer",
+      "text": "Extract here, extract to a folder, test, compress to ZIP or 7z from the context menu. Quick jobs run in a small window that closes itself."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Ctrl+O",
+      "Open an archive"
+    ],
+    [
+      "Ctrl+N",
+      "New archive from files"
+    ],
+    [
+      "Ctrl+E",
+      "Extract (the selection, if any)"
+    ],
+    [
+      "Ctrl+Shift+E",
+      "Extract next to the archive"
+    ],
+    [
+      "Ctrl+T",
+      "Test the archive"
+    ],
+    [
+      "Enter / double-click",
+      "Open a folder or file"
+    ],
+    [
+      "Backspace / Alt+Left",
+      "Up one folder"
+    ],
+    [
+      "Del",
+      "Delete from the archive"
+    ],
+    [
+      "Ctrl+F or just type",
+      "Search the whole archive"
+    ],
+    [
+      "F3",
+      "Preview on or off"
+    ],
+    [
+      "Ctrl+W",
+      "Close the archive"
+    ]
+  ],
+  "details": [
+    [
+      "Opens",
+      "ZIP, ZIPX, JAR, APK, EPUB, 7z, RAR, TAR, GZ, BZ2, XZ, ZST, LZMA, ISO, UDF, CAB, WIM, ARJ, LZH, CPIO, RPM, DEB, XAR, .001 and more"
+    ],
+    [
+      "Creates",
+      "ZIP and 7z, from store to ultra compression, optional AES-256 password; ZIP, 7z and TAR can be changed"
+    ],
+    [
+      "Engine",
+      "7-Zip 26.06 by Igor Pavlov (GNU LGPL, unRAR restriction), built unmodified; a 7z.dll next to the EXE is used instead"
+    ],
+    [
+      "Requirements",
+      "Windows 10 or 11 (64-bit), no administrator rights"
+    ],
+    [
+      "Download",
+      "About 1.4 MB (ZIP), a single EXE, no installation"
+    ],
+    [
+      "Data",
+      "Settings in HKEY_CURRENT_USER\\Software\\CX\\CX Zip; library and temp files in %LOCALAPPDATA%\\CX\\CX Zip. Works offline, no account"
+    ]
+  ]
+}
