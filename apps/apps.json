@@ -3,7 +3,7 @@
     "id": "hub",
     "name": "CX Hub",
     "tag": "Launcher & updater",
-    "ver": "1.14.0",
+    "ver": "1.15.0",
     "file": "CX-Hub-Windows.zip",
     "size": "0.4 MB",
     "hub": true,
@@ -209,6 +209,22 @@
       "Scientific",
       "Programmer",
       "History"
+    ]
+  },
+  {
+    "id": "space",
+    "name": "CX Space",
+    "tag": "Disk space",
+    "ver": "1.0.0",
+    "file": "CX-Space-Windows.zip",
+    "size": "0.4 MB",
+    "isNew": true,
+    "text": "See what fills your drives: a treemap coloured by file type, the largest files, duplicates and what grew since the last scan.",
+    "chips": [
+      "Treemap",
+      "Duplicates",
+      "History",
+      "Clean up"
     ]
   },
   {

@@ -1,0 +1,123 @@
+{
+  "id": "space",
+  "tagline": "See what fills your drives",
+  "intro": "CX Space scans a drive in seconds and draws it as a map: every file is as large as the space it takes, coloured by type. Zoom into any folder, see the largest files, the file types, duplicate files and what grew since last week – then send what you don't need to the Recycle Bin. With CX Find installed the picture is there the moment you open it. A small native app, no setup, no account, nothing leaves your PC.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "A whole drive as a treemap, coloured by file type, with the folder list beside it",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Zoomed into one folder; the largest files below it",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Duplicate files compared by content, copies marked for the Recycle Bin",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "What grew since the last scan, at the level where it happened",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "grid",
+      "title": "The whole drive at a glance",
+      "text": "A squarified treemap: big blocks are big files. Videos, pictures, music, documents, archives and programs each have their own colour, and the legend adds them up."
+    },
+    {
+      "icon": "search",
+      "title": "Zoom in, step back",
+      "text": "Double-click or scroll into any folder, Backspace or the mouse back button to go up, the path bar to jump. The list beside the map follows along."
+    },
+    {
+      "icon": "zap",
+      "title": "Fast, and faster with CX Find",
+      "text": "A multi-threaded scan reads hundreds of thousands of files in seconds. If CX Find is installed, its index shows the drive at once while the fresh scan runs."
+    },
+    {
+      "icon": "copy",
+      "title": "Duplicates by content",
+      "text": "Files of the same size are compared by content using checksums. One click marks every copy but the oldest; hidden and system files are never suggested."
+    },
+    {
+      "icon": "clock",
+      "title": "What grew?",
+      "text": "Each complete scan is remembered. The history shows which folders grew or shrank since an earlier day – right where it happened, not just at the top."
+    },
+    {
+      "icon": "refresh",
+      "title": "Clean up safely",
+      "text": "Everything goes to the Recycle Bin after a clear question, with a warning for system folders. Plus old downloads, temporary files, empty folders, Windows.old and a running total of what you freed."
+    }
+  ],
+  "shortcuts": [
+    [
+      "F5 / Esc",
+      "Scan again / cancel"
+    ],
+    [
+      "Ctrl+O",
+      "Analyze a folder"
+    ],
+    [
+      "Double-click / scroll",
+      "Zoom into a folder"
+    ],
+    [
+      "Backspace / Alt+Left",
+      "Zoom out"
+    ],
+    [
+      "Enter",
+      "Zoom in, or show a file in Explorer"
+    ],
+    [
+      "Del",
+      "Move to the Recycle Bin"
+    ],
+    [
+      "Ctrl+C",
+      "Copy path"
+    ],
+    [
+      "Ctrl+A",
+      "Select all in the list"
+    ],
+    [
+      "Ctrl+1 … Ctrl+6",
+      "Folders, files, types, duplicates, clean up, history"
+    ]
+  ],
+  "details": [
+    [
+      "Scans",
+      "Any fixed or removable drive, or a single folder; junctions and symbolic links are not followed, cloud-only files count as 0"
+    ],
+    [
+      "Duplicates",
+      "Files from 1 MB (or 10 / 100 MB), compared by content"
+    ],
+    [
+      "History",
+      "One snapshot per day, up to 40; folder sizes only"
+    ],
+    [
+      "Requirements",
+      "Windows 10 or 11 (64-bit), no administrator rights"
+    ],
+    [
+      "Download",
+      "About 0.4 MB (ZIP), a single EXE, no installation"
+    ],
+    [
+      "Data",
+      "History in %LOCALAPPDATA%\\CX\\CX Space; settings in HKEY_CURRENT_USER\\Software\\CX\\CX Space. Works offline, no account"
+    ]
+  ]
+}
