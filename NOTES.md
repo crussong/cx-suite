@@ -1,8 +1,8 @@
-**New: CX Sound 1.0.0** – switch speakers, headphones and headset in one click, set the volume per app with live level meters and mute the microphone from anywhere with a hotkey (Ctrl+Alt+F12; Ctrl+Alt+F11 cycles the output). Lives in the notification area. **CX Hub 1.17.0** knows CX Sound.
+**New: CX PDF 1.0.0** – a fast PDF viewer with thumbnails, outline, two-page view, full screen and search across the whole document, plus the everyday page work: rearrange by dragging, rotate, delete, extract, merge PDFs, split by ranges, pictures to PDF and pages as PNG/JPG. Opens password-protected PDFs and prints. **CX Hub 1.18.0** knows CX PDF.
 
 | App | Version | What's new |
 |---|---|---|
-| CX Hub | 1.17.0 | Knows CX Sound |
+| CX Hub | 1.18.0 | Knows CX PDF |
 | CX Video | 1.1.1 | – |
 | CX Clip | 1.0.0 | – |
 | CX Games | 1.0.1 | – |
@@ -18,13 +18,16 @@
 | CX Calc | 1.0.2 | – |
 | CX Space | 1.0.0 | – |
 | CX Zip | 1.0.0 | – |
-| CX Sound | 1.0.0 | New: output switch, per-app volume, mic hotkey |
+| CX Sound | 1.0.0 | – |
+| CX PDF | 1.0.0 | New: viewer, search, page tools, merge and split |
 | CX Player | 1.6.1 | – |
 | CX Meta | 1.6.1 | – |
 | CX Canvas | 1.4.1 | – |
 | CX Convert | 1.2.1 | – |
 
 **Start here:** download `CX-Hub-Windows.zip`, put `CX-Hub.exe` into `C:\CX` and run it. Leave other app ZIPs in your Downloads folder – the Hub installs them.
+
+CX PDF includes [PDFium](https://pdfium.googlesource.com/pdfium/) (BSD license) as `pdfium.dll` from [pdfium-binaries](https://github.com/bblanchon/pdfium-binaries); the license texts of PDFium and its bundled libraries are in `CX-PDF-NOTICES.txt`.
 
 CX Zip includes the 7-Zip library by Igor Pavlov ([source](https://github.com/ip7z/7zip), GNU LGPL with the unRAR restriction).
 
