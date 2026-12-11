@@ -47,7 +47,6 @@
     "ver": "1.1.0",
     "file": "CX-Games-Windows.zip",
     "size": "36 MB",
-    "isNew": true,
     "text": "All your games from Steam, Epic, GOG, Ubisoft, EA and Xbox in one library, with playtime, covers, and your screenshots and clips per game.",
     "chips": [
       "All launchers",
@@ -63,7 +62,6 @@
     "ver": "1.1.0",
     "file": "CX-Overlay-Windows.zip",
     "size": "37 MB",
-    "isNew": true,
     "text": "A small, clean in-game display of FPS, frame times, CPU and GPU load, GPU temperature, VRAM, RAM and the clock. No injection, toggled with one hotkey.",
     "chips": [
       "FPS & 1 % low",
@@ -138,7 +136,6 @@
     "ver": "1.1.0",
     "file": "CX-Write-Windows.zip",
     "size": "30 MB",
-    "isNew": true,
     "text": "Write on real pages: styles, lists, tables, pictures, headers and footers, a table of contents, spell checking, PDF export and Word files (.docx).",
     "chips": [
       "Word files",
@@ -154,7 +151,6 @@
     "ver": "1.1.0",
     "file": "CX-Sheet-Windows.zip",
     "size": "30 MB",
-    "isNew": true,
     "text": "Calculate with more than 150 functions, several sheets, number formats, conditional formatting, filters, charts, PDF export and Excel files (.xlsx).",
     "chips": [
       "Excel files",
@@ -170,7 +166,6 @@
     "ver": "1.1.0",
     "file": "CX-Shutdown-Windows.zip",
     "size": "0.2 MB",
-    "isNew": true,
     "text": "Shuts down, restarts, sleeps, hibernates, signs out or locks the PC after a countdown or at a set time, with a last-minute warning.",
     "chips": [
       "Countdown",
@@ -186,7 +181,6 @@
     "ver": "1.1.0",
     "file": "CX-Find-Windows.zip",
     "size": "0.3 MB",
-    "isNew": true,
     "text": "Finds files and folders on all drives as you type, keeps its index up to date by itself and previews pictures, videos, music and text.",
     "chips": [
       "Instant",
@@ -202,7 +196,6 @@
     "ver": "1.1.0",
     "file": "CX-Calc-Windows.zip",
     "size": "0.2 MB",
-    "isNew": true,
     "text": "A calculator that gets 0.1 + 0.2 right: exact to 40 digits, with standard, scientific and programmer modes, history and memory.",
     "chips": [
       "Exact",
@@ -218,7 +211,6 @@
     "ver": "1.1.0",
     "file": "CX-Space-Windows.zip",
     "size": "0.4 MB",
-    "isNew": true,
     "text": "See what fills your drives: a treemap coloured by file type, the largest files, duplicates and what grew since the last scan.",
     "chips": [
       "Treemap",
@@ -234,7 +226,6 @@
     "ver": "1.2.0",
     "file": "CX-Zip-Windows.zip",
     "size": "1.4 MB",
-    "isNew": true,
     "text": "Open, extract and create archives – ZIP, 7z, RAR, TAR, ISO and more – with a preview, AES-256 passwords and Explorer menu entries.",
     "chips": [
       "ZIP & 7z",
@@ -250,7 +241,6 @@
     "ver": "1.1.0",
     "file": "CX-Sound-Windows.zip",
     "size": "0.3 MB",
-    "isNew": true,
     "text": "Switch speakers and headphones in one click, set the volume per app and mute the microphone with a hotkey – right from the tray.",
     "chips": [
       "Output switch",
@@ -266,7 +256,6 @@
     "ver": "1.1.0",
     "file": "CX-PDF-Windows.zip",
     "size": "4.3 MB",
-    "isNew": true,
     "text": "Read, search and print PDFs, rearrange, rotate and delete pages, merge and split files and turn pictures into PDFs – fast and without ads.",
     "chips": [
       "Viewer",

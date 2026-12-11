@@ -151,7 +151,6 @@ const APPS = [
   "ver": "1.1.0",
   "file": "CX-Games-Windows.zip",
   "size": "36 MB",
-  "isNew": true,
   "text": "Alle deine Spiele aus Steam, Epic, GOG, Ubisoft, EA und Xbox in einer Bibliothek, mit Spielzeit, Covern und deinen Screenshots und Clips pro Spiel.",
   "chips": [
    "Alle Launcher",
@@ -168,7 +167,6 @@ const APPS = [
   "ver": "1.1.0",
   "file": "CX-Overlay-Windows.zip",
   "size": "37 MB",
-  "isNew": true,
   "text": "Eine kleine, aufgeräumte Anzeige im Spiel für FPS, Frametimes, CPU- und GPU-Last, GPU-Temperatur, VRAM, RAM und die Uhrzeit. Ohne Eingriff ins Spiel, mit einem Hotkey ein- und ausgeblendet.",
   "chips": [
    "FPS & 1 % Low",
@@ -248,7 +246,6 @@ const APPS = [
   "ver": "1.1.0",
   "file": "CX-Write-Windows.zip",
   "size": "30 MB",
-  "isNew": true,
   "text": "Schreib auf echten Seiten: Formatvorlagen, Listen, Tabellen, Bilder, Kopf- und Fußzeilen, ein Inhaltsverzeichnis, Rechtschreibprüfung, PDF-Export und Word-Dateien (.docx).",
   "chips": [
    "Word-Dateien",
@@ -265,7 +262,6 @@ const APPS = [
   "ver": "1.1.0",
   "file": "CX-Sheet-Windows.zip",
   "size": "30 MB",
-  "isNew": true,
   "text": "Rechne mit mehr als 150 Funktionen, mehreren Blättern, Zahlenformaten, bedingter Formatierung, Filtern, Diagrammen, PDF-Export und Excel-Dateien (.xlsx).",
   "chips": [
    "Excel-Dateien",
@@ -282,7 +278,6 @@ const APPS = [
   "ver": "1.1.0",
   "file": "CX-Shutdown-Windows.zip",
   "size": "0,2 MB",
-  "isNew": true,
   "text": "Fährt den PC nach einem Countdown oder zu einer Uhrzeit herunter, startet neu, geht in den Energiesparmodus oder Ruhezustand, meldet ab oder sperrt – mit Vorwarnung in der letzten Minute.",
   "chips": [
    "Countdown",
@@ -299,7 +294,6 @@ const APPS = [
   "ver": "1.1.0",
   "file": "CX-Find-Windows.zip",
   "size": "0,3 MB",
-  "isNew": true,
   "text": "Findet Dateien und Ordner auf allen Laufwerken, während du tippst, hält seinen Index selbst aktuell und zeigt eine Vorschau von Bildern, Videos, Musik und Text.",
   "chips": [
    "Sofort",
@@ -316,7 +310,6 @@ const APPS = [
   "ver": "1.1.0",
   "file": "CX-Calc-Windows.zip",
   "size": "0,2 MB",
-  "isNew": true,
   "text": "Ein Taschenrechner, der 0,1 + 0,2 richtig rechnet: exakt auf 40 Stellen, mit Standard-, Wissenschafts- und Programmierermodus, Verlauf und Speicher.",
   "chips": [
    "Exakt",
@@ -333,7 +326,6 @@ const APPS = [
   "ver": "1.1.0",
   "file": "CX-Space-Windows.zip",
   "size": "0,4 MB",
-  "isNew": true,
   "text": "Sieh, was deine Laufwerke füllt: eine Treemap, nach Dateityp gefärbt, die größten Dateien, Duplikate und was seit dem letzten Scan gewachsen ist.",
   "chips": [
    "Treemap",
@@ -350,7 +342,6 @@ const APPS = [
   "ver": "1.2.0",
   "file": "CX-Zip-Windows.zip",
   "size": "1,4 MB",
-  "isNew": true,
   "text": "Archive öffnen, entpacken und erstellen – ZIP, 7z, RAR, TAR, ISO und mehr – mit Vorschau, AES-256-Passwörtern und Einträgen im Explorer-Menü.",
   "chips": [
    "ZIP & 7z",
@@ -367,7 +358,6 @@ const APPS = [
   "ver": "1.1.0",
   "file": "CX-Sound-Windows.zip",
   "size": "0,3 MB",
-  "isNew": true,
   "text": "Lautsprecher und Kopfhörer mit einem Klick wechseln, die Lautstärke pro App einstellen und das Mikrofon per Tastenkürzel stumm schalten – direkt aus dem Infobereich.",
   "chips": [
    "Ausgabe wechseln",
@@ -384,7 +374,6 @@ const APPS = [
   "ver": "1.1.0",
   "file": "CX-PDF-Windows.zip",
   "size": "4,3 MB",
-  "isNew": true,
   "text": "PDFs lesen, durchsuchen und drucken, Seiten umsortieren, drehen und löschen, Dateien zusammenfügen und aufteilen und Bilder zu PDFs machen – schnell und ohne Werbung.",
   "chips": [
    "Betrachter",
@@ -461,7 +450,7 @@ const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'
 function card(a){
   const page = a.page ? `apps/${a.id}/` : "";
   const title = page ? `<a class="stretch" href="${page}">${esc(a.name)}</a>` : esc(a.name);
-  return `<article class="card">${a.isNew?'<span class="badge">Neu</span>':''}
+  return `<article class="card">
     <div class="top"><img src="${a.icon||"../assets/icons/"+a.id+".png"}" alt=""><div><h3>${title}</h3><div class="tag">${esc(a.tag)}</div></div></div>
     <p>${esc(a.text)}</p>
     <ul>${a.chips.map(c=>`<li>${esc(c)}</li>`).join("")}</ul>
