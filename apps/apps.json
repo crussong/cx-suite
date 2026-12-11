@@ -3,9 +3,9 @@
   "id": "hub",
   "name": "CX Hub",
   "tag": "Launcher & updater",
-  "ver": "1.10.0",
+  "ver": "1.11.0",
   "file": "CX-Hub-Windows.zip",
-  "size": "0.3 MB",
+  "size": "0.4 MB",
   "hub": true,
   "text": "Lives in the system tray, launches every app, tells you about updates and installs apps and updates in one click.",
   "chips": []
@@ -145,6 +145,22 @@
    "PDF",
    "Spell check",
    "Contents"
+  ]
+ },
+ {
+  "id": "sheet",
+  "name": "CX Sheet",
+  "tag": "Spreadsheet",
+  "ver": "1.0.0",
+  "file": "CX-Sheet-Windows.zip",
+  "size": "29 MB",
+  "isNew": true,
+  "text": "Calculate with 180 functions, several sheets, number formats, conditional formatting, filters, charts, PDF export and Excel files (.xlsx).",
+  "chips": [
+   "Excel files",
+   "Charts",
+   "Filter & sort",
+   "PDF"
   ]
  },
  {

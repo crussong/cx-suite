@@ -1,0 +1,162 @@
+{
+  "id": "sheet",
+  "tagline": "A fast spreadsheet that speaks Excel",
+  "intro": "CX Sheet is a lean spreadsheet for budgets, lists, reports and invoices. It has formulas with more than 150 functions, number formats, conditional formatting, sorting and filters, charts and printing with real page breaks. It opens and saves Excel files (.xlsx) and CSV, scrolls smoothly through hundreds of thousands of rows and uses German function names on a German Windows. No account, no subscription, no ribbon.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "A household budget: formulas, currency formats, frozen header row, data bars and a chart",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Typing a formula: references are coloured in the sheet, with suggestions and the function's arguments",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Filter and sort a list right from the column header",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Conditional formatting: rules, colour scales and data bars",
+      "mock": false
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Print and PDF: paper, orientation, margins and “fit all columns on one page”",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "grid",
+      "title": "Fast with big tables",
+      "text": "The grid is drawn, not built from page elements, so hundreds of thousands of rows scroll smoothly. Several sheets, frozen rows and columns, hidden rows and columns, coloured sheet tabs and zoom."
+    },
+    {
+      "icon": "edit",
+      "title": "Formulas that recalculate",
+      "text": "More than 150 functions: SUM, IF, VLOOKUP, XLOOKUP, COUNTIFS, SUMIFS, INDEX and MATCH, text, date and finance functions. References to other sheets and named ranges, recalculated as you type."
+    },
+    {
+      "icon": "text",
+      "title": "Formats and styles",
+      "text": "Currency, percent, date, time, fractions and custom format codes, fonts and colours, borders, alignment, wrapped text and merged cells. Format painter included."
+    },
+    {
+      "icon": "list",
+      "title": "Sort, filter, fill",
+      "text": "Sort by several columns, filter lists from the header row, find and replace, and fill series by dragging: numbers, dates, weekdays and months."
+    },
+    {
+      "icon": "layers",
+      "title": "Conditional formatting",
+      "text": "Highlight values above or below a limit, duplicates, the top 10 or anything a formula decides, or show colour scales and data bars."
+    },
+    {
+      "icon": "image",
+      "title": "Charts",
+      "text": "Column, bar, line, area, pie, doughnut and scatter charts that update with the data. Move and resize them right on the sheet."
+    },
+    {
+      "icon": "copy",
+      "title": "Excel files in, Excel files out",
+      "text": "Opens and saves .xlsx with formulas, formats, merged cells, freeze panes, filters, conditional formatting and charts. Anything CX Sheet can't keep is named before you overwrite the file. CSV in and out too."
+    },
+    {
+      "icon": "download",
+      "title": "Print and PDF",
+      "text": "Page breaks across rows and columns, portrait or landscape, “fit to page width”, gridlines, headings and page numbers. Saves a PDF in one click."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Ctrl+S",
+      "Save"
+    ],
+    [
+      "Ctrl+P",
+      "Print and PDF"
+    ],
+    [
+      "F2",
+      "Edit cell"
+    ],
+    [
+      "Alt+Enter",
+      "Line break in a cell"
+    ],
+    [
+      "Ctrl+Enter",
+      "Fill all selected cells"
+    ],
+    [
+      "F4",
+      "Absolute / relative reference"
+    ],
+    [
+      "Ctrl+D / R",
+      "Fill down / right"
+    ],
+    [
+      "Alt+=",
+      "AutoSum"
+    ],
+    [
+      "Ctrl+;",
+      "Today's date"
+    ],
+    [
+      "Ctrl+Arrow",
+      "Jump to the edge of the data"
+    ],
+    [
+      "Ctrl+PgUp / PgDn",
+      "Previous / next sheet"
+    ],
+    [
+      "Ctrl+1",
+      "Format cells"
+    ],
+    [
+      "Ctrl+Shift+L",
+      "Filter on or off"
+    ],
+    [
+      "Ctrl+F / H",
+      "Find / replace"
+    ]
+  ],
+  "details": [
+    [
+      "Opens",
+      "XLSX, XLSM (without macros), CXS (CX Sheet's own format), CSV, TSV and TXT"
+    ],
+    [
+      "Saves",
+      "XLSX (default) and CXS; exports CSV, TSV and PDF"
+    ],
+    [
+      "Functions",
+      "More than 150, with German names on a German Windows (stored in English, like Excel)"
+    ],
+    [
+      "Not included",
+      "Pivot tables, macros, Power Query, dynamic array formulas, pictures and comments; Excel files with these open without them"
+    ],
+    [
+      "Requirements",
+      "Windows 10 version 2004 or newer (64-bit) or Windows 11, WebView2 Runtime"
+    ],
+    [
+      "Download",
+      "About 29 MB (ZIP), a single EXE, no installation"
+    ],
+    [
+      "Data",
+      "Spreadsheets wherever you save them; recovery copies and recent files in %LOCALAPPDATA%\\CX Sheet. Works offline, no account"
+    ]
+  ]
+}
