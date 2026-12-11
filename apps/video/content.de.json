@@ -1,0 +1,161 @@
+{
+  "id": "video",
+  "card": {
+    "tag": "Videoplayer",
+    "text": "Spielt praktisch alles ab: MKV, HEVC, AV1, HDR, gestylte ASS-Untertitel. Der ganze Ordner als Playlist, macht da weiter, wo du aufgehört hast.",
+    "chips": [
+      "libmpv",
+      "Hardware-Dekodierung",
+      "Kapitel",
+      "Spuren"
+    ]
+  },
+  "tagline": "Spielt praktisch jedes Video ab – angetrieben von mpv",
+  "intro": "CX Video ist ein ruhiger, dunkler Videoplayer auf Basis von libmpv, der Technik hinter dem Player mpv. Er spielt fast jede Datei mit Hardware-Dekodierung ab, nimmt den ganzen Ordner als Playlist mit und merkt sich, wo du aufgehört hast – gemacht für Serienabende genauso wie für den schnellen Clip zwischendurch.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Eine Folge läuft: Die Zeitleiste zeigt Kapitel und die Zeit unter der Maus",
+      "mock": true
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Die Playlist mit der ganzen Staffel aus dem Ordner",
+      "mock": true
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Startbildschirm mit den zuletzt geöffneten Dateien",
+      "mock": true
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Musik und andere reine Audiodateien bekommen eine eigene Ansicht",
+      "mock": true
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Rechtsklick-Menü mit Untertitelspuren, Verzögerung und Größe",
+      "mock": true
+    }
+  ],
+  "features": [
+    {
+      "icon": "film",
+      "title": "Spielt praktisch alles ab",
+      "text": "MKV, MP4, AVI, MOV, WebM, TS, HEVC, AV1, 10-Bit und HDR, von libmpv auf der Grafikkarte dekodiert."
+    },
+    {
+      "icon": "subtitles",
+      "title": "Untertitel und Spuren",
+      "text": "SRT, ASS mit Effekten und PGS von Blu-rays. Wechsle Ton- und Untertitelspuren, verschieb sie zeitlich oder zieh eine Untertiteldatei ins Fenster."
+    },
+    {
+      "icon": "list",
+      "title": "Der Ordner ist die Playlist",
+      "text": "Eine Datei öffnen nimmt den ganzen Ordner mit, in der Reihenfolge des Explorers, 1, 2 … 10 richtig sortiert. Am Ende startet die nächste Datei; Zufall und Wiederholen sind einen Klick entfernt."
+    },
+    {
+      "icon": "clock",
+      "title": "Macht weiter, wo du aufgehört hast",
+      "text": "CX Video merkt sich bei jeder Datei Position, Tonspur und Untertitelspur und macht beim nächsten Mal genau dort weiter."
+    },
+    {
+      "icon": "sliders",
+      "title": "Eine übersichtliche Zeitleiste",
+      "text": "Drüberfahren zeigt Zeit und Kapitel, Klicken oder Ziehen springt, das Mausrad spult 5 Sekunden. Kapitel erscheinen als kleine Lücken in der Linie."
+    },
+    {
+      "icon": "music",
+      "title": "Auch Musik",
+      "text": "MP3, FLAC, M4A, Opus, WAV und mehr laufen in einer Audioansicht mit Titel, Interpret und Album."
+    },
+    {
+      "icon": "image",
+      "title": "Screenshots",
+      "text": "S speichert das aktuelle Bild mit Untertiteln, Umschalt+S ohne – als PNG in Bilder\\CX Video."
+    },
+    {
+      "icon": "link",
+      "title": "Links und Streams",
+      "text": "Füg einen direkten Video-Link mit Strg+V ein. Mit yt-dlp in C:\\CX klappen auch YouTube und ähnliche Seiten."
+    },
+    {
+      "icon": "maximize",
+      "title": "Gemacht zum Zuschauen",
+      "text": "Im Vollbild verschwinden Leiste und Mauszeiger nach 2 Sekunden. Tempo, A-B-Schleife, Einzelbild-Schritte und „Immer im Vordergrund“ liegen auf der Tastatur."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Leertaste",
+      "Play / Pause"
+    ],
+    [
+      "← →",
+      "5 s spulen (Umschalt 1 s, Strg 60 s)"
+    ],
+    [
+      "↑ ↓",
+      "Lautstärke"
+    ],
+    [
+      "M",
+      "Stumm"
+    ],
+    [
+      "F",
+      "Vollbild (Esc beendet)"
+    ],
+    [
+      "N / P",
+      "Nächste / vorherige Datei"
+    ],
+    [
+      "V",
+      "Untertitel wechseln"
+    ],
+    [
+      "B",
+      "Tonspur wechseln"
+    ],
+    [
+      "[ ]",
+      "Langsamer / schneller"
+    ],
+    [
+      "S",
+      "Screenshot"
+    ],
+    [
+      "Strg+P",
+      "Playlist"
+    ],
+    [
+      "F1",
+      "Alle Tastenkürzel"
+    ]
+  ],
+  "details": [
+    [
+      "Formate",
+      "MKV, MP4, AVI, MOV, WebM, TS, M2TS, WMV und mehr; MP3, FLAC, M4A, AAC, Opus, WAV; M3U-Playlists"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 oder 11; CX-Video.exe und libmpv-2.dll nebeneinander"
+    ],
+    [
+      "Größe",
+      "0,5 MB App plus die 120 MB große Abspiel-Engine libmpv"
+    ],
+    [
+      "Daten",
+      "Einstellungen und zuletzt geöffnete Dateien in der Registry (HKCU\\Software\\CX\\CX Video); Fortsetzungspunkte in %LOCALAPPDATA%\\CX Video\\resume"
+    ],
+    [
+      "Lizenz",
+      "libmpv aus dem mpv-Projekt, GPL/LGPL"
+    ]
+  ]
+}

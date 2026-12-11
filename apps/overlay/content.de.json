@@ -1,0 +1,125 @@
+{
+  "id": "overlay",
+  "card": {
+    "tag": "Leistungs-Overlay",
+    "text": "Eine kleine, aufgeräumte Anzeige im Spiel für FPS, Frametimes, CPU- und GPU-Last, GPU-Temperatur, VRAM, RAM und die Uhrzeit. Ohne Eingriff ins Spiel, mit einem Hotkey ein- und ausgeblendet.",
+    "chips": [
+      "FPS & 1 % Low",
+      "GPU-Temperatur",
+      "3 Layouts",
+      "Kein Eingriff ins Spiel"
+    ]
+  },
+  "tagline": "FPS, CPU und GPU in einem kleinen Feld über deinen Spielen",
+  "intro": "CX Overlay legt beim Spielen ein kleines, durchsichtiges Feld in eine Ecke des Bildschirms: Bildrate, Frametime, CPU- und GPU-Last, GPU-Temperatur, Speicher und die Uhrzeit. Es ist ein eigenes Fenster, das Klicks durchlässt, und hängt sich nicht ins Spiel – deshalb ist es sicher mit Anti-Cheat. Wähl eines von drei Layouts, bestimm genau, was jedes davon zeigt, und richte alles in einem Einstellungsfenster mit Live-Vorschau ein.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Das Layout Standard in der Ecke oben links: FPS, Frametime, CPU, GPU mit Temperatur, RAM, Uhrzeit und der Frametime-Verlauf",
+      "mock": true
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Zwei der drei Layouts nebeneinander: das einzeilige Kompakt und das Feld Detailliert, mit einer GPU-Temperatur über ihrer Warngrenze",
+      "mock": true
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Einstellungen: wählen und anordnen, was jedes Layout zeigt, mit Live-Vorschau der echten Werte",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "FPS ohne Administratorrechte: Alles andere läuft weiter, und ein Knopf startet CX Overlay als Administrator neu",
+      "mock": false
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Das optionale Sitzungsprotokoll: jede Spielsitzung mit durchschnittlichen FPS, 1 % Low und höchster GPU-Temperatur, dazu ein Diagramm pro Sitzung",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "shield",
+      "title": "Kein Eingriff, sicher mit Anti-Cheat",
+      "text": "Das Overlay ist ein eigenes Fenster, das über dem Spiel liegt und Mausklicks durchlässt. Es schleust nichts ein, liest keinen Spielspeicher und hängt sich nicht in DirectX oder Vulkan."
+    },
+    {
+      "icon": "layers",
+      "title": "Drei Layouts",
+      "text": "Kompakt ist eine einzige Zeile, Standard ein kleines Feld, Detailliert zeigt zusätzlich Spielname, 1 % Low, Balken pro Kern, Takt, Lüfter, Leistung, VRAM und Sitzungszeit. Strg+Umschalt+F7 wechselt zwischen ihnen."
+    },
+    {
+      "icon": "zap",
+      "title": "FPS, Frametime und 1 % Low",
+      "text": "Gemessen über die Windows-Ereignisablaufverfolgung, dieselbe Quelle, die PresentMon nutzt, dazu ein Verlauf der letzten 5 Sekunden, der jedes Ruckeln zeigt. Dafür braucht es Administratorrechte, und die App bietet einen Neustart als Administrator an."
+    },
+    {
+      "icon": "monitor",
+      "title": "CPU und GPU ohne Zusatztreiber",
+      "text": "CPU-Last, Last pro Kern und Takt kommen von Windows. GPU-Last, Temperatur, Takt, Lüfter und Leistung kommen aus derselben Quelle wie im Task-Manager (WDDM 2.4 oder neuer). Eine CPU-Temperatur gibt es nicht, denn dafür bräuchte es einen Kernel-Treiber – und den installiert CX Overlay bewusst nicht."
+    },
+    {
+      "icon": "eye",
+      "title": "Erscheint über deinen Spielen",
+      "text": "Standardmäßig erscheint es über Spielen im Vollbild und randlos, über Programmen auf deiner eigenen Liste und über Spielen aus CX Games und hält sich von Programmen fern, die du ausschließt. Du kannst es auch über jedem Fenster anzeigen."
+    },
+    {
+      "icon": "sliders",
+      "title": "Deine Werte, dein Look",
+      "text": "Wähl die Werte für jedes Layout aus und bring sie in Reihenfolge, dann stell Ecke, Abstand, Bildschirm, Größe, Schriftgröße, Hintergrund-Deckkraft, Textschatten oder Kontur und Farben ein. Werte über deinen Warngrenzen wechseln in die Warnfarbe."
+    },
+    {
+      "icon": "image",
+      "title": "Unsichtbar in Aufnahmen",
+      "text": "Standardmäßig taucht das Overlay nicht in Screenshots und Aufnahmen auf, auch nicht mit CX Clip – du selbst siehst es trotzdem. Das lässt sich in den Einstellungen abschalten."
+    },
+    {
+      "icon": "list",
+      "title": "Optionales Sitzungsprotokoll",
+      "text": "Schreibt für jede Spielsitzung pro Sekunde eine CSV-Zeile (FPS, Frametime, CPU, GPU, GPU-Temperatur) und listet deine Sitzungen mit durchschnittlichen FPS, 1 % Low und einem Diagramm auf."
+    },
+    {
+      "icon": "keyboard",
+      "title": "Globale Hotkeys und Infobereich",
+      "text": "Strg+Umschalt+F8 blendet das Overlay überall ein oder aus, auch im Spiel. Beide Hotkeys lassen sich ändern, und CX Overlay wartet unauffällig im Infobereich."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Strg+Umschalt+F8",
+      "Overlay ein- / ausblenden (global)"
+    ],
+    [
+      "Strg+Umschalt+F7",
+      "Nächstes Layout: Kompakt, Standard, Detailliert (global)"
+    ]
+  ],
+  "details": [
+    [
+      "Zeigt",
+      "FPS, Frametime, 1 % Low, Frametime-Verlauf, CPU-Last (gesamt und pro Kern) und Takt, GPU-Last, Temperatur, Takt, Lüfter und Leistung, VRAM, RAM, Uhrzeit, Sitzungszeit, Spielname"
+    ],
+    [
+      "Spiele",
+      "Spiele im Fenster, randlos und die meisten im Vollbild; im exklusiven Vollbild kann Windows das Overlay verdecken, deshalb ist randlos empfohlen"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 Version 2004 oder neuer (64 Bit) oder Windows 11; WebView2 Runtime für das Einstellungsfenster; ein Grafiktreiber nach WDDM 2.4 oder neuer für GPU-Temperatur, Takt und Lüfter; Administratorrechte für FPS"
+    ],
+    [
+      "Größe",
+      "Eine einzelne .exe, etwa 40 MB"
+    ],
+    [
+      "Daten",
+      "Einstellungen, Protokoll und Sitzungsliste in %LOCALAPPDATA%\\CX Overlay; Sitzungsprotokolle (nur wenn eingeschaltet) als CSV-Dateien in Dokumente\\CX Overlay"
+    ],
+    [
+      "Datenschutz",
+      "Funktioniert offline, ohne Konto; liest Werte nur aus Windows und vom Grafiktreiber, nie aus dem Spiel"
+    ]
+  ]
+}

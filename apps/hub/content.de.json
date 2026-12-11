@@ -1,0 +1,124 @@
+{
+  "id": "hub",
+  "card": {
+    "tag": "Starter & Updater",
+    "text": "Wohnt im Infobereich der Taskleiste, startet jede App, meldet Updates und installiert Apps und Updates mit einem Klick.",
+    "chips": []
+  },
+  "tagline": "Starter, Installer und Updater für alle CX-Apps",
+  "intro": "CX Hub sitzt in der Taskleiste neben der Uhr und hält alle CX-Apps in einem kleinen Fenster bereit: Klick auf eine Kachel startet die App oder holt sie nach vorne, Klick auf eine graue Kachel installiert eine App, die du noch nicht hast. Der Hub prüft das neueste Release auf neue Versionen und aktualisiert eine App mit einem Klick – die bisherige Version hebt er für alle Fälle auf.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Der Hub über der Taskleiste: installierte Apps mit ihrer Version, laufende mit grünem Punkt, Apps, die du noch nicht hast, in Grau – und ein Update, das im Downloads-Ordner wartet",
+      "mock": true
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Klick auf eine graue App: Der Hub lädt sie herunter und installiert sie",
+      "mock": true
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Rechtsklick auf eine nicht installierte App, um sie zu installieren",
+      "mock": true
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Das Zahnrad-Menü: mit Windows starten, nach Updates suchen, nicht installierte Apps ausblenden oder alle fehlenden Apps auf einmal installieren",
+      "mock": true
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Mit „Nicht installierte Apps ausblenden“ zeigt der Hub nur deine eigenen Apps",
+      "mock": true
+    }
+  ],
+  "features": [
+    {
+      "icon": "grid",
+      "title": "Alle Apps in einem Fenster",
+      "text": "Jede CX-App als Kachel mit Symbol und Version. Ein Klick startet sie – oder holt sie nach vorne, wenn sie schon offen ist."
+    },
+    {
+      "icon": "eye",
+      "title": "Sehen, was läuft",
+      "text": "Ein grüner Punkt und „läuft“ zeigen, welche Apps gerade offen sind. Apps, die du nicht installiert hast, willst du nicht sehen? Ein Schalter blendet sie aus."
+    },
+    {
+      "icon": "download",
+      "title": "Apps aus dem Hub installieren",
+      "text": "Apps, die du noch nicht hast, erscheinen grau. Ein Klick darauf, und der Hub lädt sie aus dem neuesten Release und installiert sie – oder du installierst alle fehlenden Apps auf einmal."
+    },
+    {
+      "icon": "search",
+      "title": "Meldet Updates",
+      "text": "Nach dem Start und dann alle 6 Stunden schaut der Hub ins neueste Release. Neue Versionen erscheinen auf der Kachel und oben im Hub – ein Klick aktualisiert. Auch ZIPs, die du selbst herunterlädst, findet er im Downloads-Ordner."
+    },
+    {
+      "icon": "zap",
+      "title": "Installieren mit einem Klick",
+      "text": "Schließt die App höflich (sie kann noch nach dem Speichern fragen), hebt die alte Version auf, kopiert die neuen Dateien und verbindet die Apps neu mit Windows."
+    },
+    {
+      "icon": "refresh",
+      "title": "Vorherige Version zurückholen",
+      "text": "Jedes Update legt die alte exe in C:\\CX\\.backup. Passt dir eine neue Version nicht, wechselst du per Rechtsklick auf die App zurück."
+    },
+    {
+      "icon": "upload",
+      "title": "ZIP draufziehen",
+      "text": "Zieh ZIPs auf den Hub oder wähl eine über „Update aus Datei“. Auf demselben Weg aktualisiert sich der Hub auch selbst."
+    },
+    {
+      "icon": "link",
+      "title": "Verbindet die Apps mit Windows",
+      "text": "Richtet „Öffnen mit“ für CX View und CX Video, .cxboard-Dateien und die cx-App-Links ein – ganz ohne .reg-Dateien."
+    },
+    {
+      "icon": "keyboard",
+      "title": "Immer griffbereit",
+      "text": "Strg+Alt+C öffnet ihn von überall, auf Wunsch startet er mit Windows, und du kannst ihn an jede beliebige Stelle auf dem Bildschirm ziehen."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Strg+Alt+C",
+      "Hub von überall öffnen oder schließen"
+    ],
+    [
+      "Esc",
+      "Hub ausblenden"
+    ],
+    [
+      "Rechtsklick auf eine App",
+      "Im Ordner zeigen, vorherige Version wiederherstellen"
+    ],
+    [
+      "ZIP auf den Hub ziehen",
+      "Update installieren"
+    ]
+  ],
+  "details": [
+    [
+      "Voraussetzungen",
+      "Windows 10 (ab 2018) oder 11"
+    ],
+    [
+      "Größe",
+      "Etwa 0,5 MB, eine exe, keine Installation"
+    ],
+    [
+      "Speicherort",
+      "C:\\CX, neben den anderen CX-Apps"
+    ],
+    [
+      "Daten",
+      "Einstellungen in der Registry (HKCU\\Software\\CX\\CX Hub); vorherige Versionen in C:\\CX\\.backup"
+    ],
+    [
+      "Online",
+      "Nur zu github.com: die Update-Prüfung (abschaltbar) und Downloads, die du anklickst"
+    ]
+  ]
+}

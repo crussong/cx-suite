@@ -1,0 +1,152 @@
+{
+  "id": "view",
+  "card": {
+    "tag": "Bildbetrachter",
+    "text": "Öffnet Bilder sofort. Blättert in derselben Reihenfolge wie dein Explorer-Fenster und kopiert direkt in Discord.",
+    "chips": [
+      "0,4 MB",
+      "HEIC · WebP · AVIF",
+      "GIF",
+      "Diashow"
+    ]
+  },
+  "tagline": "Ein schneller, nativer Bildbetrachter für Windows",
+  "intro": "CX View öffnet Bilder sofort und lässt dich durch einen ganzen Ordner blättern – in derselben Reihenfolge wie dein Explorer-Fenster. Es ist ein winziges natives Programm ohne Browser-Engine, und alles steckt in einer schmalen Leiste unten: blättern, zoomen, drehen, Infos, kopieren und löschen.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Ein Foto ins Fenster eingepasst, mit der Leiste und dem großen Pfeil zum nächsten Bild",
+      "mock": true
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Auf 100 % gezoomt, mit einem Tooltip, der das Tastenkürzel zeigt",
+      "mock": true
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Die Infos: Format, Größe in Pixeln, Megapixel, Dateigröße und Datum",
+      "mock": true
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Ein transparentes PNG auf dem Schachbrettmuster, gerade in die Zwischenablage kopiert",
+      "mock": true
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Diashow im Vollbild; die Leiste kommt zurück, sobald du die Maus bewegst",
+      "mock": true
+    }
+  ],
+  "features": [
+    {
+      "icon": "zap",
+      "title": "Öffnet sofort",
+      "text": "Eine native App mit 0,3 MB, die mit den Bild-Bausteinen von Windows dekodiert und über die Grafikkarte zeichnet. Nächstes und vorheriges Bild sind schon vorgeladen, Blättern geht also ohne Warten."
+    },
+    {
+      "icon": "folder",
+      "title": "Die Reihenfolge des Explorers",
+      "text": "Blättert nach Name, Datum oder Größe durch den Ordner, genau wie dein offenes Explorer-Fenster ihn sortiert. Sonst nach Name oder Datum, wie du willst."
+    },
+    {
+      "icon": "search",
+      "title": "Zoomen, wohin du zeigst",
+      "text": "Das Mausrad zoomt zur Mausposition, 0 passt ein, 1 zeigt 100 %, und mit Ziehen verschiebst du das Bild. Die mittlere Maustaste wechselt hin und her."
+    },
+    {
+      "icon": "eye",
+      "title": "Infos auf einen Blick",
+      "text": "Drück I für Name, Format, Pixelgröße, Megapixel, Dateigröße und Datum. Transparente Bilder liegen auf einem Schachbrettmuster, animierte GIFs laufen ab."
+    },
+    {
+      "icon": "play",
+      "title": "Vollbild und Diashow",
+      "text": "Doppelklick für Vollbild mit einer Leiste, die sich selbst ausblendet; F5 startet eine Diashow. Mit R und L drehst du die Ansicht."
+    },
+    {
+      "icon": "copy",
+      "title": "Kopieren für überall",
+      "text": "Strg+C kopiert das Bild als Bild für Discord, Paint & Co. und als Datei für den Explorer. Strg+Umschalt+C kopiert den Pfad."
+    },
+    {
+      "icon": "image",
+      "title": "Viele Formate",
+      "text": "JPG, PNG, GIF, BMP, TIFF, ICO, JPEG XR und DDS direkt; WebP, HEIC und AVIF mit den kostenlosen Store-Erweiterungen. Fotos werden per EXIF richtig herum gedreht."
+    },
+    {
+      "icon": "monitor",
+      "title": "Praktische Extras",
+      "text": "Ein Bild als Hintergrundbild festlegen, im Explorer zeigen oder mit Entf in den Papierkorb verschieben. Ein neues Bild öffnet sich im schon offenen Fenster."
+    }
+  ],
+  "shortcuts": [
+    [
+      "← →",
+      "Vorheriges / nächstes Bild"
+    ],
+    [
+      "Pos1 / Ende",
+      "Erstes / letztes Bild"
+    ],
+    [
+      "Mausrad",
+      "Zoom zur Mausposition"
+    ],
+    [
+      "0 / 1",
+      "Einpassen / 100 %"
+    ],
+    [
+      "R / L",
+      "Nach rechts / links drehen"
+    ],
+    [
+      "F",
+      "Vollbild (Esc beendet)"
+    ],
+    [
+      "F5",
+      "Diashow"
+    ],
+    [
+      "I",
+      "Infos"
+    ],
+    [
+      "Strg+C",
+      "Bild kopieren"
+    ],
+    [
+      "Strg+Umschalt+C",
+      "Pfad kopieren"
+    ],
+    [
+      "E",
+      "Im Ordner zeigen"
+    ],
+    [
+      "Entf",
+      "In den Papierkorb"
+    ]
+  ],
+  "details": [
+    [
+      "Formate",
+      "JPG, PNG, GIF (animiert), BMP, TIFF, ICO, JPEG XR, DDS; WebP, HEIC, AVIF mit den Erweiterungen aus dem Microsoft Store"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 oder 11"
+    ],
+    [
+      "Größe",
+      "Etwa 0,4 MB, eine exe, keine Installation"
+    ],
+    [
+      "Daten",
+      "Fensterposition und Reihenfolge in der Registry (HKCU\\Software\\CX\\CX View)"
+    ]
+  ]
+}

@@ -4,9 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CX Suite</title>
+<script>try{if(!localStorage.getItem("cx-lang")&&/^de\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||""))location.replace("de/"+location.hash)}catch(e){}</script>
 <meta name="description" content="CX Suite – fast, focused Windows apps in one consistent style: video player, image viewer, whiteboard, screenshot gallery, notes, music and more.">
 <meta property="og:title" content="CX Suite">
 <meta property="og:description" content="Fast, focused Windows apps in one consistent style.">
+<link rel="alternate" hreflang="en" href="https://crussong.github.io/cx-suite/">
+<link rel="alternate" hreflang="de" href="https://crussong.github.io/cx-suite/de/">
 <link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,6 +24,7 @@
     <a href="#apps" class="keep">Apps</a>
     <a href="#start">Install</a>
     <a href="#fragen">FAQ</a>
+    <a class="lang" href="de/" hreflang="de" lang="de" title="Deutsch" onclick="try{localStorage.setItem('cx-lang','de')}catch(e){}">DE</a>
   </div>
 </div></nav>
 
@@ -28,7 +32,7 @@
   <div>
     <span class="label">Windows 10 &amp; 11 · free</span>
     <h1>Your desktop.<br>One <em>style</em>.</h1>
-    <p class="lead">CX Suite is a collection of fast Windows apps for everyday things: videos, screen recording, your game library, an in-game performance overlay, images, screenshots, notes, documents, music, file search, a calculator, disk space, a whiteboard. All in the same dark look – no account, no ads, no setup wizard.</p>
+    <p class="lead">CX Suite is a collection of fast Windows apps for everyday things: videos, screen recording, your game library, an in-game performance overlay, images, screenshots, notes, documents, spreadsheets, PDFs, archives, music, sound devices, file search, a calculator, disk space, a whiteboard. All in the same dark look, in German or English – no account, no ads, no setup wizard.</p>
     <div class="btns">
       <a class="btn primary" data-dl="CX-Hub-Windows.zip" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Get CX Hub</a>
       <a class="btn" href="#apps">See all apps</a>
@@ -79,6 +83,8 @@
     <p>CX Video needs an up-to-date graphics driver (NVIDIA, AMD or Intel).</p></div></details>
   <details><summary>Where does my data go?</summary><div class="a">
     <p>Only on your PC: settings in <code>%LOCALAPPDATA%</code>, boards in <code>Documents\CX Board</code>, screenshots in <code>Pictures\CX Shots</code> and <code>Pictures\CX Video</code>, recordings in <code>Videos\CX Clip</code>, optional overlay session logs in <code>Documents\CX Overlay</code>. No account, no cloud, no telemetry. Online only for what you’d expect: CX Hub checks GitHub for updates and downloads the apps you install (the check can be switched off), and CX Games can load missing Steam covers from Steam (also switchable).</p></div></details>
+  <details><summary>Can I switch the language?</summary><div class="a">
+    <p>Yes. Every app speaks German and English and starts in your Windows language. Pick <b>Deutsch</b> or <b>English</b> in any app’s settings or menu, or in the Hub – the choice applies to all CX apps.</p></div></details>
   <details><summary>How do I remove an app?</summary><div class="a">
     <p>Delete its exe from <code>C:\CX</code>. The “Open with” entries are removed by the <code>…-unregister.reg</code> file in its ZIP.</p></div></details>
   <details><summary>Licenses</summary><div class="a">

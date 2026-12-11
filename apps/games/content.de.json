@@ -1,0 +1,149 @@
+{
+  "id": "games",
+  "card": {
+    "tag": "Spielebibliothek",
+    "text": "Alle deine Spiele aus Steam, Epic, GOG, Ubisoft, EA und Xbox in einer Bibliothek, mit Spielzeit, Covern und deinen Screenshots und Clips pro Spiel.",
+    "chips": [
+      "Alle Launcher",
+      "Spielzeit",
+      "Cover",
+      "Screenshots & Clips"
+    ]
+  },
+  "tagline": "Alle deine Spiele aus jedem Launcher in einer ruhigen Bibliothek",
+  "intro": "CX Games sammelt die Spiele aus Steam, Epic, GOG, Ubisoft Connect, der EA app und Xbox / Game Pass – plus alles, was du selbst hinzufügst – in einer ruhigen Bibliothek mit Covern, Spielzeit und einem Spielen-Knopf. Doppelklick, und der richtige Launcher startet das Spiel. Zu jedem Spiel siehst du außerdem deine Screenshots aus CX Shots und Clips aus CX Clip – ohne Konto und ohne Shop, der im Weg steht.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Die Bibliothek: oben „Weiterspielen“, darunter jedes Spiel mit Cover, Quelle und Spielzeit",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Die Seite eines Spiels: Spielzeit, Sitzungen, die letzten 30 Tage sowie seine Screenshots und Clips",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Zuletzt gespielt: jede Sitzung nach Tagen, mit dem Spiel, das gerade läuft",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Statistik: gesamte Spielzeit, meistgespielte Spiele, Zeit pro Launcher und die letzten 30 Tage",
+      "mock": false
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Einstellungen: Infobereich und Spielzeit, welche Launcher eingelesen werden, und Cover-Downloads",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "grid",
+      "title": "Jeder Launcher, eine Bibliothek",
+      "text": "Findet installierte Spiele aus Steam (alle Bibliotheksordner), Epic, GOG, Ubisoft Connect, der EA app und Xbox / Microsoft Store. Jede Quelle lässt sich abschalten."
+    },
+    {
+      "icon": "play",
+      "title": "Startet über den echten Launcher",
+      "text": "Spielen übergibt das Spiel an seinen eigenen Launcher, damit Updates, Cloud-Speicherstände und Kopierschutz wie gewohnt funktionieren. Läuft ein Spiel, ist es in der Bibliothek markiert."
+    },
+    {
+      "icon": "clock",
+      "title": "Spielzeit und Sitzungen",
+      "text": "Zählt Spielzeit und Sitzungen selbst, solange CX Games läuft – auch unauffällig im Infobereich. Bei Steam-Spielen übernimmt es zusätzlich die Spielzeit von Steam und zeigt den höheren Wert."
+    },
+    {
+      "icon": "image",
+      "title": "Cover von deiner Festplatte",
+      "text": "Steam-Cover, Titelbilder und Logos kommen aus dem lokalen Bildcache von Steam. Fehlende Steam-Cover lassen sich herunterladen, und jedes Spiel kann dein eigenes Coverbild bekommen."
+    },
+    {
+      "icon": "film",
+      "title": "Deine Screenshots und Clips",
+      "text": "Die Seite jedes Spiels zeigt seine Screenshots aus CX Shots und Clips aus CX Clip, und du kannst jeden anderen Ordner mit einem Spiel verknüpfen."
+    },
+    {
+      "icon": "sliders",
+      "title": "Zuletzt gespielt und Statistik",
+      "text": "Eine Liste der Sitzungen nach Tagen, ein 30-Tage-Diagramm pro Spiel, deine meistgespielten Spiele und die Zeit pro Launcher."
+    },
+    {
+      "icon": "folder",
+      "title": "Alles andere hinzufügen",
+      "text": "Füg eine .exe, Verknüpfung oder .url mit + hinzu oder zieh sie einfach ins Fenster. Für weitere Ordner schlägt CX Games pro Unterordner eine passende exe vor."
+    },
+    {
+      "icon": "search",
+      "title": "Schnell gefunden und sortiert",
+      "text": "Sofortsuche, Favoriten, ausgeblendete Spiele, Raster- oder Listenansicht mit einstellbarer Covergröße, sortiert nach zuletzt gespielt, Name, Spielzeit, Größe oder Hinzufügedatum."
+    },
+    {
+      "icon": "shield",
+      "title": "Lokal und privat",
+      "text": "Kein Konto, nichts wird über dich gesendet. Der einzige Internetzugriff ist der optionale Cover-Download von Steam, und CX Games löscht nie Spieldateien."
+    }
+  ],
+  "shortcuts": [
+    [
+      "← → ↑ ↓",
+      "In der Bibliothek bewegen"
+    ],
+    [
+      "Eingabe",
+      "Seite des Spiels öffnen"
+    ],
+    [
+      "Strg+Eingabe / P",
+      "Spielen"
+    ],
+    [
+      "/ oder Strg+F",
+      "Suchen"
+    ],
+    [
+      "Esc",
+      "Zurück / Suche leeren"
+    ],
+    [
+      "Pos1 / Ende",
+      "Erstes / letztes Spiel"
+    ],
+    [
+      "F5",
+      "Alle Quellen neu einlesen"
+    ],
+    [
+      "Umschalt+F10",
+      "Menü zum Spiel (oder Rechtsklick)"
+    ]
+  ],
+  "details": [
+    [
+      "Launcher",
+      "Steam, Epic Games Launcher, GOG Galaxy / GOG, Ubisoft Connect, EA app, Xbox-App / Microsoft Store (PC Game Pass), dazu jede .exe, .lnk oder .url"
+    ],
+    [
+      "Spielzeit",
+      "Alle 5 Sekunden gemessen, solange CX Games läuft (es kann im Infobereich bleiben und mit Windows starten); die Steam-Spielzeit wird übernommen"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 Version 2004 oder neuer (64 Bit) oder Windows 11, WebView2 Runtime"
+    ],
+    [
+      "Größe",
+      "Eine einzelne .exe, etwa 41 MB"
+    ],
+    [
+      "Daten",
+      "Bibliothek, Spielzeit, Einstellungen und zwischengespeicherte Cover in %LOCALAPPDATA%\\CX Games; Screenshots und Clips werden nur aus Bilder\\CX Shots und dem Ordner von CX Clip gelesen"
+    ],
+    [
+      "Datenschutz",
+      "Funktioniert offline, ohne Konto; der einzige Netzwerkzugriff ist der optionale, abschaltbare Download fehlender Steam-Cover von Steam"
+    ]
+  ]
+}

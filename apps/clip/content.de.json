@@ -1,0 +1,157 @@
+{
+  "id": "clip",
+  "card": {
+    "tag": "Bildschirmaufnahme",
+    "text": "Nimm deinen Bildschirm, ein Fenster oder einen Bereich mit Ton auf – oder sichere die letzten 30 Sekunden mit einem Hotkey. Clips kürzen und in GIFs verwandeln.",
+    "chips": [
+      "Instant Replay",
+      "Hardware-H.264",
+      "Kürzen",
+      "GIF-Export"
+    ]
+  },
+  "tagline": "Bildschirmaufnahme mit Instant Replay, ohne Konto",
+  "intro": "CX Clip nimmt deinen Bildschirm, ein Fenster oder einen Bereich als MP4 auf und hält die letzten Sekunden in einem Replay-Puffer bereit: Passiert etwas Sehenswertes, drückst du eine Taste und genau dieser Moment wird gespeichert. Kein Konto, kein Internet nötig. Die Clips landen in deinem Video-Ordner, nach Spiel sortiert, und dort kannst du sie kürzen oder in GIFs verwandeln.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Aufnahme: Replay-Puffer für die letzten 30 s an, Systemton an, Hardware-Kodierung",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Die Bibliothek: alle Clips nach Spiel gruppiert, mit Vorschaubildern und Länge",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Einen Clip im Editor kürzen, Anfang und Ende sind gesetzt",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Die Auswahl als animiertes GIF exportieren",
+      "mock": false
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Einstellungen: Qualität, Bildrate, Replay-Länge und globale Hotkeys",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "refresh",
+      "title": "Instant Replay",
+      "text": "Ein Puffer auf der Festplatte hält ständig die letzten 15 s bis 5 min bereit. Ein Hotkey speichert genau diesen Moment als MP4 – auch nachdem er passiert ist."
+    },
+    {
+      "icon": "monitor",
+      "title": "Bildschirm, Fenster oder Bereich",
+      "text": "Nimm einen ganzen Bildschirm, ein einzelnes Fenster oder einen selbst gezogenen Bereich auf. Der Replay-Puffer folgt dem Bildschirm, auf dem dein Spiel im Vollbild läuft."
+    },
+    {
+      "icon": "music",
+      "title": "Systemton und Mikrofon",
+      "text": "Nimmt auf, was du hörst, und auf Wunsch dein Mikrofon, gemischt in eine AAC-Stereospur, mit Pegelanzeigen für beides."
+    },
+    {
+      "icon": "zap",
+      "title": "Hardware-Kodierung",
+      "text": "Nutzt den H.264-Encoder deiner NVIDIA-, AMD- oder Intel-Grafikkarte für flüssige 60 fps, mit dem Software-Encoder von Windows als Ausweichlösung. Die Statuszeile zeigt, welcher gerade läuft."
+    },
+    {
+      "icon": "keyboard",
+      "title": "Hotkeys, die im Spiel funktionieren",
+      "text": "Strg+Umschalt+F9 startet und beendet die Aufnahme, Strg+Umschalt+F10 speichert das Replay – überall und aus dem Infobereich. Beide lassen sich ändern, und die Tasten von NVIDIA und der Game Bar bleiben frei."
+    },
+    {
+      "icon": "folder",
+      "title": "Bibliothek nach Spiel sortiert",
+      "text": "Clips landen in Videos\\CX Clip, mit einem Ordner pro Spiel oder Programm. Filtern, suchen, abspielen, umbenennen, kopieren oder in den Papierkorb verschieben."
+    },
+    {
+      "icon": "crop",
+      "title": "Bildgenau kürzen",
+      "text": "Setz Anfang und Ende mit der Maus oder mit I und O, geh Bild für Bild vor und speichere eine gekürzte Kopie: verlustfrei und schnell oder als exakter, neu kodierter Schnitt."
+    },
+    {
+      "icon": "image",
+      "title": "GIF-Export",
+      "text": "Mach aus bis zu 20 s eines Clips ein animiertes GIF mit 480, 640 oder 800 px und 10 bis 20 fps, mit eigener Palette für jedes Bild."
+    },
+    {
+      "icon": "cloud-off",
+      "title": "Offline, ohne Konto",
+      "text": "Keine Anmeldung, kein Internet. Läuft unauffällig im Infobereich und kann mit Windows starten – mit bereits eingeschaltetem Replay-Puffer."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Strg+Umschalt+F9",
+      "Aufnahme starten / beenden (global)"
+    ],
+    [
+      "Strg+Umschalt+F10",
+      "Replay speichern (global)"
+    ],
+    [
+      "Leertaste",
+      "Play / Pause im Editor"
+    ],
+    [
+      "← / →",
+      "Ein Bild zurück / vor"
+    ],
+    [
+      "Umschalt+← / →",
+      "Eine Sekunde zurück / vor"
+    ],
+    [
+      "I",
+      "Anfang setzen"
+    ],
+    [
+      "O",
+      "Ende setzen"
+    ],
+    [
+      "Pos1 / Ende",
+      "Zum Anfang / Ende springen"
+    ],
+    [
+      "F2",
+      "Clip umbenennen"
+    ],
+    [
+      "Entf",
+      "Clip löschen (in den Papierkorb)"
+    ],
+    [
+      "Esc",
+      "Zurück zur Bibliothek"
+    ]
+  ],
+  "details": [
+    [
+      "Formate",
+      "MP4 (H.264-Video, AAC-Ton) mit bis zu 60 fps; Export als animiertes GIF"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 Version 2004 oder neuer (64 Bit) oder Windows 11, WebView2 Runtime; eine Grafikkarte mit H.264-Encoder empfohlen"
+    ],
+    [
+      "Größe",
+      "Eine einzelne .exe, etwa 43 MB"
+    ],
+    [
+      "Daten",
+      "Clips in Videos\\CX Clip (ein Ordner pro Spiel, änderbar); Einstellungen, Protokoll, Vorschaubilder und Replay-Puffer in %LOCALAPPDATA%\\CX Clip"
+    ],
+    [
+      "Datenschutz",
+      "Funktioniert komplett offline, ohne Konto; der Aufnahmebalken und der Hinweis „Replay gespeichert“ tauchen nie in deinen Clips auf"
+    ]
+  ]
+}
