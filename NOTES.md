@@ -1,29 +1,29 @@
-**New: CX Zip 1.1.0** – select many archives in Explorer and extract them all in one go, with one summary at the end (no more one window per file, no 15-file limit). Also in the app: *Extract several archives…*. On Windows 11 a new switch puts the full context menu – with CX Zip – right on the right-click.
+**New in every app: choose German or English.** Each CX app now has a language choice – *Automatic (Windows)*, *Deutsch* or *English* – in its settings or menu, and the CX Hub has it too. The choice applies to all CX apps; number and date formats keep following Windows. The native apps (Hub, View, Video, Shutdown, Find, Calc, Space, Zip, Sound, PDF) switch on the spot, the others at their next start. The website is now available in German as well.
 
 | App | Version | What's new |
 |---|---|---|
-| CX Hub | 1.18.0 | – |
-| CX Video | 1.1.1 | – |
-| CX Clip | 1.0.0 | – |
-| CX Games | 1.0.1 | – |
-| CX Overlay | 1.0.2 | – |
-| CX View | 1.3.2 | – |
-| CX Board | 1.1.2 | – |
-| CX Shots | 1.1.1 | – |
-| CX Note | 1.3.1 | – |
-| CX Write | 1.0.0 | – |
-| CX Sheet | 1.0.0 | – |
-| CX Shutdown | 1.0.0 | – |
-| CX Find | 1.0.0 | – |
-| CX Calc | 1.0.2 | – |
-| CX Space | 1.0.0 | – |
-| CX Zip | 1.1.0 | Extract many archives at once; Windows 11 full-menu switch |
-| CX Sound | 1.0.0 | – |
-| CX PDF | 1.0.0 | – |
-| CX Player | 1.6.1 | – |
-| CX Meta | 1.6.1 | – |
-| CX Canvas | 1.4.1 | – |
-| CX Convert | 1.2.1 | – |
+| CX Hub | 1.19.0 | Language choice: German or English |
+| CX Video | 1.2.0 | Language choice: German or English |
+| CX Clip | 1.1.0 | Language choice: German or English |
+| CX Games | 1.1.0 | Language choice: German or English |
+| CX Overlay | 1.1.0 | Language choice: German or English |
+| CX View | 1.4.0 | Language choice: German or English |
+| CX Board | 1.2.0 | Language choice: German or English |
+| CX Shots | 1.2.0 | Language choice: German or English |
+| CX Note | 1.4.0 | Language choice: German or English |
+| CX Write | 1.1.0 | Language choice: German or English |
+| CX Sheet | 1.1.0 | Language choice: German or English |
+| CX Shutdown | 1.1.0 | Language choice: German or English |
+| CX Find | 1.1.0 | Language choice: German or English |
+| CX Calc | 1.1.0 | Language choice: German or English |
+| CX Space | 1.1.0 | Language choice: German or English |
+| CX Zip | 1.2.0 | Language choice: German or English |
+| CX Sound | 1.1.0 | Language choice: German or English |
+| CX PDF | 1.1.0 | Language choice: German or English |
+| CX Player | 1.7.0 | Language choice: German or English |
+| CX Meta | 1.7.0 | Language choice: German or English |
+| CX Canvas | 1.5.0 | Language choice: German or English |
+| CX Convert | 1.3.0 | Language choice: German or English |
 
 **Start here:** download `CX-Hub-Windows.zip`, put `CX-Hub.exe` into `C:\CX` and run it. Leave other app ZIPs in your Downloads folder – the Hub installs them.
 
