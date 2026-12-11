@@ -3,7 +3,7 @@
   "id": "hub",
   "name": "CX Hub",
   "tag": "Launcher & updater",
-  "ver": "1.9.0",
+  "ver": "1.10.0",
   "file": "CX-Hub-Windows.zip",
   "size": "0.3 MB",
   "hub": true,
@@ -129,6 +129,22 @@
    "Live preview",
    "Templates",
    "UTF-8 · ANSI · UTF-16"
+  ]
+ },
+ {
+  "id": "write",
+  "name": "CX Write",
+  "tag": "Word processor",
+  "ver": "1.0.0",
+  "file": "CX-Write-Windows.zip",
+  "size": "29 MB",
+  "isNew": true,
+  "text": "Write on real pages: styles, lists, tables, pictures, headers and footers, a table of contents, spell checking, PDF export and Word files (.docx).",
+  "chips": [
+   "Word files",
+   "PDF",
+   "Spell check",
+   "Contents"
   ]
  },
  {

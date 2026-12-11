@@ -1,0 +1,158 @@
+{
+  "id": "write",
+  "tagline": "A calm word processor that writes on real pages",
+  "intro": "CX Write is a lean word processor for letters, reports and essays. You write directly on pages – A4, Letter or your own size – with styles, lists, tables, pictures, headers and footers and an automatic table of contents. It opens and saves Word files (.docx), exports PDF and checks your spelling with the dictionaries Windows already has. No account, no subscription, no ribbon.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "A report on Letter paper: table of contents, headings, a picture, lists and a table, with the outline on the left",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Spell checking with the Windows dictionaries: suggestions right in the context menu",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Page setup: paper size, orientation, margins, and a header and footer with page numbers, title and date",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Zoomed out: every page with its header and footer, exactly as it prints",
+      "mock": false
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Find and replace, with every match highlighted in the text",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "text",
+      "title": "Real pages",
+      "text": "You see the pages as they will print: A4, A5, A3, Letter, Legal or a custom size, portrait or landscape, with your margins. Headings stay with the next paragraph, and lines never split across pages."
+    },
+    {
+      "icon": "edit",
+      "title": "Styles and formatting",
+      "text": "Title, subtitle, three heading levels, quote and code, plus fonts, sizes, colours, highlighting, alignment, line spacing and indents."
+    },
+    {
+      "icon": "list",
+      "title": "Lists, tables, pictures",
+      "text": "Bulleted and numbered lists with several levels and numbering styles, tables with header rows and cell shading, pictures you resize by dragging, links and page breaks."
+    },
+    {
+      "icon": "layers",
+      "title": "Table of contents and outline",
+      "text": "An automatic table of contents with page numbers that keeps itself up to date, and an outline panel to jump between headings."
+    },
+    {
+      "icon": "copy",
+      "title": "Word files in, Word files out",
+      "text": "Opens and saves .docx: text, styles, lists, tables, pictures, headers and footers and the page setup come across. Anything CX Write can't show is named before you overwrite the file."
+    },
+    {
+      "icon": "download",
+      "title": "PDF and printing",
+      "text": "Saves a PDF with exactly the pages you see, or prints it. Export as a web page or plain text too."
+    },
+    {
+      "icon": "search",
+      "title": "Spelling, find and word count",
+      "text": "The Windows spell checker with its own dictionaries and your added words, find and replace with highlighted matches, and a word count for the whole text or a selection."
+    },
+    {
+      "icon": "shield",
+      "title": "Nothing gets lost",
+      "text": "A recovery copy of unsaved work every minute: after a crash or a power cut, CX Write offers to bring it back. Every document opens in its own window."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Ctrl+S",
+      "Save"
+    ],
+    [
+      "Ctrl+Shift+S",
+      "Save as"
+    ],
+    [
+      "Ctrl+P",
+      "Print"
+    ],
+    [
+      "Ctrl+B / I / U",
+      "Bold / italic / underline"
+    ],
+    [
+      "Ctrl+Alt+1–3",
+      "Heading 1, 2 or 3"
+    ],
+    [
+      "Ctrl+Shift+N",
+      "Normal paragraph"
+    ],
+    [
+      "Ctrl+E / R / J",
+      "Centre / right / justify"
+    ],
+    [
+      "Ctrl+Shift+L",
+      "Bulleted list"
+    ],
+    [
+      "Ctrl+Enter",
+      "Page break"
+    ],
+    [
+      "Ctrl+K",
+      "Link"
+    ],
+    [
+      "Ctrl+F / H",
+      "Find / replace"
+    ],
+    [
+      "Ctrl+Shift+V",
+      "Paste as plain text"
+    ],
+    [
+      "F7",
+      "Spell checking on or off"
+    ]
+  ],
+  "details": [
+    [
+      "Opens",
+      "DOCX, CXW (CX Write's own format), HTML, TXT and MD"
+    ],
+    [
+      "Saves",
+      "DOCX (default) and CXW; exports PDF, HTML and plain text"
+    ],
+    [
+      "Not included",
+      "Tracked changes and comments, footnotes, text boxes, multi-column layout and macros; Word files with these open in simplified form"
+    ],
+    [
+      "Spell checking",
+      "Windows spell checker; add languages under Settings > Time & language > Language"
+    ],
+    [
+      "Requirements",
+      "Windows 10 version 2004 or newer (64-bit) or Windows 11, WebView2 Runtime"
+    ],
+    [
+      "Download",
+      "About 29 MB (ZIP), a single EXE, no installation"
+    ],
+    [
+      "Data",
+      "Documents wherever you save them; recovery copies and recent files in %LOCALAPPDATA%\\CX Write. Works offline, no account"
+    ]
+  ]
+}
