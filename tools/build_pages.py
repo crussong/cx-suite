@@ -113,6 +113,10 @@ PAGE_CSS = """
   .apphead img.icon{width:72px;height:72px;border-radius:18px}
   .gallery,.feats,.two{grid-template-columns:1fr}
   .lb button.prev,.lb button.next{display:none}
+  .two>*{min-width:0}
+  .keys{flex-wrap:wrap;white-space:normal}
+  .rows td:first-child{white-space:normal;width:38%}
+  .rows td{overflow-wrap:anywhere}
 }
 """
 
