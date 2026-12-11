@@ -77,20 +77,63 @@
     }
   ],
   "shortcuts": [
-    ["← → ↑ ↓", "Move around the library"],
-    ["Enter", "Open the game's page"],
-    ["Ctrl+Enter / P", "Play"],
-    ["/ or Ctrl+F", "Search"],
-    ["Esc", "Back / clear the search"],
-    ["Home / End", "First / last game"],
-    ["F5", "Rescan all sources"]
+    [
+      "← → ↑ ↓",
+      "Move around the library"
+    ],
+    [
+      "Enter",
+      "Open the game's page"
+    ],
+    [
+      "Ctrl+Enter / P",
+      "Play"
+    ],
+    [
+      "/ or Ctrl+F",
+      "Search"
+    ],
+    [
+      "Esc",
+      "Back / clear the search"
+    ],
+    [
+      "Home / End",
+      "First / last game"
+    ],
+    [
+      "F5",
+      "Rescan all sources"
+    ],
+    [
+      "Shift+F10",
+      "Game menu (or right-click)"
+    ]
   ],
   "details": [
-    ["Launchers", "Steam, Epic Games Launcher, GOG Galaxy / GOG, Ubisoft Connect, EA app, Xbox app / Microsoft Store (PC Game Pass), plus any .exe, .lnk or .url"],
-    ["Playtime", "Measured every 5 seconds while CX Games runs (it can stay in the tray and start with Windows); Steam playtime is imported"],
-    ["Requirements", "Windows 10 version 2004 or newer (64-bit) or Windows 11, WebView2 Runtime"],
-    ["Size", "Single .exe, about 41 MB"],
-    ["Data", "Library, playtime, settings and cached covers in %LOCALAPPDATA%\\CX Games; screenshots and clips are only read from Pictures\\CX Shots and the CX Clip folder"],
-    ["Privacy", "Works offline, no account; the only network access is the optional download of missing Steam covers from Steam, which can be switched off"]
+    [
+      "Launchers",
+      "Steam, Epic Games Launcher, GOG Galaxy / GOG, Ubisoft Connect, EA app, Xbox app / Microsoft Store (PC Game Pass), plus any .exe, .lnk or .url"
+    ],
+    [
+      "Playtime",
+      "Measured every 5 seconds while CX Games runs (it can stay in the tray and start with Windows); Steam playtime is imported"
+    ],
+    [
+      "Requirements",
+      "Windows 10 version 2004 or newer (64-bit) or Windows 11, WebView2 Runtime"
+    ],
+    [
+      "Size",
+      "Single .exe, about 41 MB"
+    ],
+    [
+      "Data",
+      "Library, playtime, settings and cached covers in %LOCALAPPDATA%\\CX Games; screenshots and clips are only read from Pictures\\CX Shots and the CX Clip folder"
+    ],
+    [
+      "Privacy",
+      "Works offline, no account; the only network access is the optional download of missing Steam covers from Steam, which can be switched off"
+    ]
   ]
 }
