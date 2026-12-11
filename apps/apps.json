@@ -3,7 +3,7 @@
   "id": "hub",
   "name": "CX Hub",
   "tag": "Launcher & updater",
-  "ver": "1.12.0",
+  "ver": "1.13.0",
   "file": "CX-Hub-Windows.zip",
   "size": "0.4 MB",
   "hub": true,
@@ -177,6 +177,22 @@
    "Clock time",
    "6 actions",
    "Tray"
+  ]
+ },
+ {
+  "id": "find",
+  "name": "CX Find",
+  "tag": "File search",
+  "ver": "1.0.0",
+  "file": "CX-Find-Windows.zip",
+  "size": "0.3 MB",
+  "isNew": true,
+  "text": "Finds files and folders on all drives as you type, keeps its index up to date by itself and previews pictures, videos, music and text.",
+  "chips": [
+   "Instant",
+   "Live index",
+   "Preview",
+   "Filters"
   ]
  },
  {

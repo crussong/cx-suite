@@ -1,0 +1,111 @@
+{
+  "id": "find",
+  "tagline": "Every file on your PC, as you type",
+  "intro": "CX Find searches all your drives while you type – names, folders, wildcards, sizes and dates – and shows results in milliseconds. It builds its index once and then follows every change on the disk by itself, so new, renamed and deleted files show up right away. A preview next to the list shows pictures (PSD too), videos, music, text and code. A small native app, no setup, no account, nothing leaves your PC.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Results while you type, with the matching part highlighted and a preview of the picture",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "An empty search lists what changed recently; text files and code are previewed as text",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Filters like size:>1gb with the Videos chip, sorted by size, and the context menu",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Choose drives, exclude folders, start with Windows and pick the shortcut",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "zap",
+      "title": "Instant results",
+      "text": "Over a million files searched in a few milliseconds. Several words must all match, in any order; the matching part is highlighted."
+    },
+    {
+      "icon": "refresh",
+      "title": "Always up to date",
+      "text": "After the first scan CX Find watches the drives and updates the index on the fly. On the next start it loads the saved index and catches up in the background."
+    },
+    {
+      "icon": "sliders",
+      "title": "Search language",
+      "text": "Wildcards (*.psd), quotes, | for or, ! for not, and filters for extension, size, date, type and path – in English or German."
+    },
+    {
+      "icon": "eye",
+      "title": "Preview",
+      "text": "Pictures and Photoshop files, video thumbnails, music with title, artist and length, text and code, and anything Windows has a thumbnail for."
+    },
+    {
+      "icon": "folder",
+      "title": "Works like Explorer",
+      "text": "Open, open with, show in folder, copy, rename, delete to the Recycle Bin, properties, the full Windows context menu and drag and drop into other apps."
+    },
+    {
+      "icon": "keyboard",
+      "title": "Always at hand",
+      "text": "Ctrl+Alt+F brings it up from anywhere. It can start with Windows and wait in the notification area, and add “Search with CX Find” to folders in Explorer."
+    }
+  ],
+  "shortcuts": [
+    [
+      "Ctrl+Alt+F",
+      "Open CX Find from anywhere (changeable)"
+    ],
+    [
+      "↑ / ↓",
+      "Move through the results"
+    ],
+    [
+      "Enter / Ctrl+Enter",
+      "Open / show in folder"
+    ],
+    [
+      "Ctrl+C / Ctrl+Shift+C",
+      "Copy the files / copy their paths"
+    ],
+    [
+      "F2 / Del",
+      "Rename / move to the Recycle Bin"
+    ],
+    [
+      "Alt+P",
+      "Show or hide the preview"
+    ],
+    [
+      "Esc",
+      "Clear the search"
+    ]
+  ],
+  "details": [
+    [
+      "Search syntax",
+      "word word, \"exact phrase\", a | b, !not, *.psd, ext:jpg;png, size:>100mb, dm:today, dm:2024, type:video, folder:, file:, path:d:\\games"
+    ],
+    [
+      "Drives",
+      "Fixed and removable drives (NTFS, exFAT, FAT32); network drives are not indexed"
+    ],
+    [
+      "Requirements",
+      "Windows 10 or 11 (64-bit), no administrator rights"
+    ],
+    [
+      "Download",
+      "About 0.3 MB (ZIP), a single EXE, no installation"
+    ],
+    [
+      "Data",
+      "Only names, sizes and dates – never file contents – in %LOCALAPPDATA%\\CX\\CX Find\\index.dat; settings in HKEY_CURRENT_USER\\Software\\CX\\CX Find. Works offline, no account"
+    ]
+  ]
+}
