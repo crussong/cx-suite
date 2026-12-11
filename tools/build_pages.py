@@ -143,6 +143,22 @@ UI = {
             close="Schließen", prev="Zurück", next="Weiter", other="English", other_short="EN", other_code="en"),
 }
 
+def og_meta(title, desc, url, img, lang):
+    """Link previews (Discord, Slack, X, …): large image card in the CX accent colour."""
+    return "\n".join([
+        '<meta name="theme-color" content="#ff5a3c">',
+        '<meta property="og:type" content="website">',
+        '<meta property="og:site_name" content="CX Suite">',
+        f'<meta property="og:locale" content="{"de_DE" if lang == "de" else "en_US"}">',
+        f'<meta property="og:title" content="{e(title)}">',
+        f'<meta property="og:description" content="{e(desc)}">',
+        f'<meta property="og:url" content="{e(url)}">',
+        f'<meta property="og:image" content="{e(img)}">',
+        '<meta property="og:image:width" content="1200">',
+        '<meta property="og:image:height" content="630">',
+        f'<meta property="og:image:alt" content="{e(title)}">',
+        '<meta name="twitter:card" content="summary_large_image">'])
+
 def size_txt(size, lang):
     return size.replace(".", ",") if lang == "de" else size
 
@@ -185,7 +201,6 @@ def page(a, c, apps, lang="en"):
     shots_js = json.dumps([{"src": shotdir + s["file"], "cap": s.get("caption", "")} for s in shots], ensure_ascii=False).replace("</", "<\\/")
     desc = c.get("tagline") or a["text"]
     en_url, de_url = f'{SITE}apps/{a["id"]}/', f'{SITE}de/apps/{a["id"]}/'
-    og_img = f'{SITE}apps/{a["id"]}/{shots[0]["file"]}' if shots else ""
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -194,9 +209,7 @@ def page(a, c, apps, lang="en"):
 <title>{e(a["name"])} · CX Suite</title>
 {lang_head(lang, other_href)}
 <meta name="description" content="{e(a["name"])} – {e(desc)}">
-<meta property="og:title" content="{e(a["name"])} · CX Suite">
-<meta property="og:description" content="{e(desc)}">
-{f'<meta property="og:image" content="{e(og_img)}">' if shots else ""}
+{og_meta(f'{a["name"]} · CX Suite', desc, de_url if lang == "de" else en_url, f'{SITE}og/{a["id"]}-{lang}.jpg', lang)}
 <link rel="alternate" hreflang="en" href="{en_url}">
 <link rel="alternate" hreflang="de" href="{de_url}">
 <link rel="icon" href="{up}assets/icons/{a["id"]}.png">
