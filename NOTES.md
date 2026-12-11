@@ -1,8 +1,8 @@
-**CX Calc 1.0.2** – keys light up under the mouse and visibly press in when clicked; the same hover feedback now works for the mode menu, history, memory and the panel buttons.
+**New: CX Sound 1.0.0** – switch speakers, headphones and headset in one click, set the volume per app with live level meters and mute the microphone from anywhere with a hotkey (Ctrl+Alt+F12; Ctrl+Alt+F11 cycles the output). Lives in the notification area. **CX Hub 1.17.0** knows CX Sound.
 
 | App | Version | What's new |
 |---|---|---|
-| CX Hub | 1.16.0 | – |
+| CX Hub | 1.17.0 | Knows CX Sound |
 | CX Video | 1.1.1 | – |
 | CX Clip | 1.0.0 | – |
 | CX Games | 1.0.1 | – |
@@ -15,9 +15,10 @@
 | CX Sheet | 1.0.0 | – |
 | CX Shutdown | 1.0.0 | – |
 | CX Find | 1.0.0 | – |
-| CX Calc | 1.0.2 | Hover and click feedback |
+| CX Calc | 1.0.2 | – |
 | CX Space | 1.0.0 | – |
 | CX Zip | 1.0.0 | – |
+| CX Sound | 1.0.0 | New: output switch, per-app volume, mic hotkey |
 | CX Player | 1.6.1 | – |
 | CX Meta | 1.6.1 | – |
 | CX Canvas | 1.4.1 | – |
