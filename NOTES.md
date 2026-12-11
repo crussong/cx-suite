@@ -1,17 +1,17 @@
-**New: CX Shutdown 1.0.0** – a shutdown timer in the CX style.
-- Shut down, restart, sleep, hibernate, sign out or lock
-- After a countdown or at a clock time (tomorrow if the time has passed today)
-- Time left in the window, the title, on the taskbar button and in the notification area
-- A minute before, the window comes to the front so you can still cancel or add time
-- Keeps the PC awake until then; does nothing if it slept past the time anyway
-- Command line: `--in 30`, `--at 23:00`, `--action restart`, `--cancel`
-- Tiny native app (about 0.4 MB), no runtime needed
+**New: CX Find 1.0.0** – file search in the CX style.
+- Finds files and folders on all drives as you type, in milliseconds
+- Builds its index once, then follows every change on the disk by itself
+- Search language: wildcards (`*.psd`), quotes, `|` or, `!` not, and filters like `ext:`, `size:>1gb`, `dm:today`, `type:video`, `path:`
+- Preview of pictures (PSD too), videos, music, text and code
+- Open, show in folder, copy, rename, delete, drag into other apps, the full Windows context menu
+- Ctrl+Alt+F from anywhere, optional start with Windows and “Search with CX Find” in Explorer
+- Small native app (about 0.7 MB), no runtime, no administrator rights, nothing leaves your PC
 
-**CX Hub 1.12.0** knows CX Shutdown and can install it.
+**CX Hub 1.13.0** knows CX Find and can install it.
 
 | App | Version | What's new |
 |---|---|---|
-| CX Hub | 1.12.0 | Knows CX Shutdown |
+| CX Hub | 1.13.0 | Knows CX Find |
 | CX Video | 1.1.1 | – |
 | CX Clip | 1.0.0 | – |
 | CX Games | 1.0.1 | – |
@@ -22,7 +22,8 @@
 | CX Note | 1.3.1 | – |
 | CX Write | 1.0.0 | – |
 | CX Sheet | 1.0.0 | – |
-| CX Shutdown | 1.0.0 | New |
+| CX Shutdown | 1.0.0 | – |
+| CX Find | 1.0.0 | New |
 | CX Player | 1.6.1 | – |
 | CX Meta | 1.6.1 | – |
 | CX Canvas | 1.4.1 | – |
