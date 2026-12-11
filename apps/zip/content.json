@@ -38,7 +38,7 @@
     {
       "icon": "download",
       "title": "Extracts where you expect",
-      "text": "One top-level folder goes next to the archive, loose files get their own folder. Ask, replace, skip or keep both – or just drag files out to Explorer."
+      "text": "One top-level folder goes next to the archive, loose files get their own folder. Several archives are extracted in one go. Ask, replace, skip or keep both – or just drag files out to Explorer."
     },
     {
       "icon": "lock",
@@ -53,7 +53,7 @@
     {
       "icon": "menu",
       "title": "Right in Explorer",
-      "text": "Extract here, extract to a folder, test, compress to ZIP or 7z from the context menu. Quick jobs run in a small window that closes itself."
+      "text": "Extract here, extract to a folder, test, compress to ZIP or 7z from the context menu – for many selected archives at once, in one go with one summary. On Windows 11 one switch puts the full menu right on the right-click."
     }
   ],
   "shortcuts": [
