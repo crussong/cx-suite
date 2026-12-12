@@ -10,7 +10,7 @@
     },
     {
       "file": "shot-2.webp",
-      "caption": "The CX player screen: YouTube’s official player with CX Tube’s controls below it, chapters, bookmarks on the seek bar and Up next from your own list",
+      "caption": "The CX player screen: YouTube’s official player with CX Tube’s controls below it, chapters, bookmarks and a sponsor segment on the seek bar – with the small tag to skip it and Up next from your own list",
       "mock": false
     },
     {
@@ -68,7 +68,7 @@
     {
       "icon": "film",
       "title": "Chapters and Up next",
-      "text": "Chapters come from the time stamps in the description and jump with one click. Skip chapters by name per channel – Intro, Sponsor, Outro – with one click back. Up next is your own list, never recommendations; with autoplay on, a calm line below the video counts down 5 seconds."
+      "text": "Chapters come from the time stamps in the description and jump with one click. Skip chapters by name per channel – Intro, Sponsor, Outro – with one click back. Sponsor and self-promotion segments show softly on the seek bar; reach one and a small Sponsor tag with a skip button appears in the video – Enter skips, Undo goes back. Up next is your own list, never recommendations; with autoplay on, a calm line below the video counts down 5 seconds."
     },
     {
       "icon": "monitor",
@@ -153,6 +153,10 @@
       "Bookmark this moment"
     ],
     [
+      "Enter",
+      "Skip a sponsor segment (while the tag shows)"
+    ],
+    [
       "Shift+F10",
       "Player menu"
     ],
@@ -171,6 +175,10 @@
       "YouTube’s official embedded player (youtube-nocookie.com); ads that YouTube plays are never blocked, skipped or covered. Videos a channel won’t let other apps play open on YouTube in your browser"
     ],
     [
+      "Sponsor segments",
+      "From SponsorBlock (sponsor.ajay.app, data by its contributors, CC BY-NC-SA 4.0): looked up by a short hash prefix of the video ID, never the ID itself; never skipped automatically; can be switched off in Settings"
+    ],
+    [
       "Import",
       "subscriptions.csv from Google Takeout and OPML files; export as OPML. Back up and restore the whole library as a .cxtube file (replace or merge)"
     ],
@@ -184,7 +192,7 @@
     ],
     [
       "Data",
-      "Library (channels, groups, playlists, bookmarks, Watch later, history, progress) in %LOCALAPPDATA%\\CX\\CX Tube\\library.json, automatic backups before a restore in the backups folder next to it, player cookies and cache in %LOCALAPPDATA%\\CX\\CX Tube\\WebView2, settings in HKEY_CURRENT_USER\\Software\\CX\\CX Tube; “Start with Windows” adds a Run entry under HKEY_CURRENT_USER. Loads only feeds, thumbnails and the player – sends nothing to third parties"
+      "Library (channels, groups, playlists, bookmarks, Watch later, history, progress) in %LOCALAPPDATA%\\CX\\CX Tube\\library.json, automatic backups before a restore in the backups folder next to it, player cookies and cache in %LOCALAPPDATA%\\CX\\CX Tube\\WebView2, settings in HKEY_CURRENT_USER\\Software\\CX\\CX Tube; “Start with Windows” adds a Run entry under HKEY_CURRENT_USER. Loads only feeds, thumbnails, the player and sponsor segments – sends nothing else to third parties"
     ],
     [
       "Note",

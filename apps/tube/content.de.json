@@ -20,7 +20,7 @@
     },
     {
       "file": "shot-2.webp",
-      "caption": "Der CX-Player: der offizielle Player von YouTube mit der Steuerung von CX Tube darunter, Kapiteln, Lesezeichen auf der Zeitleiste und „Als Nächstes“ aus deiner eigenen Liste",
+      "caption": "Der CX-Player: der offizielle Player von YouTube mit der Steuerung von CX Tube darunter, Kapiteln, Lesezeichen und einem Sponsor-Abschnitt auf der Zeitleiste – samt kleinem Schild zum Überspringen und „Als Nächstes“ aus deiner eigenen Liste",
       "mock": false
     },
     {
@@ -78,7 +78,7 @@
     {
       "icon": "film",
       "title": "Kapitel und Als Nächstes",
-      "text": "Kapitel kommen aus den Zeitmarken der Beschreibung und springen mit einem Klick. Überspring Kapitel pro Kanal nach Namen – Intro, Sponsor, Abspann – mit einem Klick zurück. „Als Nächstes“ ist deine eigene Liste, nie Empfehlungen; mit Autoplay zählt eine ruhige Zeile unter dem Video 5 Sekunden herunter."
+      "text": "Kapitel kommen aus den Zeitmarken der Beschreibung und springen mit einem Klick. Überspring Kapitel pro Kanal nach Namen – Intro, Sponsor, Abspann – mit einem Klick zurück. Sponsor- und Eigenwerbungs-Abschnitte erscheinen dezent auf der Zeitleiste; erreichst du einen, zeigt das Video ein kleines Sponsor-Schild mit Überspringen-Knopf – Enter springt, Rückgängig zurück. „Als Nächstes“ ist deine eigene Liste, nie Empfehlungen; mit Autoplay zählt eine ruhige Zeile unter dem Video 5 Sekunden herunter."
     },
     {
       "icon": "monitor",
@@ -163,6 +163,10 @@
       "Lesezeichen an dieser Stelle"
     ],
     [
+      "Enter",
+      "Sponsor-Abschnitt überspringen (solange das Schild zu sehen ist)"
+    ],
+    [
       "Umschalt+F10",
       "Player-Menü"
     ],
@@ -181,6 +185,10 @@
       "Offizieller eingebetteter Player von YouTube (youtube-nocookie.com); Werbung, die YouTube abspielt, wird nie blockiert, übersprungen oder verdeckt. Videos, die ein Kanal nicht in anderen Apps abspielen lässt, öffnen auf YouTube in deinem Browser"
     ],
     [
+      "Sponsor-Abschnitte",
+      "Von SponsorBlock (sponsor.ajay.app, Daten der Community, CC BY-NC-SA 4.0): abgefragt über einen kurzen Hash-Anfang der Video-ID, nie die ID selbst; nie automatisch übersprungen; in den Einstellungen abschaltbar"
+    ],
+    [
       "Import",
       "subscriptions.csv aus Google Takeout und OPML-Dateien; Export als OPML. Die ganze Bibliothek als .cxtube-Datei sichern und wiederherstellen (ersetzen oder zusammenführen)"
     ],
@@ -194,7 +202,7 @@
     ],
     [
       "Daten",
-      "Bibliothek (Kanäle, Gruppen, Playlists, Lesezeichen, Später, Verlauf, Fortschritt) in %LOCALAPPDATA%\\CX\\CX Tube\\library.json, automatische Sicherungen vor einer Wiederherstellung im Ordner backups daneben, Cookies und Cache des Players in %LOCALAPPDATA%\\CX\\CX Tube\\WebView2, Einstellungen unter HKEY_CURRENT_USER\\Software\\CX\\CX Tube; „Mit Windows starten“ legt einen Run-Eintrag unter HKEY_CURRENT_USER an. Lädt nur Feeds, Vorschaubilder und den Player – sendet nichts an Dritte"
+      "Bibliothek (Kanäle, Gruppen, Playlists, Lesezeichen, Später, Verlauf, Fortschritt) in %LOCALAPPDATA%\\CX\\CX Tube\\library.json, automatische Sicherungen vor einer Wiederherstellung im Ordner backups daneben, Cookies und Cache des Players in %LOCALAPPDATA%\\CX\\CX Tube\\WebView2, Einstellungen unter HKEY_CURRENT_USER\\Software\\CX\\CX Tube; „Mit Windows starten“ legt einen Run-Eintrag unter HKEY_CURRENT_USER an. Lädt nur Feeds, Vorschaubilder, den Player und Sponsor-Abschnitte – sendet sonst nichts an Dritte"
     ],
     [
       "Hinweis",
