@@ -1,8 +1,8 @@
-**CX Tube 2.0.0: rebuilt from scratch as our own app.** Add the YouTube channels you follow and get your own calm, chronological feed – no account, no algorithm, no recommendations. Groups, unseen counts, Watch later, history with resume and search in your channels; videos play on CX Tube's own player screen with chapters and an up-next list from your own channels, plus a mini player. Videos play in YouTube's official embedded player. Not affiliated with YouTube or Google. The CX Hub 1.22.0 lists the new CX Tube.
+**CX Tube 2.1.0.** A new Home screen to start from – what's new since your last visit, Continue watching, Watch later, your groups and the last 7 days. Cinema mode (T) gives the video the full width, subtitles now start switched off and stay off after seeking, a Copy video link button sits next to Watch later, and feeds can refresh every 5 minutes. Click the CX Tube logo to go Home.
 
 | App | Version | What's new |
 |---|---|---|
-| CX Hub | 1.22.0 | Lists the new CX Tube |
+| CX Hub | 1.22.0 | – |
 | CX Video | 1.2.0 | – |
 | CX Clip | 1.1.0 | – |
 | CX Games | 1.1.0 | – |
@@ -21,7 +21,7 @@
 | CX Sound | 1.1.0 | – |
 | CX PDF | 1.1.0 | – |
 | CX Capture | 1.0.0 | – |
-| CX Tube | 2.0.0 | Rebuilt: your own channel feed and player |
+| CX Tube | 2.1.0 | Home screen, cinema mode, subtitles off by default, copy link |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
