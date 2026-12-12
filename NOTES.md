@@ -1,4 +1,4 @@
-**CX Tube 2.7.0: sponsor segments.** Sponsor and self-promotion segments from SponsorBlock show softly on the seek bar; when the video reaches one, a small Sponsor tag with a skip button appears in the video (Enter skips, Undo goes back). Never skipped automatically, looked up by a short hash prefix of the video ID only, and it can be switched off in Settings. YouTube's own ads stay untouched.
+**CX Tube 2.7.1: menu fix.** Submenus of the menu you open with a right-click in the video (Speed, Sleep timer, Add to playlist) now open right beside it instead of at the far edge of the video.
 
 | App | Version | What's new |
 |---|---|---|
@@ -21,7 +21,7 @@
 | CX Sound | 1.1.0 | – |
 | CX PDF | 1.1.0 | – |
 | CX Capture | 1.0.0 | – |
-| CX Tube | 2.7.0 | Sponsor segments on the seek bar with a small skip tag in the video (SponsorBlock) |
+| CX Tube | 2.7.1 | Submenus of the in-video menu open right beside it |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
