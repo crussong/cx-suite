@@ -1,4 +1,4 @@
-**CX Tube 2.3.0: the biggest update yet.** Leave the player and the video keeps going in a small dock; minimize the window or send it to the tray and you keep listening. Paste a YouTube link (with or without a time) into search to open it, right-click the player bar for Stop, Repeat, speed and a sleep timer, set bookmarks with notes (B), make your own playlists, play Watch later in your order, hide videos by keyword, get a notice from channels with a bell, back up and restore your library, and see your week on Home.
+**CX Tube 2.4.0: preview images on the seek bar.** Move the mouse along the seek bar and a small picture shows that moment of the video, like on YouTube – image only, never during ads.
 
 | App | Version | What's new |
 |---|---|---|
@@ -21,7 +21,7 @@
 | CX Sound | 1.1.0 | – |
 | CX PDF | 1.1.0 | – |
 | CX Capture | 1.0.0 | – |
-| CX Tube | 2.3.0 | Player dock, links in search, player menu, bookmarks, playlists, hidden words, bells and tray, sleep timer, backup, weekly recap, background listening |
+| CX Tube | 2.4.0 | Preview images on the seek bar |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
