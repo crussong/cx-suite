@@ -1,8 +1,8 @@
-**New icons for CX Zip, CX Sound and CX PDF.** The three now match the rest of the suite: a light symbol with an orange accent on the dark CX tile (a zipped folder, a speaker with orange waves, a page with an orange PDF tag) instead of a full orange square. CX Hub 1.22.1 shows the new icons too.
+**New: CX Live 1.0.0** – see at a glance which of your Twitch channels are live, and watch streams, past broadcasts and clips in the calm CX player with the chat right beside it. Sign in once with a code on twitch.tv; your follows come in by themselves. Groups, bells when a channel goes live, past broadcasts that resume, a dock and a mini player. Not affiliated with Twitch. CX Hub 1.23.0 knows CX Live.
 
 | App | Version | What's new |
 |---|---|---|
-| CX Hub | 1.22.1 | Shows the new icons of CX Zip, CX Sound and CX PDF |
+| CX Hub | 1.23.0 | Knows CX Live |
 | CX Video | 1.2.0 | – |
 | CX Clip | 1.1.0 | – |
 | CX Games | 1.1.0 | – |
@@ -17,11 +17,12 @@
 | CX Find | 1.1.0 | – |
 | CX Calc | 1.1.0 | – |
 | CX Space | 1.1.0 | – |
-| CX Zip | 1.2.1 | New icon |
-| CX Sound | 1.1.1 | New icon |
-| CX PDF | 1.1.1 | New icon |
+| CX Zip | 1.2.1 | – |
+| CX Sound | 1.1.1 | – |
+| CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
+| CX Live | 1.0.0 | New: Twitch channels – who is live, streams, past broadcasts, clips, chat |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
