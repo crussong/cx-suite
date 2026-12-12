@@ -1,4 +1,4 @@
-**CX Tube 2.4.0: preview images on the seek bar.** Move the mouse along the seek bar and a small picture shows that moment of the video, like on YouTube – image only, never during ads.
+**CX Tube 2.5.0: quicker and calmer.** Video lengths on every card and a length filter, a Continue card on Home, chapters skipped by name per channel (Intro, Sponsor, Outro – with one click back), a calm 5-second Up next line under the video, oldest-first sorting, inactive channels marked for tidying up, a Ctrl+K command palette, multi-select with Undo, caption size and language, and right-click inside the video now opens CX Tube's menu.
 
 | App | Version | What's new |
 |---|---|---|
@@ -21,7 +21,7 @@
 | CX Sound | 1.1.0 | – |
 | CX PDF | 1.1.0 | – |
 | CX Capture | 1.0.0 | – |
-| CX Tube | 2.4.0 | Preview images on the seek bar |
+| CX Tube | 2.5.0 | Lengths and length filter, Continue card, chapter skipping, calm autoplay, oldest first, inactive channels, Ctrl+K, multi-select, caption settings, menu in the video |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
