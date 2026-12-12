@@ -280,6 +280,21 @@
     ]
   },
   {
+    "id": "tube",
+    "name": "CX Tube",
+    "tag": "YouTube player",
+    "ver": "1.0.0",
+    "file": "CX-Tube-Windows.zip",
+    "size": "30 MB",
+    "text": "The real YouTube in a calm window – no home feed, Shorts, recommendations or autoplay, comments on request. With a start view, mini player and media keys.",
+    "chips": [
+      "No Shorts",
+      "No autoplay",
+      "Mini player",
+      "Start view"
+    ]
+  },
+  {
     "id": "player",
     "name": "CX Player",
     "tag": "Music",
