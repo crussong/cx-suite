@@ -3,7 +3,7 @@
     "id": "hub",
     "name": "CX Hub",
     "tag": "Launcher & updater",
-    "ver": "1.21.0",
+    "ver": "1.22.0",
     "file": "CX-Hub-Windows.zip",
     "size": "0.5 MB",
     "hub": true,
