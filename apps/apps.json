@@ -3,7 +3,7 @@
     "id": "hub",
     "name": "CX Hub",
     "tag": "Launcher & updater",
-    "ver": "1.22.1",
+    "ver": "1.23.0",
     "file": "CX-Hub-Windows.zip",
     "size": "0.5 MB",
     "hub": true,
@@ -301,7 +301,7 @@
     "tag": "Live channels",
     "ver": "1.0.0",
     "file": "CX-Live-Windows.zip",
-    "size": "35 MB",
+    "size": "30 MB",
     "text": "See at a glance which of your Twitch channels are live, and watch streams, past broadcasts and clips in the calm CX player – with the chat right beside it.",
     "chips": [
       "Who is live",
