@@ -5,7 +5,7 @@
   "screenshots": [
     {
       "file": "shot-1.webp",
-      "caption": "New: all your channels in one chronological feed, a line for what arrived since your last visit and unseen counts per group – hover a video for Watch later, Mark as seen or Open on YouTube (invented channels)",
+      "caption": "Home: a calm overview – what's new since your last visit, Continue watching, Watch later, your groups and the last 7 days at a glance (invented channels)",
       "mock": false
     },
     {
@@ -15,12 +15,12 @@
     },
     {
       "file": "shot-3.webp",
-      "caption": "Channels: add one by @handle or link, import your subscriptions, sort channels into groups, pause or remove them",
+      "caption": "New: all your channels in one chronological feed, a line for what arrived since your last visit and unseen counts per group – hover a video for Watch later, Mark as seen or Open on YouTube",
       "mock": false
     },
     {
       "file": "shot-4.webp",
-      "caption": "The first start: paste a channel or bring your subscriptions from Google Takeout or an OPML file",
+      "caption": "Channels: add one by @handle or link, import your subscriptions, sort channels into groups, pause or remove them",
       "mock": false
     },
     {

@@ -15,7 +15,7 @@
   "screenshots": [
     {
       "file": "shot-1.webp",
-      "caption": "Neu: alle deine Kanäle in einem chronologischen Feed, eine Linie für alles seit deinem letzten Besuch und Ungesehen-Zähler je Gruppe – beim Darüberfahren Später ansehen, Als gesehen markieren oder Auf YouTube öffnen (erfundene Kanäle)",
+      "caption": "Start: ein ruhiger Überblick – Neues seit deinem letzten Besuch, Weiterschauen, Später ansehen, deine Gruppen und die letzten 7 Tage auf einen Blick (erfundene Kanäle)",
       "mock": false
     },
     {
@@ -25,12 +25,12 @@
     },
     {
       "file": "shot-3.webp",
-      "caption": "Kanäle: per @handle oder Link hinzufügen, deine Abos importieren, Kanäle in Gruppen ordnen, pausieren oder entfernen",
+      "caption": "Neu: alle deine Kanäle in einem chronologischen Feed, eine Linie für das, was seit deinem letzten Besuch dazukam, und Ungesehen-Zähler pro Gruppe – über einem Video: Später ansehen, Als gesehen markieren oder Auf YouTube öffnen",
       "mock": false
     },
     {
       "file": "shot-4.webp",
-      "caption": "Der erste Start: einen Kanal einfügen oder deine Abos aus Google Takeout oder einer OPML-Datei mitbringen",
+      "caption": "Kanäle: per @Name oder Link hinzufügen, Abos importieren, Kanäle in Gruppen sortieren, pausieren oder entfernen",
       "mock": false
     },
     {
