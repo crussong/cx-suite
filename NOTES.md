@@ -1,4 +1,4 @@
-**CX Tube 2.5.0: quicker and calmer.** Video lengths on every card and a length filter, a Continue card on Home, chapters skipped by name per channel (Intro, Sponsor, Outro – with one click back), a calm 5-second Up next line under the video, oldest-first sorting, inactive channels marked for tidying up, a Ctrl+K command palette, multi-select with Undo, caption size and language, and right-click inside the video now opens CX Tube's menu.
+**CX Tube 2.6.0: tidier feeds, richer channels.** Feeds are grouped by date (Today, Yesterday, This week, Earlier), a single video can be hidden with X or Not interested (with Undo, and a list in Settings to bring them back), and channel pages now show what YouTube shows about a channel: banner, verified tick, subscribers, video count, join date, views, country, description and links.
 
 | App | Version | What's new |
 |---|---|---|
@@ -21,7 +21,7 @@
 | CX Sound | 1.1.0 | – |
 | CX PDF | 1.1.0 | – |
 | CX Capture | 1.0.0 | – |
-| CX Tube | 2.5.0 | Lengths and length filter, Continue card, chapter skipping, calm autoplay, oldest first, inactive channels, Ctrl+K, multi-select, caption settings, menu in the video |
+| CX Tube | 2.6.0 | Date sections in feeds, hide single videos, channel pages with banner, subscribers, description and links |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
