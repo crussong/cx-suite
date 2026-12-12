@@ -1,4 +1,4 @@
-**CX Tube 2.6.0: tidier feeds, richer channels.** Feeds are grouped by date (Today, Yesterday, This week, Earlier), a single video can be hidden with X or Not interested (with Undo, and a list in Settings to bring them back), and channel pages now show what YouTube shows about a channel: banner, verified tick, subscribers, video count, join date, views, country, description and links.
+**CX Tube 2.7.0: sponsor segments.** Sponsor and self-promotion segments from SponsorBlock show softly on the seek bar; when the video reaches one, a small Sponsor tag with a skip button appears in the video (Enter skips, Undo goes back). Never skipped automatically, looked up by a short hash prefix of the video ID only, and it can be switched off in Settings. YouTube's own ads stay untouched.
 
 | App | Version | What's new |
 |---|---|---|
@@ -21,7 +21,7 @@
 | CX Sound | 1.1.0 | – |
 | CX PDF | 1.1.0 | – |
 | CX Capture | 1.0.0 | – |
-| CX Tube | 2.6.0 | Date sections in feeds, hide single videos, channel pages with banner, subscribers, description and links |
+| CX Tube | 2.7.0 | Sponsor segments on the seek bar with a small skip tag in the video (SponsorBlock) |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
