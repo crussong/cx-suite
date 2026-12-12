@@ -1,8 +1,8 @@
-**New: CX Live 1.0.0** – see at a glance which of your Twitch channels are live, and watch streams, past broadcasts and clips in the calm CX player with the chat right beside it. Sign in once with a code on twitch.tv; your follows come in by themselves. Groups, bells when a channel goes live, past broadcasts that resume, a dock and a mini player. Not affiliated with Twitch. CX Hub 1.23.0 knows CX Live.
+**CX Live 1.0.1** – the stream keeps playing when you minimize the window; without chat the player fits the window so its bar stays in view; the player screen no longer scrolls by a few pixels.
 
 | App | Version | What's new |
 |---|---|---|
-| CX Hub | 1.23.0 | Knows CX Live |
+| CX Hub | 1.23.0 | – |
 | CX Video | 1.2.0 | – |
 | CX Clip | 1.1.0 | – |
 | CX Games | 1.1.0 | – |
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.0.0 | New: Twitch channels – who is live, streams, past broadcasts, clips, chat |
+| CX Live | 1.0.1 | Keeps playing when minimized; player fits the window without chat; no stray scrolling |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
