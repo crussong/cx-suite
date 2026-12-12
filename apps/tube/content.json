@@ -33,7 +33,7 @@
     {
       "icon": "list",
       "title": "Your own feed",
-      "text": "“New” lists the latest videos of all your channels, newest first. Nothing is ranked, suggested or mixed in – no account, no API key, no algorithm. Every card shows the video’s length; filter by channel or by length (under 10, 10–30, over 30 minutes)."
+      "text": "“New” lists the latest videos of all your channels, newest first, under calm headers – Today, Yesterday, This week. Nothing is ranked, suggested or mixed in – no account, no API key, no algorithm. Every card shows its length; filter by channel or by length."
     },
     {
       "icon": "eye",
@@ -43,7 +43,7 @@
     {
       "icon": "layers",
       "title": "Groups and hidden words",
-      "text": "Sort channels into groups like Making or Music – each gets its own feed and a NEW tag, newest or oldest first. Words you never want to see hide matching videos, everywhere or for one channel, and channels gone quiet for months are marked for tidying up."
+      "text": "Sort channels into groups like Making or Music – each gets its own feed and a NEW tag, newest or oldest first. Hide a single video with X, or words you never want to see – everywhere or per channel; a quiet line shows them again, and quiet channels are marked for tidying up."
     },
     {
       "icon": "clock",
@@ -88,7 +88,7 @@
     {
       "icon": "download",
       "title": "Bring your subscriptions, keep a backup",
-      "text": "Add a channel by @handle or link, import subscriptions.csv from Google Takeout or OPML. Back up your whole library – channels, playlists, bookmarks, progress – to one file and restore or merge it on another PC."
+      "text": "Add a channel by @handle or link, import subscriptions.csv from Google Takeout or OPML. Each channel page shows its banner, description, links, subscribers and more, as on YouTube. Back up your whole library to one file and restore or merge it on another PC."
     }
   ],
   "shortcuts": [
@@ -119,6 +119,10 @@
     [
       "Shift+A",
       "Mark all as seen"
+    ],
+    [
+      "X",
+      "Hide a video (not interested)"
     ],
     [
       "Ctrl+click, Shift+click, Ctrl+A",

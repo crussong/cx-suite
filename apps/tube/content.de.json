@@ -43,7 +43,7 @@
     {
       "icon": "list",
       "title": "Dein eigener Feed",
-      "text": "„Neu“ zeigt die neuesten Videos all deiner Kanäle, das Neueste zuerst. Nichts wird gewichtet, vorgeschlagen oder untergemischt – ohne Konto, ohne API-Schlüssel, ohne Algorithmus. Jede Karte zeigt die Länge; filtere nach Kanal oder Länge (unter 10, 10–30, über 30 Minuten)."
+      "text": "„Neu“ zeigt die neuesten Videos all deiner Kanäle, das Neueste zuerst, unter ruhigen Überschriften – Heute, Gestern, Diese Woche. Nichts wird gewichtet, vorgeschlagen oder untergemischt – ohne Konto, ohne API-Schlüssel, ohne Algorithmus. Jede Karte zeigt die Länge; filtere nach Kanal oder Länge."
     },
     {
       "icon": "eye",
@@ -53,7 +53,7 @@
     {
       "icon": "layers",
       "title": "Gruppen und ausgeblendete Wörter",
-      "text": "Ordne Kanäle in Gruppen wie Werkstatt oder Musik – jede hat ihren eigenen Feed und ein NEU, Neueste oder Älteste zuerst. Wörter, die du nie sehen willst, blenden passende Videos aus, überall oder für einen Kanal, und seit Monaten stille Kanäle werden zum Aufräumen markiert."
+      "text": "Ordne Kanäle in Gruppen wie Werkstatt oder Musik – jede hat ihren eigenen Feed und ein NEU, Neueste oder Älteste zuerst. Blende einzelne Videos mit X aus oder Wörter, die du nie sehen willst – überall oder pro Kanal; eine ruhige Zeile zeigt sie wieder, und stille Kanäle werden zum Aufräumen markiert."
     },
     {
       "icon": "clock",
@@ -98,7 +98,7 @@
     {
       "icon": "download",
       "title": "Abos mitbringen, Sicherung behalten",
-      "text": "Füg Kanäle per @handle oder Link hinzu, importiere subscriptions.csv aus Google Takeout oder OPML. Sichere deine ganze Bibliothek – Kanäle, Playlists, Lesezeichen, Fortschritt – in eine Datei und stell sie auf einem anderen PC wieder her oder führ sie zusammen."
+      "text": "Füg Kanäle per @handle oder Link hinzu, importiere subscriptions.csv aus Google Takeout oder OPML. Jede Kanalseite zeigt Banner, Beschreibung, Links, Abonnenten und mehr, wie bei YouTube. Sichere deine ganze Bibliothek in eine Datei und stell sie auf einem anderen PC wieder her oder führ sie zusammen."
     }
   ],
   "shortcuts": [
@@ -129,6 +129,10 @@
     [
       "Umschalt+A",
       "Alle als gesehen markieren"
+    ],
+    [
+      "X",
+      "Video ausblenden (nicht interessiert)"
     ],
     [
       "Strg+Klick, Umschalt+Klick, Strg+A",
