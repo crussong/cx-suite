@@ -33,7 +33,7 @@
     {
       "icon": "list",
       "title": "Your own feed",
-      "text": "“New” lists the latest videos of all your channels, newest first. Nothing is ranked, suggested or mixed in – no account, no API key, no algorithm. Grid or list, Unseen or All, and a quick filter per channel."
+      "text": "“New” lists the latest videos of all your channels, newest first. Nothing is ranked, suggested or mixed in – no account, no API key, no algorithm. Every card shows the video’s length; filter by channel or by length (under 10, 10–30, over 30 minutes)."
     },
     {
       "icon": "eye",
@@ -43,12 +43,12 @@
     {
       "icon": "layers",
       "title": "Groups and hidden words",
-      "text": "Sort channels into groups like Making or Music – each gets its own feed and a NEW tag. Words you never want to see hide matching videos, everywhere or for one channel; a quiet line shows them again for a moment."
+      "text": "Sort channels into groups like Making or Music – each gets its own feed and a NEW tag, newest or oldest first. Words you never want to see hide matching videos, everywhere or for one channel, and channels gone quiet for months are marked for tidying up."
     },
     {
       "icon": "clock",
       "title": "Watch later, playlists, history",
-      "text": "Save videos for later with L and drag them into the order you want, then play them in order – watched ones leave on their own. Make your own playlists, and history continues every video where you stopped."
+      "text": "Save videos for later with L and drag them into the order you want, then play them in order – watched ones leave on their own. Make your own playlists; Home offers to continue the last video, and history picks up every video where you stopped."
     },
     {
       "icon": "star",
@@ -56,19 +56,19 @@
       "text": "Press B to mark a moment, with a short note if you like. Bookmarks show on the seek bar and under the video, and the Bookmarks view gathers them all – one click jumps right back."
     },
     {
-      "icon": "link",
-      "title": "Search and YouTube links",
-      "text": "Search looks through the videos of your channels only. Paste a YouTube link – with or without a time – and Enter opens it in CX Tube’s player, right at that moment."
+      "icon": "search",
+      "title": "Search, links and quick keys",
+      "text": "Search looks through your channels only; paste a YouTube link – with or without a time – to open it right at that moment. Ctrl+K jumps to any channel, playlist, video, setting or action, and Ctrl/Shift-click selects several videos to file or mark at once, with Undo."
     },
     {
       "icon": "play",
       "title": "Our own player screen",
-      "text": "YouTube’s official embedded player with CX Tube’s controls below it: ±10 s, a seek bar with chapters, bookmarks and preview images, speed, captions, cinema mode and full screen. Right-click the bar for Stop, Repeat, speed and more. Ads play untouched."
+      "text": "YouTube’s official embedded player with CX Tube’s controls below it: ±10 s, a seek bar with chapters, bookmarks and preview images, speed, captions in the size and language you like, cinema mode and full screen. Right-click for Stop, Repeat, speed and more. Ads play untouched."
     },
     {
       "icon": "film",
       "title": "Chapters and Up next",
-      "text": "Chapters come from the time stamps in the description and jump with one click, as do time stamps in the text. Up next is the rest of your own list, then Watch later – never recommendations. Autoplay is off until you switch it on."
+      "text": "Chapters come from the time stamps in the description and jump with one click. Skip chapters by name per channel – Intro, Sponsor, Outro – with one click back. Up next is your own list, never recommendations; with autoplay on, a calm line below the video counts down 5 seconds."
     },
     {
       "icon": "monitor",
@@ -97,6 +97,10 @@
       "Search your channels, or paste a YouTube link"
     ],
     [
+      "Ctrl+K",
+      "Command palette"
+    ],
+    [
       "F5",
       "Refresh the feeds"
     ],
@@ -115,6 +119,10 @@
     [
       "Shift+A",
       "Mark all as seen"
+    ],
+    [
+      "Ctrl+click, Shift+click, Ctrl+A",
+      "Select several videos"
     ],
     [
       "Alt+Up / Alt+Down",
