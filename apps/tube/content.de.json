@@ -66,9 +66,9 @@
       "text": "Drück B, um eine Stelle zu merken, auf Wunsch mit kurzer Notiz. Lesezeichen erscheinen auf der Zeitleiste und unter dem Video, und die Ansicht „Lesezeichen“ sammelt alle – ein Klick springt zurück."
     },
     {
-      "icon": "link",
-      "title": "Suche und YouTube-Links",
-      "text": "Die Suche durchsucht nur die Videos deiner Kanäle. Füg einen YouTube-Link ein – mit oder ohne Zeitmarke – und Enter öffnet ihn im Player von CX Tube, genau an dieser Stelle."
+      "icon": "search",
+      "title": "Suche, Links und schnelle Tasten",
+      "text": "Die Suche durchsucht nur deine Kanäle; ein YouTube-Link – mit oder ohne Zeitmarke – öffnet das Video genau an dieser Stelle. Strg+K springt zu jedem Kanal, jeder Playlist, jedem Video, jeder Einstellung oder Aktion, und Strg-/Umschalt-Klick wählt mehrere Videos zum Einsortieren oder Markieren, mit Rückgängig."
     },
     {
       "icon": "play",
@@ -79,11 +79,6 @@
       "icon": "film",
       "title": "Kapitel und Als Nächstes",
       "text": "Kapitel kommen aus den Zeitmarken der Beschreibung und springen mit einem Klick. Überspring Kapitel pro Kanal nach Namen – Intro, Sponsor, Abspann – mit einem Klick zurück. „Als Nächstes“ ist deine eigene Liste, nie Empfehlungen; mit Autoplay zählt eine ruhige Zeile unter dem Video 5 Sekunden herunter."
-    },
-    {
-      "icon": "keyboard",
-      "title": "Schnell bedient",
-      "text": "Strg+K öffnet eine Befehlspalette: ein paar Buchstaben tippen und zu jedem Kanal, jeder Gruppe, Playlist, jedem Video, jeder Einstellung oder Aktion springen. Wähl mehrere Videos mit Strg oder Umschalt und schick sie nach Später oder in eine Playlist oder markier sie als gesehen – alle auf einmal, mit Rückgängig."
     },
     {
       "icon": "monitor",

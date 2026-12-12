@@ -56,9 +56,9 @@
       "text": "Press B to mark a moment, with a short note if you like. Bookmarks show on the seek bar and under the video, and the Bookmarks view gathers them all – one click jumps right back."
     },
     {
-      "icon": "link",
-      "title": "Search and YouTube links",
-      "text": "Search looks through the videos of your channels only. Paste a YouTube link – with or without a time – and Enter opens it in CX Tube’s player, right at that moment."
+      "icon": "search",
+      "title": "Search, links and quick keys",
+      "text": "Search looks through your channels only; paste a YouTube link – with or without a time – to open it right at that moment. Ctrl+K jumps to any channel, playlist, video, setting or action, and Ctrl/Shift-click selects several videos to file or mark at once, with Undo."
     },
     {
       "icon": "play",
@@ -69,11 +69,6 @@
       "icon": "film",
       "title": "Chapters and Up next",
       "text": "Chapters come from the time stamps in the description and jump with one click. Skip chapters by name per channel – Intro, Sponsor, Outro – with one click back. Up next is your own list, never recommendations; with autoplay on, a calm line below the video counts down 5 seconds."
-    },
-    {
-      "icon": "keyboard",
-      "title": "Quick to use",
-      "text": "Ctrl+K opens a command palette: type a few letters to jump to any channel, group, playlist, video, setting or action. Select several videos with Ctrl or Shift and send them to Watch later or a playlist, or mark them seen – all at once, with Undo."
     },
     {
       "icon": "monitor",
