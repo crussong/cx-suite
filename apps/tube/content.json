@@ -1,16 +1,16 @@
 {
   "id": "tube",
   "tagline": "Your channels, your feed, our player",
-  "intro": "CX Tube shows the new videos of the YouTube channels you add – newest first, in a feed that is yours alone: no account, no API key, no algorithm, no recommendations. It marks what you haven’t seen and what arrived since your last visit – calmly, without counters that nag and plays everything on its own player screen with chapters, your own Up next list and a mini player. Videos play in YouTube’s official embedded player; everything around it is CX Tube’s own. Not affiliated with YouTube or Google.",
+  "intro": "CX Tube shows the new videos of the YouTube channels you add – newest first, in a feed that is yours alone: no account, no API key, no algorithm, no recommendations. It marks what you haven’t seen and what arrived since your last visit – calmly, without counters that nag – and plays everything on its own player screen with chapters, bookmarks, your own playlists and Up next. Leave the player and the video keeps going in a small dock; minimize the window and you keep listening. Videos play in YouTube’s official embedded player; everything around it is CX Tube’s own. Not affiliated with YouTube or Google.",
   "screenshots": [
     {
       "file": "shot-1.webp",
-      "caption": "Home: a calm overview – what's new since your last visit, Continue watching, Watch later, your groups and the last 7 days at a glance (invented channels)",
+      "caption": "Home: what's new since your last visit, Continue watching and your week in review – while the video you left keeps playing in the dock (invented channels)",
       "mock": false
     },
     {
       "file": "shot-2.webp",
-      "caption": "The CX player screen: YouTube’s official player with CX Tube’s controls below it, chapters from the description and Up next from your own list",
+      "caption": "The CX player screen: YouTube’s official player with CX Tube’s controls below it, chapters, bookmarks on the seek bar and Up next from your own list",
       "mock": false
     },
     {
@@ -42,28 +42,28 @@
     },
     {
       "icon": "layers",
-      "title": "Groups",
-      "text": "Sort channels into groups like Making or Music – each group gets its own feed and a NEW tag when something arrives. Drag a channel onto a group or pick one from its menu."
+      "title": "Groups and hidden words",
+      "text": "Sort channels into groups like Making or Music – each gets its own feed and a NEW tag. Words you never want to see hide matching videos, everywhere or for one channel; a quiet line shows them again for a moment."
     },
     {
       "icon": "clock",
-      "title": "Watch later and history",
-      "text": "Save videos for later with one click or L. History shows what you played with a progress bar, every video continues where you stopped, and after 90 % it counts as seen."
+      "title": "Watch later, playlists, history",
+      "text": "Save videos for later with L and drag them into the order you want, then play them in order – watched ones leave on their own. Make your own playlists, and history continues every video where you stopped."
     },
     {
-      "icon": "search",
-      "title": "Search your channels",
-      "text": "Search looks through the titles, descriptions and channel names of all loaded videos – your channels only, not all of YouTube."
+      "icon": "star",
+      "title": "Bookmarks with notes",
+      "text": "Press B to mark a moment, with a short note if you like. Bookmarks show on the seek bar and under the video, and the Bookmarks view gathers them all – one click jumps right back."
     },
     {
-      "icon": "download",
-      "title": "Bring your subscriptions",
-      "text": "Add a channel by @handle, channel link or the link of any of its videos. Import subscriptions.csv from Google Takeout or an OPML file, export your list as OPML, pause or remove channels anytime."
+      "icon": "link",
+      "title": "Search and YouTube links",
+      "text": "Search looks through the videos of your channels only. Paste a YouTube link – with or without a time – and Enter opens it in CX Tube’s player, right at that moment."
     },
     {
       "icon": "play",
       "title": "Our own player screen",
-      "text": "Videos play in YouTube’s official embedded player, with CX Tube’s controls below it: play/pause, ±10 s, a seek bar with chapter marks, volume, speed 0.5–2×, captions, full screen and Open on YouTube. Nothing covers the video, and ads play untouched."
+      "text": "YouTube’s official embedded player with CX Tube’s controls below it: ±10 s, a seek bar with chapters and bookmarks, speed, captions, cinema mode and full screen. Right-click the bar for Stop, Repeat, speed and more. Ads play untouched."
     },
     {
       "icon": "film",
@@ -72,22 +72,37 @@
     },
     {
       "icon": "monitor",
-      "title": "Mini player and media keys",
-      "text": "Ctrl+M turns the window into a small player that stays on top of everything. Play/Pause, Next and Previous on your keyboard work even when another window is in front – while CX Tube is playing."
+      "title": "Player dock and mini player",
+      "text": "Leave the player and the video keeps going in a small dock in a corner of your choice – browse your feed, then expand it again. Ctrl+M turns the window into a small player that stays on top."
+    },
+    {
+      "icon": "zap",
+      "title": "Bells, tray and autostart",
+      "text": "Switch on the bell for the channels that matter and CX Tube tells you when they upload. It can sit in the notification area, keep refreshing with the window closed and start with Windows."
+    },
+    {
+      "icon": "music",
+      "title": "Keep listening and sleep timer",
+      "text": "Minimize CX Tube or send it to the tray and the video keeps playing – media keys and the tray menu still control it. The sleep timer fades out gently and pauses after the time you pick or the current video."
+    },
+    {
+      "icon": "download",
+      "title": "Bring your subscriptions, keep a backup",
+      "text": "Add a channel by @handle or link, import subscriptions.csv from Google Takeout or OPML. Back up your whole library – channels, playlists, bookmarks, progress – to one file and restore or merge it on another PC."
     }
   ],
   "shortcuts": [
     [
       "/ or Ctrl+L",
-      "Search the videos of your channels"
+      "Search your channels, or paste a YouTube link"
     ],
     [
       "F5",
       "Refresh the feeds"
     ],
     [
-      "1 – 4",
-      "New, Watch later, History, Channels"
+      "H, 1 – 4",
+      "Home; New, Watch later, History, Channels"
     ],
     [
       "Arrow keys, Enter",
@@ -98,6 +113,14 @@
       "Watch later / seen / open on YouTube"
     ],
     [
+      "Shift+A",
+      "Mark all as seen"
+    ],
+    [
+      "Alt+Up / Alt+Down",
+      "Move a video in a playlist or Watch later"
+    ],
+    [
       "Space or K",
       "Play / pause"
     ],
@@ -106,20 +129,20 @@
       "−10 s / +10 s"
     ],
     [
-      "Left / Right",
-      "−5 s / +5 s"
-    ],
-    [
       "Up / Down, M",
       "Volume, mute"
     ],
     [
-      "< / >",
-      "Slower / faster"
+      "N, C, T, F",
+      "Next video, captions, cinema mode, full screen"
     ],
     [
-      "N, C, F",
-      "Next video, captions, full screen"
+      "B",
+      "Bookmark this moment"
+    ],
+    [
+      "Shift+F10",
+      "Player menu"
     ],
     [
       "Ctrl+M",
@@ -137,7 +160,7 @@
     ],
     [
       "Import",
-      "subscriptions.csv from Google Takeout and OPML files; export as OPML"
+      "subscriptions.csv from Google Takeout and OPML files; export as OPML. Back up and restore the whole library as a .cxtube file (replace or merge)"
     ],
     [
       "Requirements",
@@ -149,7 +172,7 @@
     ],
     [
       "Data",
-      "Library (channels, groups, Watch later, history, progress) in %LOCALAPPDATA%\\CX\\CX Tube\\library.json, player cookies and cache in %LOCALAPPDATA%\\CX\\CX Tube\\WebView2, settings in HKEY_CURRENT_USER\\Software\\CX\\CX Tube. Loads only feeds, thumbnails and the player – sends nothing to third parties"
+      "Library (channels, groups, playlists, bookmarks, Watch later, history, progress) in %LOCALAPPDATA%\\CX\\CX Tube\\library.json, automatic backups before a restore in the backups folder next to it, player cookies and cache in %LOCALAPPDATA%\\CX\\CX Tube\\WebView2, settings in HKEY_CURRENT_USER\\Software\\CX\\CX Tube; “Start with Windows” adds a Run entry under HKEY_CURRENT_USER. Loads only feeds, thumbnails and the player – sends nothing to third parties"
     ],
     [
       "Note",

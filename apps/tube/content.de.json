@@ -5,22 +5,22 @@
     "text": "Dein eigener chronologischer Feed der YouTube-Kanäle, denen du folgst – ohne Konto, ohne Algorithmus, ohne Empfehlungen – im CX-Player mit Kapiteln.",
     "chips": [
       "Eigener Feed",
-      "Startseite",
-      "Kapitel",
-      "Mini-Player"
+      "Player-Dock",
+      "Playlists",
+      "Lesezeichen"
     ]
   },
   "tagline": "Deine Kanäle, dein Feed, unser Player",
-  "intro": "CX Tube zeigt die neuen Videos der YouTube-Kanäle, die du hinzufügst – das Neueste zuerst, in einem Feed, der nur dir gehört: ohne Konto, ohne API-Schlüssel, ohne Algorithmus, ohne Empfehlungen. Es markiert, was du noch nicht gesehen hast und was seit deinem letzten Besuch dazugekommen ist – ruhig, ohne drängelnde Zähler – und spielt alles in seinem eigenen Player mit Kapiteln, deiner eigenen „Als Nächstes“-Liste und einem Mini-Player. Die Videos laufen im offiziellen eingebetteten Player von YouTube; alles drumherum ist CX Tube. Nicht mit YouTube oder Google verbunden.",
+  "intro": "CX Tube zeigt die neuen Videos der YouTube-Kanäle, die du hinzufügst – das Neueste zuerst, in einem Feed, der nur dir gehört: ohne Konto, ohne API-Schlüssel, ohne Algorithmus, ohne Empfehlungen. Es markiert, was du noch nicht gesehen hast und was seit deinem letzten Besuch dazugekommen ist – ruhig, ohne drängelnde Zähler – und spielt alles in seinem eigenen Player mit Kapiteln, Lesezeichen, eigenen Playlists und „Als Nächstes“. Verlässt du den Player, läuft das Video klein im Dock weiter; minimierst du das Fenster, hörst du einfach weiter. Die Videos laufen im offiziellen eingebetteten Player von YouTube; alles drumherum ist CX Tube. Nicht mit YouTube oder Google verbunden.",
   "screenshots": [
     {
       "file": "shot-1.webp",
-      "caption": "Start: ein ruhiger Überblick – Neues seit deinem letzten Besuch, Weiterschauen, Später ansehen, deine Gruppen und die letzten 7 Tage auf einen Blick (erfundene Kanäle)",
+      "caption": "Start: Neues seit deinem letzten Besuch, Weiterschauen und dein Wochenrückblick – während das Video, das du verlassen hast, im Dock weiterläuft (erfundene Kanäle)",
       "mock": false
     },
     {
       "file": "shot-2.webp",
-      "caption": "Der CX-Player: der offizielle Player von YouTube mit der Steuerung von CX Tube darunter, Kapiteln aus der Beschreibung und „Als Nächstes“ aus deiner eigenen Liste",
+      "caption": "Der CX-Player: der offizielle Player von YouTube mit der Steuerung von CX Tube darunter, Kapiteln, Lesezeichen auf der Zeitleiste und „Als Nächstes“ aus deiner eigenen Liste",
       "mock": false
     },
     {
@@ -52,28 +52,28 @@
     },
     {
       "icon": "layers",
-      "title": "Gruppen",
-      "text": "Ordne Kanäle in Gruppen wie Werkstatt oder Musik – jede Gruppe hat ihren eigenen Feed und ein NEU, wenn etwas dazukommt. Zieh einen Kanal auf eine Gruppe oder wähl sie in seinem Menü."
+      "title": "Gruppen und ausgeblendete Wörter",
+      "text": "Ordne Kanäle in Gruppen wie Werkstatt oder Musik – jede hat ihren eigenen Feed und ein NEU. Wörter, die du nie sehen willst, blenden passende Videos aus, überall oder für einen Kanal; eine ruhige Zeile zeigt sie kurz wieder."
     },
     {
       "icon": "clock",
-      "title": "Später ansehen und Verlauf",
-      "text": "Merk dir Videos mit einem Klick oder L für später. Der Verlauf zeigt, was du abgespielt hast, mit Fortschrittsbalken, jedes Video geht dort weiter, wo du aufgehört hast, und ab 90 % gilt es als gesehen."
+      "title": "Später, Playlists, Verlauf",
+      "text": "Merk dir Videos mit L für später, zieh sie in deine Reihenfolge und spiel sie der Reihe nach ab – Gesehenes verschwindet von selbst. Leg eigene Playlists an, und der Verlauf setzt jedes Video dort fort, wo du aufgehört hast."
     },
     {
-      "icon": "search",
-      "title": "Suche in deinen Kanälen",
-      "text": "Die Suche durchsucht Titel, Beschreibungen und Kanalnamen aller geladenen Videos – nur deine Kanäle, nicht ganz YouTube."
+      "icon": "star",
+      "title": "Lesezeichen mit Notiz",
+      "text": "Drück B, um eine Stelle zu merken, auf Wunsch mit kurzer Notiz. Lesezeichen erscheinen auf der Zeitleiste und unter dem Video, und die Ansicht „Lesezeichen“ sammelt alle – ein Klick springt zurück."
     },
     {
-      "icon": "download",
-      "title": "Deine Abos mitbringen",
-      "text": "Füg einen Kanal per @handle, Kanal-Link oder dem Link eines seiner Videos hinzu. Importiere subscriptions.csv aus Google Takeout oder eine OPML-Datei, exportiere deine Liste als OPML, pausiere oder entferne Kanäle jederzeit."
+      "icon": "link",
+      "title": "Suche und YouTube-Links",
+      "text": "Die Suche durchsucht nur die Videos deiner Kanäle. Füg einen YouTube-Link ein – mit oder ohne Zeitmarke – und Enter öffnet ihn im Player von CX Tube, genau an dieser Stelle."
     },
     {
       "icon": "play",
       "title": "Unser eigener Player",
-      "text": "Videos laufen im offiziellen eingebetteten Player von YouTube, die Steuerung von CX Tube sitzt darunter: Play/Pause, ±10 s, Zeitleiste mit Kapitelmarken, Lautstärke, Tempo 0,5–2×, Untertitel, Vollbild und Auf YouTube öffnen. Nichts verdeckt das Video, und Werbung läuft unangetastet."
+      "text": "Der offizielle eingebettete Player von YouTube mit der Steuerung von CX Tube darunter: ±10 s, Zeitleiste mit Kapiteln und Lesezeichen, Tempo, Untertitel, Kino-Modus und Vollbild. Rechtsklick auf die Leiste für Stopp, Wiederholen, Tempo und mehr. Werbung läuft unangetastet."
     },
     {
       "icon": "film",
@@ -82,22 +82,37 @@
     },
     {
       "icon": "monitor",
-      "title": "Mini-Player und Medientasten",
-      "text": "Strg+M macht das Fenster zu einem kleinen Player, der über allem bleibt. Play/Pause, Weiter und Zurück auf der Tastatur funktionieren auch, wenn ein anderes Fenster vorne ist – solange CX Tube abspielt."
+      "title": "Player-Dock und Mini-Player",
+      "text": "Verlässt du den Player, läuft das Video klein in einer Ecke deiner Wahl weiter – stöber im Feed und hol es dann wieder groß. Strg+M macht das Fenster zu einem kleinen Player, der über allem bleibt."
+    },
+    {
+      "icon": "zap",
+      "title": "Glocken, Infobereich und Autostart",
+      "text": "Schalte die Glocke für die Kanäle ein, die dir wichtig sind, und CX Tube sagt dir, wenn sie etwas hochladen. Auf Wunsch sitzt es im Infobereich, aktualisiert bei geschlossenem Fenster weiter und startet mit Windows."
+    },
+    {
+      "icon": "music",
+      "title": "Weiterhören und Sleep-Timer",
+      "text": "Minimier CX Tube oder schick es in den Infobereich – das Video spielt weiter, Medientasten und das Symbolmenü steuern es. Der Sleep-Timer blendet sanft aus und pausiert nach der gewählten Zeit oder am Ende des Videos."
+    },
+    {
+      "icon": "download",
+      "title": "Abos mitbringen, Sicherung behalten",
+      "text": "Füg Kanäle per @handle oder Link hinzu, importiere subscriptions.csv aus Google Takeout oder OPML. Sichere deine ganze Bibliothek – Kanäle, Playlists, Lesezeichen, Fortschritt – in eine Datei und stell sie auf einem anderen PC wieder her oder führ sie zusammen."
     }
   ],
   "shortcuts": [
     [
       "/ oder Strg+L",
-      "Videos deiner Kanäle durchsuchen"
+      "Deine Kanäle durchsuchen oder YouTube-Link einfügen"
     ],
     [
       "F5",
       "Feeds aktualisieren"
     ],
     [
-      "1 – 4",
-      "Neu, Später, Verlauf, Kanäle"
+      "H, 1 – 4",
+      "Start; Neu, Später, Verlauf, Kanäle"
     ],
     [
       "Pfeiltasten, Enter",
@@ -108,6 +123,14 @@
       "Später / gesehen / auf YouTube öffnen"
     ],
     [
+      "Umschalt+A",
+      "Alle als gesehen markieren"
+    ],
+    [
+      "Alt+Hoch / Alt+Runter",
+      "Video in Playlist oder Später verschieben"
+    ],
+    [
       "Leertaste oder K",
       "Play / Pause"
     ],
@@ -116,20 +139,20 @@
       "−10 s / +10 s"
     ],
     [
-      "Links / Rechts",
-      "−5 s / +5 s"
-    ],
-    [
       "Hoch / Runter, M",
       "Lautstärke, Ton aus"
     ],
     [
-      "< / >",
-      "Langsamer / schneller"
+      "N, C, T, F",
+      "Nächstes Video, Untertitel, Kino-Modus, Vollbild"
     ],
     [
-      "N, C, F",
-      "Nächstes Video, Untertitel, Vollbild"
+      "B",
+      "Lesezeichen an dieser Stelle"
+    ],
+    [
+      "Umschalt+F10",
+      "Player-Menü"
     ],
     [
       "Strg+M",
@@ -147,7 +170,7 @@
     ],
     [
       "Import",
-      "subscriptions.csv aus Google Takeout und OPML-Dateien; Export als OPML"
+      "subscriptions.csv aus Google Takeout und OPML-Dateien; Export als OPML. Die ganze Bibliothek als .cxtube-Datei sichern und wiederherstellen (ersetzen oder zusammenführen)"
     ],
     [
       "Voraussetzungen",
@@ -159,7 +182,7 @@
     ],
     [
       "Daten",
-      "Bibliothek (Kanäle, Gruppen, Später, Verlauf, Fortschritt) in %LOCALAPPDATA%\\CX\\CX Tube\\library.json, Cookies und Cache des Players in %LOCALAPPDATA%\\CX\\CX Tube\\WebView2, Einstellungen unter HKEY_CURRENT_USER\\Software\\CX\\CX Tube. Lädt nur Feeds, Vorschaubilder und den Player – sendet nichts an Dritte"
+      "Bibliothek (Kanäle, Gruppen, Playlists, Lesezeichen, Später, Verlauf, Fortschritt) in %LOCALAPPDATA%\\CX\\CX Tube\\library.json, automatische Sicherungen vor einer Wiederherstellung im Ordner backups daneben, Cookies und Cache des Players in %LOCALAPPDATA%\\CX\\CX Tube\\WebView2, Einstellungen unter HKEY_CURRENT_USER\\Software\\CX\\CX Tube; „Mit Windows starten“ legt einen Run-Eintrag unter HKEY_CURRENT_USER an. Lädt nur Feeds, Vorschaubilder und den Player – sendet nichts an Dritte"
     ],
     [
       "Hinweis",
