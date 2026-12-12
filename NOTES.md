@@ -1,8 +1,8 @@
-**New: CX Capture 1.0.0.** Screenshots straight from the Print key: drag a region, click a window or take the whole screen, then mark it up in place with arrows, boxes, text, numbered steps and pixelation. Copy it, save it, pin it on top of everything or send it to a Discord channel. The CX Hub 1.20.0 knows the new app.
+**New: CX Tube 1.0.0.** A calm YouTube player: the real YouTube in a CX window, without the home feed, Shorts, recommendations, end screens and autoplay, with comments behind a button. It opens on its own start page with search, subscriptions and Watch later, has a mini player that stays on top and works with media keys. Not affiliated with YouTube or Google. The CX Hub 1.21.0 knows the new app.
 
 | App | Version | What's new |
 |---|---|---|
-| CX Hub | 1.20.0 | Knows CX Capture |
+| CX Hub | 1.21.0 | Knows CX Tube |
 | CX Video | 1.2.0 | – |
 | CX Clip | 1.1.0 | – |
 | CX Games | 1.1.0 | – |
@@ -20,7 +20,8 @@
 | CX Zip | 1.2.0 | – |
 | CX Sound | 1.1.0 | – |
 | CX PDF | 1.1.0 | – |
-| CX Capture | 1.0.0 | New: screenshots with annotations |
+| CX Capture | 1.0.0 | – |
+| CX Tube | 1.0.0 | New: focused YouTube player |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
