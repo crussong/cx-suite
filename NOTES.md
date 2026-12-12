@@ -1,4 +1,4 @@
-**CX Tube 2.2.0: calmer, no counters.** Groups and New no longer show piles of unseen numbers – a small NEW tag appears only where something arrived since you last looked. New, every group and every channel get a Mark all as seen button (Shift+A) with Undo. Notes now sit on the right of the top bar instead of over the search field.
+**CX Tube 2.3.0: the biggest update yet.** Leave the player and the video keeps going in a small dock; minimize the window or send it to the tray and you keep listening. Paste a YouTube link (with or without a time) into search to open it, right-click the player bar for Stop, Repeat, speed and a sleep timer, set bookmarks with notes (B), make your own playlists, play Watch later in your order, hide videos by keyword, get a notice from channels with a bell, back up and restore your library, and see your week on Home.
 
 | App | Version | What's new |
 |---|---|---|
@@ -21,7 +21,7 @@
 | CX Sound | 1.1.0 | – |
 | CX PDF | 1.1.0 | – |
 | CX Capture | 1.0.0 | – |
-| CX Tube | 2.2.0 | NEW tags instead of counters, Mark all as seen |
+| CX Tube | 2.3.0 | Player dock, links in search, player menu, bookmarks, playlists, hidden words, bells and tray, sleep timer, backup, weekly recap, background listening |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
