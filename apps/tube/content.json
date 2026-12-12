@@ -1,0 +1,159 @@
+{
+  "id": "tube",
+  "tagline": "Your channels, your feed, our player",
+  "intro": "CX Tube shows the new videos of the YouTube channels you add – newest first, in a feed that is yours alone: no account, no API key, no algorithm, no recommendations. It counts what you haven’t seen, marks what arrived since your last visit and plays everything on its own player screen with chapters, your own Up next list and a mini player. Videos play in YouTube’s official embedded player; everything around it is CX Tube’s own. Not affiliated with YouTube or Google.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "New: all your channels in one chronological feed, a line for what arrived since your last visit and unseen counts per group – hover a video for Watch later, Mark as seen or Open on YouTube (invented channels)",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "The CX player screen: YouTube’s official player with CX Tube’s controls below it, chapters from the description and Up next from your own list",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Channels: add one by @handle or link, import your subscriptions, sort channels into groups, pause or remove them",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "The first start: paste a channel or bring your subscriptions from Google Takeout or an OPML file",
+      "mock": false
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "The mini player stays on top of your work; Ctrl+M brings back the full window",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "list",
+      "title": "Your own feed",
+      "text": "“New” lists the latest videos of all your channels, newest first. Nothing is ranked, suggested or mixed in – no account, no API key, no algorithm. Grid or list, Unseen or All, and a quick filter per channel."
+    },
+    {
+      "icon": "eye",
+      "title": "Unseen and since your last visit",
+      "text": "A dot marks every video you haven’t seen, counts sit next to New and every group, and a line separates what arrived since your last visit. Shorts stay out of the feed if you like."
+    },
+    {
+      "icon": "layers",
+      "title": "Groups",
+      "text": "Sort channels into groups like Making or Music – each group gets its own feed and its own unseen count. Drag a channel onto a group or pick one from its menu."
+    },
+    {
+      "icon": "clock",
+      "title": "Watch later and history",
+      "text": "Save videos for later with one click or L. History shows what you played with a progress bar, every video continues where you stopped, and after 90 % it counts as seen."
+    },
+    {
+      "icon": "search",
+      "title": "Search your channels",
+      "text": "Search looks through the titles, descriptions and channel names of all loaded videos – your channels only, not all of YouTube."
+    },
+    {
+      "icon": "download",
+      "title": "Bring your subscriptions",
+      "text": "Add a channel by @handle, channel link or the link of any of its videos. Import subscriptions.csv from Google Takeout or an OPML file, export your list as OPML, pause or remove channels anytime."
+    },
+    {
+      "icon": "play",
+      "title": "Our own player screen",
+      "text": "Videos play in YouTube’s official embedded player, with CX Tube’s controls below it: play/pause, ±10 s, a seek bar with chapter marks, volume, speed 0.5–2×, captions, full screen and Open on YouTube. Nothing covers the video, and ads play untouched."
+    },
+    {
+      "icon": "film",
+      "title": "Chapters and Up next",
+      "text": "Chapters come from the time stamps in the description and jump with one click, as do time stamps in the text. Up next is the rest of your own list, then Watch later – never recommendations. Autoplay is off until you switch it on."
+    },
+    {
+      "icon": "monitor",
+      "title": "Mini player and media keys",
+      "text": "Ctrl+M turns the window into a small player that stays on top of everything. Play/Pause, Next and Previous on your keyboard work even when another window is in front – while CX Tube is playing."
+    }
+  ],
+  "shortcuts": [
+    [
+      "/ or Ctrl+L",
+      "Search the videos of your channels"
+    ],
+    [
+      "F5",
+      "Refresh the feeds"
+    ],
+    [
+      "1 – 4",
+      "New, Watch later, History, Channels"
+    ],
+    [
+      "Arrow keys, Enter",
+      "Move between videos, play"
+    ],
+    [
+      "L / S / O",
+      "Watch later / seen / open on YouTube"
+    ],
+    [
+      "Space or K",
+      "Play / pause"
+    ],
+    [
+      "J / L",
+      "−10 s / +10 s"
+    ],
+    [
+      "Left / Right",
+      "−5 s / +5 s"
+    ],
+    [
+      "Up / Down, M",
+      "Volume, mute"
+    ],
+    [
+      "< / >",
+      "Slower / faster"
+    ],
+    [
+      "N, C, F",
+      "Next video, captions, full screen"
+    ],
+    [
+      "Ctrl+M",
+      "Mini player on / off"
+    ]
+  ],
+  "details": [
+    [
+      "Feeds",
+      "Public channel feeds, checked at start, every 30 minutes (adjustable) and with F5; a feed holds the latest ~15 videos of a channel"
+    ],
+    [
+      "Playback",
+      "YouTube’s official embedded player (youtube-nocookie.com); ads that YouTube plays are never blocked, skipped or covered. Videos a channel won’t let other apps play open on YouTube in your browser"
+    ],
+    [
+      "Import",
+      "subscriptions.csv from Google Takeout and OPML files; export as OPML"
+    ],
+    [
+      "Requirements",
+      "Windows 10 or 11 (64-bit) with the WebView2 Runtime; German or English"
+    ],
+    [
+      "Download",
+      "About 30 MB (ZIP), a single EXE, no installation"
+    ],
+    [
+      "Data",
+      "Library (channels, groups, Watch later, history, progress) in %LOCALAPPDATA%\\CX\\CX Tube\\library.json, player cookies and cache in %LOCALAPPDATA%\\CX\\CX Tube\\WebView2, settings in HKEY_CURRENT_USER\\Software\\CX\\CX Tube. Loads only feeds, thumbnails and the player – sends nothing to third parties"
+    ],
+    [
+      "Note",
+      "Not affiliated with YouTube or Google. YouTube is a trademark of Google LLC."
+    ]
+  ]
+}

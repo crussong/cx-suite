@@ -1,0 +1,169 @@
+{
+  "id": "tube",
+  "card": {
+    "tag": "Kanal-Reader",
+    "text": "Dein eigener chronologischer Feed der YouTube-Kanäle, denen du folgst – ohne Konto, ohne Algorithmus, ohne Empfehlungen – im CX-Player mit Kapiteln.",
+    "chips": [
+      "Eigener Feed",
+      "Ungesehen-Zähler",
+      "Kapitel",
+      "Mini-Player"
+    ]
+  },
+  "tagline": "Deine Kanäle, dein Feed, unser Player",
+  "intro": "CX Tube zeigt die neuen Videos der YouTube-Kanäle, die du hinzufügst – das Neueste zuerst, in einem Feed, der nur dir gehört: ohne Konto, ohne API-Schlüssel, ohne Algorithmus, ohne Empfehlungen. Es zählt, was du noch nicht gesehen hast, markiert, was seit deinem letzten Besuch dazugekommen ist, und spielt alles in seinem eigenen Player mit Kapiteln, deiner eigenen „Als Nächstes“-Liste und einem Mini-Player. Die Videos laufen im offiziellen eingebetteten Player von YouTube; alles drumherum ist CX Tube. Nicht mit YouTube oder Google verbunden.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Neu: alle deine Kanäle in einem chronologischen Feed, eine Linie für alles seit deinem letzten Besuch und Ungesehen-Zähler je Gruppe – beim Darüberfahren Später ansehen, Als gesehen markieren oder Auf YouTube öffnen (erfundene Kanäle)",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Der CX-Player: der offizielle Player von YouTube mit der Steuerung von CX Tube darunter, Kapiteln aus der Beschreibung und „Als Nächstes“ aus deiner eigenen Liste",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Kanäle: per @handle oder Link hinzufügen, deine Abos importieren, Kanäle in Gruppen ordnen, pausieren oder entfernen",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Der erste Start: einen Kanal einfügen oder deine Abos aus Google Takeout oder einer OPML-Datei mitbringen",
+      "mock": false
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Der Mini-Player bleibt über deiner Arbeit; Strg+M holt das ganze Fenster zurück",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "list",
+      "title": "Dein eigener Feed",
+      "text": "„Neu“ zeigt die neuesten Videos all deiner Kanäle, das Neueste zuerst. Nichts wird gewichtet, vorgeschlagen oder untergemischt – ohne Konto, ohne API-Schlüssel, ohne Algorithmus. Raster oder Liste, Ungesehen oder Alle und ein Schnellfilter je Kanal."
+    },
+    {
+      "icon": "eye",
+      "title": "Ungesehen und seit deinem letzten Besuch",
+      "text": "Ein Punkt markiert jedes Video, das du noch nicht gesehen hast, Zähler stehen neben Neu und jeder Gruppe, und eine Linie trennt ab, was seit deinem letzten Besuch dazugekommen ist. Shorts bleiben auf Wunsch draußen."
+    },
+    {
+      "icon": "layers",
+      "title": "Gruppen",
+      "text": "Ordne Kanäle in Gruppen wie Werkstatt oder Musik – jede Gruppe hat ihren eigenen Feed und ihre eigene Ungesehen-Zahl. Zieh einen Kanal auf eine Gruppe oder wähl sie in seinem Menü."
+    },
+    {
+      "icon": "clock",
+      "title": "Später ansehen und Verlauf",
+      "text": "Merk dir Videos mit einem Klick oder L für später. Der Verlauf zeigt, was du abgespielt hast, mit Fortschrittsbalken, jedes Video geht dort weiter, wo du aufgehört hast, und ab 90 % gilt es als gesehen."
+    },
+    {
+      "icon": "search",
+      "title": "Suche in deinen Kanälen",
+      "text": "Die Suche durchsucht Titel, Beschreibungen und Kanalnamen aller geladenen Videos – nur deine Kanäle, nicht ganz YouTube."
+    },
+    {
+      "icon": "download",
+      "title": "Deine Abos mitbringen",
+      "text": "Füg einen Kanal per @handle, Kanal-Link oder dem Link eines seiner Videos hinzu. Importiere subscriptions.csv aus Google Takeout oder eine OPML-Datei, exportiere deine Liste als OPML, pausiere oder entferne Kanäle jederzeit."
+    },
+    {
+      "icon": "play",
+      "title": "Unser eigener Player",
+      "text": "Videos laufen im offiziellen eingebetteten Player von YouTube, die Steuerung von CX Tube sitzt darunter: Play/Pause, ±10 s, Zeitleiste mit Kapitelmarken, Lautstärke, Tempo 0,5–2×, Untertitel, Vollbild und Auf YouTube öffnen. Nichts verdeckt das Video, und Werbung läuft unangetastet."
+    },
+    {
+      "icon": "film",
+      "title": "Kapitel und Als Nächstes",
+      "text": "Kapitel kommen aus den Zeitmarken der Beschreibung und springen mit einem Klick, genau wie Zeitmarken im Text. „Als Nächstes“ ist der Rest deiner eigenen Liste, danach „Später ansehen“ – nie Empfehlungen. Autoplay ist aus, bis du es einschaltest."
+    },
+    {
+      "icon": "monitor",
+      "title": "Mini-Player und Medientasten",
+      "text": "Strg+M macht das Fenster zu einem kleinen Player, der über allem bleibt. Play/Pause, Weiter und Zurück auf der Tastatur funktionieren auch, wenn ein anderes Fenster vorne ist – solange CX Tube abspielt."
+    }
+  ],
+  "shortcuts": [
+    [
+      "/ oder Strg+L",
+      "Videos deiner Kanäle durchsuchen"
+    ],
+    [
+      "F5",
+      "Feeds aktualisieren"
+    ],
+    [
+      "1 – 4",
+      "Neu, Später, Verlauf, Kanäle"
+    ],
+    [
+      "Pfeiltasten, Enter",
+      "Durch Videos gehen, abspielen"
+    ],
+    [
+      "L / S / O",
+      "Später / gesehen / auf YouTube öffnen"
+    ],
+    [
+      "Leertaste oder K",
+      "Play / Pause"
+    ],
+    [
+      "J / L",
+      "−10 s / +10 s"
+    ],
+    [
+      "Links / Rechts",
+      "−5 s / +5 s"
+    ],
+    [
+      "Hoch / Runter, M",
+      "Lautstärke, Ton aus"
+    ],
+    [
+      "< / >",
+      "Langsamer / schneller"
+    ],
+    [
+      "N, C, F",
+      "Nächstes Video, Untertitel, Vollbild"
+    ],
+    [
+      "Strg+M",
+      "Mini-Player ein / aus"
+    ]
+  ],
+  "details": [
+    [
+      "Feeds",
+      "Öffentliche Kanal-Feeds, geprüft beim Start, alle 30 Minuten (einstellbar) und mit F5; ein Feed enthält die letzten ~15 Videos eines Kanals"
+    ],
+    [
+      "Wiedergabe",
+      "Offizieller eingebetteter Player von YouTube (youtube-nocookie.com); Werbung, die YouTube abspielt, wird nie blockiert, übersprungen oder verdeckt. Videos, die ein Kanal nicht in anderen Apps abspielen lässt, öffnen auf YouTube in deinem Browser"
+    ],
+    [
+      "Import",
+      "subscriptions.csv aus Google Takeout und OPML-Dateien; Export als OPML"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 oder 11 (64 Bit) mit WebView2-Runtime; Deutsch oder Englisch"
+    ],
+    [
+      "Download",
+      "Etwa 30 MB (ZIP), eine einzelne EXE, keine Installation"
+    ],
+    [
+      "Daten",
+      "Bibliothek (Kanäle, Gruppen, Später, Verlauf, Fortschritt) in %LOCALAPPDATA%\\CX\\CX Tube\\library.json, Cookies und Cache des Players in %LOCALAPPDATA%\\CX\\CX Tube\\WebView2, Einstellungen unter HKEY_CURRENT_USER\\Software\\CX\\CX Tube. Lädt nur Feeds, Vorschaubilder und den Player – sendet nichts an Dritte"
+    ],
+    [
+      "Hinweis",
+      "Nicht mit YouTube oder Google verbunden. YouTube ist eine Marke von Google LLC."
+    ]
+  ]
+}

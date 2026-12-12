@@ -280,6 +280,22 @@
     ]
   },
   {
+    "id": "tube",
+    "name": "CX Tube",
+    "tag": "Channel reader",
+    "ver": "2.0.0",
+    "file": "CX-Tube-Windows.zip",
+    "size": "30 MB",
+    "text": "Your own chronological feed of the YouTube channels you follow – no account, no algorithm, no recommendations – in the calm CX player with chapters.",
+    "chips": [
+      "Own feed",
+      "Unseen counts",
+      "Chapters",
+      "Mini player"
+    ],
+    "page": true
+  },
+  {
     "id": "player",
     "name": "CX Player",
     "tag": "Music",
