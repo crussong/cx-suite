@@ -1,8 +1,8 @@
-**CX Tube 2.7.1: menu fix.** Submenus of the menu you open with a right-click in the video (Speed, Sleep timer, Add to playlist) now open right beside it instead of at the far edge of the video.
+**New icons for CX Zip, CX Sound and CX PDF.** The three now match the rest of the suite: a light symbol with an orange accent on the dark CX tile (a zipped folder, a speaker with orange waves, a page with an orange PDF tag) instead of a full orange square. CX Hub 1.22.1 shows the new icons too.
 
 | App | Version | What's new |
 |---|---|---|
-| CX Hub | 1.22.0 | – |
+| CX Hub | 1.22.1 | Shows the new icons of CX Zip, CX Sound and CX PDF |
 | CX Video | 1.2.0 | – |
 | CX Clip | 1.1.0 | – |
 | CX Games | 1.1.0 | – |
@@ -17,11 +17,11 @@
 | CX Find | 1.1.0 | – |
 | CX Calc | 1.1.0 | – |
 | CX Space | 1.1.0 | – |
-| CX Zip | 1.2.0 | – |
-| CX Sound | 1.1.0 | – |
-| CX PDF | 1.1.0 | – |
+| CX Zip | 1.2.1 | New icon |
+| CX Sound | 1.1.1 | New icon |
+| CX PDF | 1.1.1 | New icon |
 | CX Capture | 1.0.0 | – |
-| CX Tube | 2.7.1 | Submenus of the in-video menu open right beside it |
+| CX Tube | 2.7.1 | – |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
