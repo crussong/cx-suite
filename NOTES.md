@@ -1,4 +1,4 @@
-**CX Tube 2.1.1.** Tidier player screen: Watch later, Copy video link and Mark as seen stay on the channel line – as compact icon buttons with tooltips where the labels don't fit, with labels in cinema mode.
+**CX Tube 2.2.0: calmer, no counters.** Groups and New no longer show piles of unseen numbers – a small NEW tag appears only where something arrived since you last looked. New, every group and every channel get a Mark all as seen button (Shift+A) with Undo. Notes now sit on the right of the top bar instead of over the search field.
 
 | App | Version | What's new |
 |---|---|---|
@@ -21,7 +21,7 @@
 | CX Sound | 1.1.0 | – |
 | CX PDF | 1.1.0 | – |
 | CX Capture | 1.0.0 | – |
-| CX Tube | 2.1.1 | Tidier player actions |
+| CX Tube | 2.2.0 | NEW tags instead of counters, Mark all as seen |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
