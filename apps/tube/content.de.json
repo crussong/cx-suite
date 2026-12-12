@@ -5,13 +5,13 @@
     "text": "Dein eigener chronologischer Feed der YouTube-Kanäle, denen du folgst – ohne Konto, ohne Algorithmus, ohne Empfehlungen – im CX-Player mit Kapiteln.",
     "chips": [
       "Eigener Feed",
-      "Ungesehen-Zähler",
+      "Startseite",
       "Kapitel",
       "Mini-Player"
     ]
   },
   "tagline": "Deine Kanäle, dein Feed, unser Player",
-  "intro": "CX Tube zeigt die neuen Videos der YouTube-Kanäle, die du hinzufügst – das Neueste zuerst, in einem Feed, der nur dir gehört: ohne Konto, ohne API-Schlüssel, ohne Algorithmus, ohne Empfehlungen. Es zählt, was du noch nicht gesehen hast, markiert, was seit deinem letzten Besuch dazugekommen ist, und spielt alles in seinem eigenen Player mit Kapiteln, deiner eigenen „Als Nächstes“-Liste und einem Mini-Player. Die Videos laufen im offiziellen eingebetteten Player von YouTube; alles drumherum ist CX Tube. Nicht mit YouTube oder Google verbunden.",
+  "intro": "CX Tube zeigt die neuen Videos der YouTube-Kanäle, die du hinzufügst – das Neueste zuerst, in einem Feed, der nur dir gehört: ohne Konto, ohne API-Schlüssel, ohne Algorithmus, ohne Empfehlungen. Es markiert, was du noch nicht gesehen hast und was seit deinem letzten Besuch dazugekommen ist – ruhig, ohne drängelnde Zähler – und spielt alles in seinem eigenen Player mit Kapiteln, deiner eigenen „Als Nächstes“-Liste und einem Mini-Player. Die Videos laufen im offiziellen eingebetteten Player von YouTube; alles drumherum ist CX Tube. Nicht mit YouTube oder Google verbunden.",
   "screenshots": [
     {
       "file": "shot-1.webp",
@@ -25,7 +25,7 @@
     },
     {
       "file": "shot-3.webp",
-      "caption": "Neu: alle deine Kanäle in einem chronologischen Feed, eine Linie für das, was seit deinem letzten Besuch dazukam, und Ungesehen-Zähler pro Gruppe – über einem Video: Später ansehen, Als gesehen markieren oder Auf YouTube öffnen",
+      "caption": "Neu: alle deine Kanäle in einem chronologischen Feed, eine Linie für das, was seit deinem letzten Besuch dazukam, und ein ruhiges NEU bei Gruppen mit Neuem – über einem Video: Später ansehen, Als gesehen markieren oder Auf YouTube öffnen",
       "mock": false
     },
     {
@@ -48,12 +48,12 @@
     {
       "icon": "eye",
       "title": "Ungesehen und seit deinem letzten Besuch",
-      "text": "Ein Punkt markiert jedes Video, das du noch nicht gesehen hast, Zähler stehen neben Neu und jeder Gruppe, und eine Linie trennt ab, was seit deinem letzten Besuch dazugekommen ist. Shorts bleiben auf Wunsch draußen."
+      "text": "Ein Punkt markiert jedes Video, das du noch nicht gesehen hast, und ein kleines NEU – keine drängelnden Zahlen – zeigt, wo seit deinem letzten Blick etwas dazukam. Einen ganzen Feed oder eine Gruppe markierst du mit einem Klick als gesehen, mit Rückgängig. Shorts bleiben auf Wunsch draußen."
     },
     {
       "icon": "layers",
       "title": "Gruppen",
-      "text": "Ordne Kanäle in Gruppen wie Werkstatt oder Musik – jede Gruppe hat ihren eigenen Feed und ihre eigene Ungesehen-Zahl. Zieh einen Kanal auf eine Gruppe oder wähl sie in seinem Menü."
+      "text": "Ordne Kanäle in Gruppen wie Werkstatt oder Musik – jede Gruppe hat ihren eigenen Feed und ein NEU, wenn etwas dazukommt. Zieh einen Kanal auf eine Gruppe oder wähl sie in seinem Menü."
     },
     {
       "icon": "clock",

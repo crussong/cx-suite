@@ -1,7 +1,7 @@
 {
   "id": "tube",
   "tagline": "Your channels, your feed, our player",
-  "intro": "CX Tube shows the new videos of the YouTube channels you add – newest first, in a feed that is yours alone: no account, no API key, no algorithm, no recommendations. It counts what you haven’t seen, marks what arrived since your last visit and plays everything on its own player screen with chapters, your own Up next list and a mini player. Videos play in YouTube’s official embedded player; everything around it is CX Tube’s own. Not affiliated with YouTube or Google.",
+  "intro": "CX Tube shows the new videos of the YouTube channels you add – newest first, in a feed that is yours alone: no account, no API key, no algorithm, no recommendations. It marks what you haven’t seen and what arrived since your last visit – calmly, without counters that nag and plays everything on its own player screen with chapters, your own Up next list and a mini player. Videos play in YouTube’s official embedded player; everything around it is CX Tube’s own. Not affiliated with YouTube or Google.",
   "screenshots": [
     {
       "file": "shot-1.webp",
@@ -15,7 +15,7 @@
     },
     {
       "file": "shot-3.webp",
-      "caption": "New: all your channels in one chronological feed, a line for what arrived since your last visit and unseen counts per group – hover a video for Watch later, Mark as seen or Open on YouTube",
+      "caption": "New: all your channels in one chronological feed, a line for what arrived since your last visit and a quiet NEW tag on groups with something new – hover a video for Watch later, Mark as seen or Open on YouTube",
       "mock": false
     },
     {
@@ -38,12 +38,12 @@
     {
       "icon": "eye",
       "title": "Unseen and since your last visit",
-      "text": "A dot marks every video you haven’t seen, counts sit next to New and every group, and a line separates what arrived since your last visit. Shorts stay out of the feed if you like."
+      "text": "A dot marks every video you haven’t seen, and a small NEW tag – no nagging numbers – shows where something arrived since you last looked. Mark a whole feed or group as seen in one click, with Undo. Shorts stay out if you like."
     },
     {
       "icon": "layers",
       "title": "Groups",
-      "text": "Sort channels into groups like Making or Music – each group gets its own feed and its own unseen count. Drag a channel onto a group or pick one from its menu."
+      "text": "Sort channels into groups like Making or Music – each group gets its own feed and a NEW tag when something arrives. Drag a channel onto a group or pick one from its menu."
     },
     {
       "icon": "clock",
