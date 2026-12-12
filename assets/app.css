@@ -53,3 +53,7 @@
   .rows td:first-child{white-space:normal;width:38%}
   .rows td{overflow-wrap:anywhere}
 }
+/* CX DNA: contour lines and red glow in the app hero */
+.apphero:before{inset:-420px -360px auto auto;width:1100px;height:1100px;background:radial-gradient(closest-side,rgba(255,82,44,.20),rgba(160,28,20,.10) 55%,transparent)}
+.apphero:after{content:"";position:absolute;top:-520px;right:-640px;width:1400px;height:1200px;background:url(rings.svg) center/contain no-repeat;opacity:.35;pointer-events:none;-webkit-mask:radial-gradient(closest-side,#000,transparent);mask:radial-gradient(closest-side,#000,transparent)}
+.apphero>*{position:relative;z-index:1}
