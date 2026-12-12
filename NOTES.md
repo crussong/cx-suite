@@ -1,8 +1,8 @@
-**New: CX Tube 1.0.0.** A calm YouTube player: the real YouTube in a CX window, without the home feed, Shorts, recommendations, end screens and autoplay, with comments behind a button. It opens on its own start page with search, subscriptions and Watch later, has a mini player that stays on top and works with media keys. Not affiliated with YouTube or Google. The CX Hub 1.21.0 knows the new app.
+**CX Tube 2.0.0: rebuilt from scratch as our own app.** Add the YouTube channels you follow and get your own calm, chronological feed – no account, no algorithm, no recommendations. Groups, unseen counts, Watch later, history with resume and search in your channels; videos play on CX Tube's own player screen with chapters and an up-next list from your own channels, plus a mini player. Videos play in YouTube's official embedded player. Not affiliated with YouTube or Google. The CX Hub 1.22.0 lists the new CX Tube.
 
 | App | Version | What's new |
 |---|---|---|
-| CX Hub | 1.21.0 | Knows CX Tube |
+| CX Hub | 1.22.0 | Lists the new CX Tube |
 | CX Video | 1.2.0 | – |
 | CX Clip | 1.1.0 | – |
 | CX Games | 1.1.0 | – |
@@ -21,7 +21,7 @@
 | CX Sound | 1.1.0 | – |
 | CX PDF | 1.1.0 | – |
 | CX Capture | 1.0.0 | – |
-| CX Tube | 1.0.0 | New: focused YouTube player |
+| CX Tube | 2.0.0 | Rebuilt: your own channel feed and player |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
