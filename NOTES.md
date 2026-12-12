@@ -1,4 +1,4 @@
-**CX Tube 2.1.0.** A new Home screen to start from – what's new since your last visit, Continue watching, Watch later, your groups and the last 7 days. Cinema mode (T) gives the video the full width, subtitles now start switched off and stay off after seeking, a Copy video link button sits next to Watch later, and feeds can refresh every 5 minutes. Click the CX Tube logo to go Home.
+**CX Tube 2.1.1.** Tidier player screen: Watch later, Copy video link and Mark as seen stay on the channel line – as compact icon buttons with tooltips where the labels don't fit, with labels in cinema mode.
 
 | App | Version | What's new |
 |---|---|---|
@@ -21,7 +21,7 @@
 | CX Sound | 1.1.0 | – |
 | CX PDF | 1.1.0 | – |
 | CX Capture | 1.0.0 | – |
-| CX Tube | 2.1.0 | Home screen, cinema mode, subtitles off by default, copy link |
+| CX Tube | 2.1.1 | Tidier player actions |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
