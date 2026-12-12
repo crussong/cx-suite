@@ -15,12 +15,12 @@
     },
     {
       "file": "shot-3.webp",
-      "caption": "New: all your channels in one chronological feed, a line for what arrived since your last visit and a quiet NEW tag on groups with something new – hover a video for Watch later, Mark as seen or Open on YouTube",
+      "caption": "New: all your channels in one feed, grouped by Today, Yesterday and This week, with a line for what arrived since your last visit – hover a video for Watch later, Mark as seen, Open on YouTube or Not interested",
       "mock": false
     },
     {
       "file": "shot-4.webp",
-      "caption": "Channels: add one by @handle or link, import your subscriptions, sort channels into groups, pause or remove them",
+      "caption": "A channel page with what YouTube shows about the channel: banner, subscribers, videos, join date, views, country, description and links – plus groups, pause, bell and filters",
       "mock": false
     },
     {

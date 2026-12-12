@@ -25,12 +25,12 @@
     },
     {
       "file": "shot-3.webp",
-      "caption": "Neu: alle deine Kanäle in einem chronologischen Feed, eine Linie für das, was seit deinem letzten Besuch dazukam, und ein ruhiges NEU bei Gruppen mit Neuem – über einem Video: Später ansehen, Als gesehen markieren oder Auf YouTube öffnen",
+      "caption": "Neu: alle deine Kanäle in einem Feed, gegliedert nach Heute, Gestern und Diese Woche, mit einer Linie für das, was seit deinem letzten Besuch dazukam – über einem Video: Später ansehen, Als gesehen markieren, Auf YouTube öffnen oder Nicht interessiert",
       "mock": false
     },
     {
       "file": "shot-4.webp",
-      "caption": "Kanäle: per @Name oder Link hinzufügen, Abos importieren, Kanäle in Gruppen sortieren, pausieren oder entfernen",
+      "caption": "Eine Kanalseite mit dem, was YouTube über den Kanal zeigt: Banner, Abonnenten, Videos, Beitrittsdatum, Aufrufe, Land, Beschreibung und Links – dazu Gruppen, Pausieren, Glocke und Filter",
       "mock": false
     },
     {
