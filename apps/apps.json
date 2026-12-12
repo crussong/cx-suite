@@ -296,6 +296,22 @@
     "page": true
   },
   {
+    "id": "live",
+    "name": "CX Live",
+    "tag": "Live channels",
+    "ver": "1.0.0",
+    "file": "CX-Live-Windows.zip",
+    "size": "35 MB",
+    "text": "See at a glance which of your Twitch channels are live, and watch streams, past broadcasts and clips in the calm CX player – with the chat right beside it.",
+    "chips": [
+      "Who is live",
+      "Chat beside",
+      "VODs & clips",
+      "Bells"
+    ],
+    "page": true
+  },
+  {
     "id": "player",
     "name": "CX Player",
     "tag": "Music",

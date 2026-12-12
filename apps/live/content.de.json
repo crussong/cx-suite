@@ -1,0 +1,164 @@
+{
+  "id": "live",
+  "card": {
+    "tag": "Live-Kanäle",
+    "text": "Sieh auf einen Blick, wer von deinen Twitch-Kanälen gerade live ist, und schau Streams, VODs und Clips im ruhigen CX-Player – mit dem Chat gleich daneben.",
+    "chips": [
+      "Wer ist live",
+      "Chat daneben",
+      "VODs & Clips",
+      "Glocke"
+    ]
+  },
+  "tagline": "Deine Kanäle, live – im ruhigen CX-Player",
+  "intro": "CX Live zeigt, welche der Twitch-Kanäle, denen du folgst, gerade live sind – mit Titel, Kategorie, Zuschauern und wie lange sie schon senden – und spielt jeden Stream, jedes VOD und jeden Clip auf einem eigenen Player-Bildschirm, mit dem Chat gleich daneben. Einmal mit einem Code auf twitch.tv anmelden, und deine gefolgten Kanäle kommen von selbst; Gruppen, Glocken und Kanäle, denen du nicht folgst, legst du obendrauf. Neue VODs landen in einem ruhigen Feed unter Heute, Gestern und Diese Woche und laufen dort weiter, wo du aufgehört hast. Streams laufen im offiziellen eingebetteten Player von Twitch; alles drumherum ist CX Live. Nicht mit Twitch verbunden.",
+  "screenshots": [
+    {
+      "file": "shot-1.webp",
+      "caption": "Start: wer gerade live ist, Weiterschauen und deine Woche – die gefolgten Kanäle kommen aus deinem Twitch-Konto (erfundene Kanäle)",
+      "mock": false
+    },
+    {
+      "file": "shot-2.webp",
+      "caption": "Der CX-Player: der offizielle Player von Twitch mit der Steuerung von CX Live darunter und dem Chat daneben, im CX-Stil",
+      "mock": false
+    },
+    {
+      "file": "shot-3.webp",
+      "caption": "Live: alle, die gerade senden, sortiert nach Zuschauern, Start oder Name, mit Gruppen und Kategorie-Chips",
+      "mock": false
+    },
+    {
+      "file": "shot-4.webp",
+      "caption": "Eine Kanalseite: Offline-Banner, Follower, der Stream-Plan, VODs und Clips",
+      "mock": false
+    },
+    {
+      "file": "shot-5.webp",
+      "caption": "Videos: neue VODs all deiner Kanäle unter Heute, Gestern und Diese Woche, mit Längenfilter",
+      "mock": false
+    }
+  ],
+  "features": [
+    {
+      "icon": "zap",
+      "title": "Wer ist live – auf einen Blick",
+      "text": "Start und Live zeigen jeden gefolgten Kanal, der gerade sendet – Titel, Kategorie, Zuschauer und Laufzeit, mit frischem Vorschaubild. CX Live schaut alle 2 Minuten nach (1 bis 10, wie du willst) und mit F5, und hält sich an die Grenzen von Twitch."
+    },
+    {
+      "icon": "shield",
+      "title": "Anmelden mit einem Code",
+      "text": "Kein Passwort in der App: CX Live zeigt einen kurzen Code, du bestätigst ihn auf twitch.tv, fertig. Die App liest nur, wem du folgst; die Anmeldung liegt verschlüsselt auf diesem PC, und Abmelden löscht sie und sagt Twitch Bescheid."
+    },
+    {
+      "icon": "play",
+      "title": "Unser eigener Player",
+      "text": "Der offizielle eingebettete Player von Twitch mit der Steuerung von CX Live darunter: Qualität, Lautstärke, ±10 s in VODs, Kino-Modus, Vollbild, Sleep-Timer. Werbung, die Twitch abspielt, wird nie blockiert, übersprungen oder verdeckt."
+    },
+    {
+      "icon": "text",
+      "title": "Chat neben dem Stream",
+      "text": "Der Live-Chat im CX-Stil direkt neben dem Player – Emotes, Abzeichen, lesbare Namensfarben, ein ruhiger Hinweis auf neue Nachrichten, wenn du hochscrollst. Nur zum Mitlesen: ein Klick öffnet den Chat auf twitch.tv zum Schreiben."
+    },
+    {
+      "icon": "film",
+      "title": "VODs und Clips",
+      "text": "Neue VODs all deiner Kanäle in einem Feed unter Heute, Gestern und Diese Woche, mit Längenfilter; Clips der letzten 7 Tage nach Aufrufen sortiert. VODs laufen dort weiter, wo du aufgehört hast."
+    },
+    {
+      "icon": "layers",
+      "title": "Gruppen, Glocken, eigene Kanäle",
+      "text": "Deine gefolgten Kanäle gleichen sich von selbst ab; sortier sie in Gruppen, blende einen Kanal aus oder füge Kanäle hinzu, denen du nicht folgst. Mit der Glocke sagt dir CX Live, wenn ein Kanal live geht – ein Klick öffnet den Stream."
+    },
+    {
+      "icon": "monitor",
+      "title": "Dock und Mini-Player",
+      "text": "Verlass den Player, und der Stream läuft in einem kleinen Dock weiter; Strg+M macht daraus einen Mini-Player, der über deiner Arbeit bleibt. Minimiert im Tray hörst du weiter, und CX Live schaut weiter nach."
+    },
+    {
+      "icon": "search",
+      "title": "Suche, Links und Tasten",
+      "text": "Durchsuch deine Kanäle und Videos oder füg einen twitch.tv-Link ein, um Kanal, VOD oder Clip zu öffnen. Strg+K springt zu jeder Ansicht und jedem Kanal; jede Aktion hat eine Taste, und unsere eigenen Menüs öffnen sich per Rechtsklick – auch im Player."
+    }
+  ],
+  "shortcuts": [
+    [
+      "/ oder Strg+L",
+      "Suchen oder twitch.tv-Link einfügen"
+    ],
+    [
+      "Strg+K",
+      "Befehlspalette"
+    ],
+    [
+      "F5",
+      "Nachschauen, wer live ist, neue Videos"
+    ],
+    [
+      "H, 1 – 5",
+      "Start; Live, Videos, Clips, Später, Kanäle"
+    ],
+    [
+      "Pfeiltasten, Enter",
+      "Zwischen Karten wechseln, abspielen"
+    ],
+    [
+      "Leertaste oder K",
+      "Abspielen / Pause"
+    ],
+    [
+      "J / L",
+      "−10 s / +10 s (VODs)"
+    ],
+    [
+      "Hoch / Runter, M",
+      "Lautstärke, Ton aus"
+    ],
+    [
+      "C, T, F",
+      "Chat, Kino-Modus, Vollbild"
+    ],
+    [
+      "Strg+M",
+      "Mini-Player an / aus"
+    ],
+    [
+      "Esc",
+      "Zurück, Vollbild oder Mini-Player verlassen"
+    ]
+  ],
+  "details": [
+    [
+      "Anmeldung",
+      "Die Geräte-Code-Anmeldung von Twitch (ein Code, den du auf twitch.tv bestätigst); nur die Erlaubnis, deine gefolgten Kanäle zu lesen. Die Anmeldung liegt verschlüsselt (Windows DPAPI) und lässt sich mit Abmelden entfernen"
+    ],
+    [
+      "Live-Status",
+      "Beim Start, alle 2 Minuten (1 – 10 einstellbar) und mit F5; VODs, Clips und Stream-Pläne alle 30 Minuten und beim Öffnen eines Kanals"
+    ],
+    [
+      "Wiedergabe",
+      "Der offizielle eingebettete Player von Twitch (player.twitch.tv); Werbung, die Twitch abspielt, wird nie blockiert, übersprungen oder verdeckt. Altersabfragen und VODs nur für Abonnenten bleiben bei Twitch – die öffnen sich auf twitch.tv"
+    ],
+    [
+      "Chat",
+      "Nur lesen, ohne dein Konto (anonym); geschrieben wird auf twitch.tv"
+    ],
+    [
+      "Voraussetzungen",
+      "Windows 10 oder 11 (64 Bit) mit WebView2-Runtime, ein Twitch-Konto; Deutsch oder Englisch"
+    ],
+    [
+      "Download",
+      "Etwa 35 MB (ZIP), eine einzelne EXE, keine Installation"
+    ],
+    [
+      "Daten",
+      "Bibliothek (Kanäle, Gruppen, Glocken, Später, Verlauf, Positionen) in %LOCALAPPDATA%\\CX\\CX Live\\library.json, die verschlüsselte Anmeldung in auth.bin daneben, Cookies und Cache des Players in %LOCALAPPDATA%\\CX\\CX Live\\WebView2, Einstellungen unter HKEY_CURRENT_USER\\Software\\CX\\CX Live. Spricht nur mit Twitch – keine eigenen Server, keine Statistik"
+    ],
+    [
+      "Hinweis",
+      "Nicht mit Twitch verbunden. Twitch ist eine Marke von Twitch Interactive, Inc."
+    ]
+  ]
+}
