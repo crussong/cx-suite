@@ -1,4 +1,4 @@
-**CX Live 1.0.1** – the stream keeps playing when you minimize the window; without chat the player fits the window so its bar stays in view; the player screen no longer scrolls by a few pixels.
+**CX Live 1.0.2** – the stream keeps playing when you go to another view (corner player) or switch to the mini player; both are a little larger now.
 
 | App | Version | What's new |
 |---|---|---|
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.0.1 | Keeps playing when minimized; player fits the window without chat; no stray scrolling |
+| CX Live | 1.0.2 | Keeps playing when you move around the app; larger corner and mini player |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
