@@ -43,7 +43,7 @@
     {
       "icon": "list",
       "title": "Dein eigener Feed",
-      "text": "„Neu“ zeigt die neuesten Videos all deiner Kanäle, das Neueste zuerst. Nichts wird gewichtet, vorgeschlagen oder untergemischt – ohne Konto, ohne API-Schlüssel, ohne Algorithmus. Raster oder Liste, Ungesehen oder Alle und ein Schnellfilter je Kanal."
+      "text": "„Neu“ zeigt die neuesten Videos all deiner Kanäle, das Neueste zuerst. Nichts wird gewichtet, vorgeschlagen oder untergemischt – ohne Konto, ohne API-Schlüssel, ohne Algorithmus. Jede Karte zeigt die Länge; filtere nach Kanal oder Länge (unter 10, 10–30, über 30 Minuten)."
     },
     {
       "icon": "eye",
@@ -53,12 +53,12 @@
     {
       "icon": "layers",
       "title": "Gruppen und ausgeblendete Wörter",
-      "text": "Ordne Kanäle in Gruppen wie Werkstatt oder Musik – jede hat ihren eigenen Feed und ein NEU. Wörter, die du nie sehen willst, blenden passende Videos aus, überall oder für einen Kanal; eine ruhige Zeile zeigt sie kurz wieder."
+      "text": "Ordne Kanäle in Gruppen wie Werkstatt oder Musik – jede hat ihren eigenen Feed und ein NEU, Neueste oder Älteste zuerst. Wörter, die du nie sehen willst, blenden passende Videos aus, überall oder für einen Kanal, und seit Monaten stille Kanäle werden zum Aufräumen markiert."
     },
     {
       "icon": "clock",
       "title": "Später, Playlists, Verlauf",
-      "text": "Merk dir Videos mit L für später, zieh sie in deine Reihenfolge und spiel sie der Reihe nach ab – Gesehenes verschwindet von selbst. Leg eigene Playlists an, und der Verlauf setzt jedes Video dort fort, wo du aufgehört hast."
+      "text": "Merk dir Videos mit L für später, zieh sie in deine Reihenfolge und spiel sie der Reihe nach ab – Gesehenes verschwindet von selbst. Leg eigene Playlists an; der Start bietet das letzte Video zum Weiterschauen an, und der Verlauf setzt jedes Video dort fort, wo du aufgehört hast."
     },
     {
       "icon": "star",
@@ -73,12 +73,17 @@
     {
       "icon": "play",
       "title": "Unser eigener Player",
-      "text": "Der offizielle eingebettete Player von YouTube mit der Steuerung von CX Tube darunter: ±10 s, Zeitleiste mit Kapiteln, Lesezeichen und Vorschaubildern, Tempo, Untertitel, Kino-Modus und Vollbild. Rechtsklick auf die Leiste für Stopp, Wiederholen, Tempo und mehr. Werbung läuft unangetastet."
+      "text": "Der offizielle eingebettete Player von YouTube mit der Steuerung von CX Tube darunter: ±10 s, Zeitleiste mit Kapiteln, Lesezeichen und Vorschaubildern, Tempo, Untertitel in deiner Größe und Sprache, Kino-Modus und Vollbild. Rechtsklick für Stopp, Wiederholen, Tempo und mehr. Werbung läuft unangetastet."
     },
     {
       "icon": "film",
       "title": "Kapitel und Als Nächstes",
-      "text": "Kapitel kommen aus den Zeitmarken der Beschreibung und springen mit einem Klick, genau wie Zeitmarken im Text. „Als Nächstes“ ist der Rest deiner eigenen Liste, danach „Später ansehen“ – nie Empfehlungen. Autoplay ist aus, bis du es einschaltest."
+      "text": "Kapitel kommen aus den Zeitmarken der Beschreibung und springen mit einem Klick. Überspring Kapitel pro Kanal nach Namen – Intro, Sponsor, Abspann – mit einem Klick zurück. „Als Nächstes“ ist deine eigene Liste, nie Empfehlungen; mit Autoplay zählt eine ruhige Zeile unter dem Video 5 Sekunden herunter."
+    },
+    {
+      "icon": "keyboard",
+      "title": "Schnell bedient",
+      "text": "Strg+K öffnet eine Befehlspalette: ein paar Buchstaben tippen und zu jedem Kanal, jeder Gruppe, Playlist, jedem Video, jeder Einstellung oder Aktion springen. Wähl mehrere Videos mit Strg oder Umschalt und schick sie nach Später oder in eine Playlist oder markier sie als gesehen – alle auf einmal, mit Rückgängig."
     },
     {
       "icon": "monitor",
@@ -107,6 +112,10 @@
       "Deine Kanäle durchsuchen oder YouTube-Link einfügen"
     ],
     [
+      "Strg+K",
+      "Befehlspalette"
+    ],
+    [
       "F5",
       "Feeds aktualisieren"
     ],
@@ -125,6 +134,10 @@
     [
       "Umschalt+A",
       "Alle als gesehen markieren"
+    ],
+    [
+      "Strg+Klick, Umschalt+Klick, Strg+A",
+      "Mehrere Videos auswählen"
     ],
     [
       "Alt+Hoch / Alt+Runter",
