@@ -86,9 +86,9 @@
       "text": "Durchsuch deine Kanäle und Videos oder füg einen twitch.tv-Link ein, um Kanal, VOD oder Clip zu öffnen. Strg+K springt zu jeder Ansicht und jedem Kanal; jede Aktion hat eine Taste, und unsere eigenen Menüs öffnen sich per Rechtsklick – auch im Player."
     },
     {
-      "icon": "clock",
-      "title": "Wochenplan und ähnliche Kanäle",
-      "text": "Der Wochenplan zeigt die geplanten Streams deiner Kanäle für die nächsten 7 Tage, Tag für Tag. Unter dem Player schlägt CX Live vor, mit wem der Kanal gerade streamt – per @ im Titel erwähnt – und wer sonst in derselben Kategorie und Sprache live ist."
+      "icon": "sparkles",
+      "title": "Für dich, Entdecken, Wochenplan",
+      "text": "CX Live sucht selbst Kanäle aus – danach, wen deine Kanäle per @ erwähnen, wer sie raidet und wen sie in Videotiteln nennen, dazu die Kategorien, die du am meisten schaust – jeweils mit Grund. Unter dem Player: ähnliche Kanäle; der Wochenplan zeigt die nächsten 7 Tage."
     }
   ],
   "shortcuts": [
