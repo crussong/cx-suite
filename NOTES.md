@@ -1,4 +1,4 @@
-**CX Live 1.3.4** – Hovering a channel under On Air in the sidebar shows a card to the right with the stream preview, title and category. It never covers the video; where it would, the plain Windows tooltip appears instead.
+**CX Live 1.4.0** – New setting "Skip ads" (Settings > Player, on by default): while Twitch shows an ad, the open-source vaft script (TwitchAdSolutions, MIT) plays an ad-free copy of the stream inside Twitch's player; if it fails, the ad plays as usual. The ad detection at the start is tighter (0.5 s).
 
 | App | Version | What's new |
 |---|---|---|
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.3.4 | On Air hover card (preview, title, category) |
+| CX Live | 1.4.0 | Skip ads (optional) |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
