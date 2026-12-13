@@ -1,4 +1,4 @@
-**CX Live 1.3.3** – A pause right at the start (usually an ad) is no longer answered with repeated play requests. If the ad stands still for 12 s, the player is reloaded once with Twitch's own controls in the video so its own Play can be used; a note below the video says so. The player log now includes Twitch's own player state.
+**CX Live 1.3.4** – Hovering a channel under On Air in the sidebar shows a card to the right with the stream preview, title and category. It never covers the video; where it would, the plain Windows tooltip appears instead.
 
 | App | Version | What's new |
 |---|---|---|
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.3.3 | Ads at the start: no play spam, Twitch controls as fallback |
+| CX Live | 1.3.4 | On Air hover card (preview, title, category) |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
