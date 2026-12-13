@@ -1,4 +1,4 @@
-**CX Live 1.2.8** – when Twitch pauses the player after a size change (corner, mini player, back), CX Live now asks again every 0.2 s instead of once a second, so the stream runs on the moment Twitch allows it; the 1-pixel re-measure that caused extra pauses is gone. Same for multi-view tiles.
+**CX Live 1.2.9** – similar channels below the player (who the streamer is with via @mentions in the title, then others live in the same category and language), a Schedule view with the planned streams of your channels for the next 7 days, and a notice when a live channel switches game (off, channels with a bell, or all).
 
 | App | Version | What's new |
 |---|---|---|
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.2.8 | Shorter stops when the player changes size |
+| CX Live | 1.2.9 | Similar channels, weekly schedule, game-change notices |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
