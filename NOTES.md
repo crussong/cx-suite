@@ -1,4 +1,4 @@
-**CX Live 1.5.0** – Right-click menus are now drawn in CX style as a small Windows window of their own, with icons, so they also work over the video. Below On Air, the sidebar lists your offline channels by name.
+**CX Live 1.6.0** – Write in the chat: type below the chat and press Enter – replies, Tab completion for names and emotes, your last messages with the arrow keys, and Twitch’s reason when a message is not posted. The ad script now updates itself from GitHub (at most every 6 hours), so ad skipping keeps working when Twitch changes its ads. Signed in with an older version? The chat asks once for the new permission.
 
 | App | Version | What's new |
 |---|---|---|
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.5.0 | CX-style menu over the video, offline list |
+| CX Live | 1.6.0 | Write in the chat, ad script updates itself |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
