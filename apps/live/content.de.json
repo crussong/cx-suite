@@ -15,12 +15,12 @@
   "screenshots": [
     {
       "file": "shot-1.webp",
-      "caption": "Start: wer gerade live ist, Weiterschauen und deine Woche – die gefolgten Kanäle kommen aus deinem Twitch-Konto (erfundene Kanäle)",
+      "caption": "Start: wer gerade live ist, Weiterschauen und deine Woche – fahr unter „Gerade live“ über einen Kanal, und seine Vorschau-Karte erscheint (erfundene Kanäle)",
       "mock": false
     },
     {
       "file": "shot-2.webp",
-      "caption": "Der CX-Player: der offizielle Player von Twitch mit der Steuerung von CX Live darunter und dem Chat daneben, im CX-Stil",
+      "caption": "Der CX-Player: der offizielle Player von Twitch mit der Steuerung von CX Live darunter, ähnlichen Kanälen darunter und dem Chat daneben, im CX-Stil",
       "mock": false
     },
     {
@@ -30,7 +30,7 @@
     },
     {
       "file": "shot-4.webp",
-      "caption": "Eine Kanalseite: Offline-Banner, Follower, der Stream-Plan, VODs und Clips",
+      "caption": "Eine Kanalseite: was gerade live ist, Follower-Zahlen, der Stream-Plan, VODs und Clips",
       "mock": false
     },
     {

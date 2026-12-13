@@ -5,12 +5,12 @@
   "screenshots": [
     {
       "file": "shot-1.webp",
-      "caption": "Home: who is live right now, Continue watching and your week – the follows come from your Twitch account (invented channels)",
+      "caption": "Home: who is live right now, Continue watching and your week – hover a channel under On Air for its preview card (invented channels)",
       "mock": false
     },
     {
       "file": "shot-2.webp",
-      "caption": "The CX player screen: Twitch’s official player with CX Live’s controls below it and the chat beside it, in the CX style",
+      "caption": "The CX player screen: Twitch’s official player with CX Live’s controls below it, similar channels under it and the chat beside it, in the CX style",
       "mock": false
     },
     {
@@ -20,7 +20,7 @@
     },
     {
       "file": "shot-4.webp",
-      "caption": "A channel page: offline banner, followers, the stream schedule, past broadcasts and clips",
+      "caption": "A channel page: what is live now, follower stats, the stream schedule, past broadcasts and clips",
       "mock": false
     },
     {
