@@ -63,7 +63,7 @@
     {
       "icon": "layers",
       "title": "Groups, bells, your own channels",
-      "text": "Your follows sync by themselves; sort them into groups, hide a channel, or add channels you don’t follow. Switch on the bell and CX Live tells you when a channel goes live – a click opens the stream."
+      "text": "Your follows sync by themselves; sort them into groups, hide a channel, or add channels you don’t follow. Switch on the bell and CX Live tells you when a channel goes live or switches game – a click opens the stream."
     },
     {
       "icon": "monitor",
@@ -74,6 +74,11 @@
       "icon": "search",
       "title": "Search, links and quick keys",
       "text": "Search your channels and videos, or paste a twitch.tv link to open a channel, broadcast or clip. Ctrl+K jumps to any view or channel; every action has a key, and our own menus open with a right-click – also inside the player."
+    },
+    {
+      "icon": "clock",
+      "title": "Schedule and similar channels",
+      "text": "The Schedule shows the planned streams of your channels for the next 7 days, day by day. Below the player, CX Live suggests who the streamer is with – channels @mentioned in the title – and others live in the same category and language."
     }
   ],
   "shortcuts": [

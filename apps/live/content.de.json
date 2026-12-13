@@ -73,7 +73,7 @@
     {
       "icon": "layers",
       "title": "Gruppen, Glocken, eigene Kanäle",
-      "text": "Deine gefolgten Kanäle gleichen sich von selbst ab; sortier sie in Gruppen, blende einen Kanal aus oder füge Kanäle hinzu, denen du nicht folgst. Mit der Glocke sagt dir CX Live, wenn ein Kanal live geht – ein Klick öffnet den Stream."
+      "text": "Deine gefolgten Kanäle gleichen sich von selbst ab; sortier sie in Gruppen, blende einen Kanal aus oder füge Kanäle hinzu, denen du nicht folgst. Mit der Glocke sagt dir CX Live, wenn ein Kanal live geht oder das Spiel wechselt – ein Klick öffnet den Stream."
     },
     {
       "icon": "monitor",
@@ -84,6 +84,11 @@
       "icon": "search",
       "title": "Suche, Links und Tasten",
       "text": "Durchsuch deine Kanäle und Videos oder füg einen twitch.tv-Link ein, um Kanal, VOD oder Clip zu öffnen. Strg+K springt zu jeder Ansicht und jedem Kanal; jede Aktion hat eine Taste, und unsere eigenen Menüs öffnen sich per Rechtsklick – auch im Player."
+    },
+    {
+      "icon": "clock",
+      "title": "Wochenplan und ähnliche Kanäle",
+      "text": "Der Wochenplan zeigt die geplanten Streams deiner Kanäle für die nächsten 7 Tage, Tag für Tag. Unter dem Player schlägt CX Live vor, mit wem der Kanal gerade streamt – per @ im Titel erwähnt – und wer sonst in derselben Kategorie und Sprache live ist."
     }
   ],
   "shortcuts": [
