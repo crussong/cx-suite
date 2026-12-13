@@ -1,4 +1,4 @@
-**CX Live 1.2.2** – the stream in the corner keeps playing more reliably: CX Live plays on as long as it sits there and you did not pause it, also when Twitch refuses the first try. New: Settings > Advanced > Player log (copy it when something still stops).
+**CX Live 1.2.3** – streams no longer stop when you right-click, press Ctrl+K or switch views. Twitch pauses an embedded player as soon as anything covers it (even a menu shadow) or less than half is visible; menus and Ctrl+K now open beside the video, with a Windows menu where there is no room, and CX Live plays on after any pause Twitch makes itself - in the player, the corner and multi-view. Multi-view streams always fit fully in the window.
 
 | App | Version | What's new |
 |---|---|---|
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.2.2 | Corner stream keeps playing; player log |
+| CX Live | 1.2.3 | Streams no longer stop on menus or views |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
