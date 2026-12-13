@@ -1,4 +1,4 @@
-**CX Live 1.2.1** – the stream no longer pauses when you leave the player and it moves to the corner: CX Live keeps it playing unless you paused it yourself.
+**CX Live 1.2.2** – the stream in the corner keeps playing more reliably: CX Live plays on as long as it sits there and you did not pause it, also when Twitch refuses the first try. New: Settings > Advanced > Player log (copy it when something still stops).
 
 | App | Version | What's new |
 |---|---|---|
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.2.1 | Stream keeps playing when it moves to the corner |
+| CX Live | 1.2.2 | Corner stream keeps playing; player log |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
