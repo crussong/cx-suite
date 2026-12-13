@@ -1,4 +1,4 @@
-**CX Live 1.4.1** – Skip ads: during an ad break a note below the video says the picture may stand still while ads are cut out; CX Live no longer retries or reloads the player meanwhile, and the ad script's own log lines appear in the player log.
+**CX Live 1.4.2** – The On Air hover card now also works while you watch: beside the video it comes as a small Windows window of its own, which Twitch does not see. Channels outside your library (picks, similar channels, search) show their real profile pictures instead of a letter.
 
 | App | Version | What's new |
 |---|---|---|
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.4.1 | Calmer ad breaks with Skip ads |
+| CX Live | 1.4.2 | Hover card in the player, real profile pictures |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
