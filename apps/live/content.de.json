@@ -37,6 +37,11 @@
       "file": "shot-5.webp",
       "caption": "Videos: neue VODs all deiner Kanäle unter Heute, Gestern und Diese Woche, mit Längenfilter",
       "mock": false
+    },
+    {
+      "file": "shot-6.webp",
+      "caption": "Mehrfachansicht: vier Live-Streams nebeneinander, jeder mit eigener Kopfzeile über dem Video – der Ton kommt aus dem, den du anklickst (erfundene Kanäle)",
+      "mock": false
     }
   ],
   "features": [
@@ -58,7 +63,7 @@
     {
       "icon": "text",
       "title": "Chat neben dem Stream",
-      "text": "Der Live-Chat im CX-Stil direkt neben dem Player – Emotes, Abzeichen, lesbare Namensfarben, ein ruhiger Hinweis auf neue Nachrichten, wenn du hochscrollst. Nur zum Mitlesen: ein Klick öffnet den Chat auf twitch.tv zum Schreiben."
+      "text": "Der Live-Chat im CX-Stil direkt neben dem Player – Emotes von Twitch, BTTV, 7TV und FFZ, die letzten Nachrichten beim Reinkommen, Schriftgröße und Seite nach Wahl, ein ruhiger Hinweis auf neue Nachrichten. Nur zum Mitlesen: ein Klick öffnet den Chat auf twitch.tv zum Schreiben."
     },
     {
       "icon": "film",
@@ -72,8 +77,8 @@
     },
     {
       "icon": "monitor",
-      "title": "Dock und Mini-Player",
-      "text": "Verlass den Player, und der Stream läuft in einem kleinen Dock weiter; Strg+M macht daraus einen Mini-Player, der über deiner Arbeit bleibt. Minimiert im Tray hörst du weiter, und CX Live schaut weiter nach."
+      "title": "Mehrfachansicht, Dock, Mini-Player",
+      "text": "Bis zu 4 Live-Streams nebeneinander, Ton aus dem, den du wählst, einer davon groß. Verlass den Player, und der Stream läuft im kleinen Dock weiter; Strg+M macht daraus einen Mini-Player über deiner Arbeit. Endet ein Stream, bietet eine ruhige Karte die Aufzeichnung an."
     },
     {
       "icon": "search",
@@ -154,7 +159,7 @@
     ],
     [
       "Daten",
-      "Bibliothek (Kanäle, Gruppen, Glocken, Später, Verlauf, Positionen) in %LOCALAPPDATA%\\CX\\CX Live\\library.json, die verschlüsselte Anmeldung in auth.bin daneben, Cookies und Cache des Players in %LOCALAPPDATA%\\CX\\CX Live\\WebView2, Einstellungen unter HKEY_CURRENT_USER\\Software\\CX\\CX Live. Spricht mit Twitch (dazu, abschaltbar, recent-messages.robotty.de für die letzten Chat-Nachrichten) – keine eigenen Server, keine Statistik"
+      "Bibliothek (Kanäle, Gruppen, Glocken, Später, Verlauf, Positionen) in %LOCALAPPDATA%\\CX\\CX Live\\library.json, die verschlüsselte Anmeldung in auth.bin daneben, Cookies und Cache des Players in %LOCALAPPDATA%\\CX\\CX Live\\WebView2, Einstellungen unter HKEY_CURRENT_USER\\Software\\CX\\CX Live. Spricht mit Twitch (dazu, abschaltbar, recent-messages.robotty.de für die letzten Chat-Nachrichten und BTTV, 7TV und FFZ für zusätzliche Emotes) – keine eigenen Server, keine Statistik"
     ],
     [
       "Hinweis",

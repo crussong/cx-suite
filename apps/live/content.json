@@ -27,6 +27,11 @@
       "file": "shot-5.webp",
       "caption": "Videos: new past broadcasts of all your channels under Today, Yesterday and This week, with a length filter",
       "mock": false
+    },
+    {
+      "file": "shot-6.webp",
+      "caption": "Multi-view: four live streams side by side, each with its own header above the video – the sound comes from the one you click (invented channels)",
+      "mock": false
     }
   ],
   "features": [
@@ -48,7 +53,7 @@
     {
       "icon": "text",
       "title": "Chat beside the stream",
-      "text": "The live chat in the CX style right next to the player – emotes, badges, readable name colours, a quiet New messages chip when you scroll up. Reading only: one click opens the chat on twitch.tv to write."
+      "text": "The live chat in the CX style right next to the player – Twitch, BTTV, 7TV and FFZ emotes, the last messages when you arrive, text size and side your choice, a quiet New messages chip when you scroll up. Reading only: one click opens the chat on twitch.tv to write."
     },
     {
       "icon": "film",
@@ -62,8 +67,8 @@
     },
     {
       "icon": "monitor",
-      "title": "Dock and mini player",
-      "text": "Leave the player and the stream keeps going in a small dock; Ctrl+M turns it into a mini player that stays on top of your work. Minimize CX Live to the tray and it keeps listening and checking."
+      "title": "Multi-view, dock and mini player",
+      "text": "Up to 4 live streams side by side, sound from the one you pick, one of them big. Leave the player and the stream keeps going in a small dock; Ctrl+M turns it into a mini player on top of your work. When a stream ends, a calm card offers the recording."
     },
     {
       "icon": "search",
@@ -144,7 +149,7 @@
     ],
     [
       "Data",
-      "Library (channels, groups, bells, Watch later, history, positions) in %LOCALAPPDATA%\\CX\\CX Live\\library.json, the encrypted sign-in in auth.bin next to it, player cookies and cache in %LOCALAPPDATA%\\CX\\CX Live\\WebView2, settings in HKEY_CURRENT_USER\\Software\\CX\\CX Live. Talks to Twitch (plus, switchable, recent-messages.robotty.de for the last chat messages) – no servers of its own, no statistics"
+      "Library (channels, groups, bells, Watch later, history, positions) in %LOCALAPPDATA%\\CX\\CX Live\\library.json, the encrypted sign-in in auth.bin next to it, player cookies and cache in %LOCALAPPDATA%\\CX\\CX Live\\WebView2, settings in HKEY_CURRENT_USER\\Software\\CX\\CX Live. Talks to Twitch (plus, switchable, recent-messages.robotty.de for the last chat messages and BTTV, 7TV and FFZ for extra emotes) – no servers of its own, no statistics"
     ],
     [
       "Note",
