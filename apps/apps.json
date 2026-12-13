@@ -299,7 +299,7 @@
     "id": "live",
     "name": "CX Live",
     "tag": "Live channels",
-    "ver": "1.2.5",
+    "ver": "1.2.6",
     "file": "CX-Live-Windows.zip",
     "size": "30 MB",
     "text": "See at a glance which of your Twitch channels are live, and watch streams, past broadcasts and clips in the calm CX player – with the chat right beside it.",
