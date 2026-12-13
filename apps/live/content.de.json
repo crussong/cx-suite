@@ -164,7 +164,7 @@
     ],
     [
       "Daten",
-      "Bibliothek (Kanäle, Gruppen, Glocken, Später, Verlauf, Positionen) in %LOCALAPPDATA%\\CX\\CX Live\\library.json, die verschlüsselte Anmeldung in auth.bin daneben, Cookies und Cache des Players in %LOCALAPPDATA%\\CX\\CX Live\\WebView2, Einstellungen unter HKEY_CURRENT_USER\\Software\\CX\\CX Live. Spricht mit Twitch (dazu, abschaltbar, recent-messages.robotty.de für die letzten Chat-Nachrichten und BTTV, 7TV und FFZ für zusätzliche Emotes) – keine eigenen Server, keine Statistik"
+      "Bibliothek (Kanäle, Gruppen, Glocken, Später, Verlauf, Positionen) in %LOCALAPPDATA%\\CX\\CX Live\\library.json, die verschlüsselte Anmeldung in auth.bin daneben, Cookies und Cache des Players in %LOCALAPPDATA%\\CX\\CX Live\\WebView2, Einstellungen unter HKEY_CURRENT_USER\\Software\\CX\\CX Live. Spricht mit Twitch (dazu, abschaltbar, recent-messages.robotty.de für die letzten Chat-Nachrichten und BTTV, 7TV und FFZ für zusätzliche Emotes, twitchtracker.com für 30-Tage-Zahlen der Kanäle) – keine eigenen Server, keine Statistik"
     ],
     [
       "Hinweis",
