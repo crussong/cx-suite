@@ -1,4 +1,4 @@
-**CX Live 1.2.0** – multi-view: up to 4 live streams side by side, sound from the one you pick, one big; a calm card when a stream ends (recording + who else is live, nothing autoplays); chat text size, chat left or right; BTTV, 7TV and FFZ emotes in the chat (can be switched off in Settings).
+**CX Live 1.2.1** – the stream no longer pauses when you leave the player and it moves to the corner: CX Live keeps it playing unless you paused it yourself.
 
 | App | Version | What's new |
 |---|---|---|
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.2.0 | Multi-view, stream-ended card, chat text size/side, BTTV/7TV/FFZ emotes |
+| CX Live | 1.2.1 | Stream keeps playing when it moves to the corner |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
