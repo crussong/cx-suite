@@ -1,4 +1,4 @@
-**CX Live 1.0.2** – the stream keeps playing when you go to another view (corner player) or switch to the mini player; both are a little larger now.
+**CX Live 1.1.0** – when you open a stream, the last chat messages are already there (dimmed, above "Live from here"; from recent-messages.robotty.de, can be switched off in Settings).
 
 | App | Version | What's new |
 |---|---|---|
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.0.2 | Keeps playing when you move around the app; larger corner and mini player |
+| CX Live | 1.1.0 | Recent chat messages when you open a stream |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
