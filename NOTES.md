@@ -1,4 +1,4 @@
-**CX Live 1.2.6** – the player log now shows the browser's own visibility verdict for the player (the test Twitch relies on) and reads Twitch's reason for a pause more reliably - to find why Twitch still pauses on some PCs when the player changes size.
+**CX Live 1.2.7** – 2 px of black clearance around the video (player, corner, mini player, multi-view): at 125 % or 150 % Windows scaling a neighbouring bar could round one screen pixel into the player, which makes the browser call it not visible - and Twitch pauses it. The player log also records what Twitch's visibility check sees inside the player itself.
 
 | App | Version | What's new |
 |---|---|---|
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.2.6 | Player log: visibility verdict and Twitch reasons |
+| CX Live | 1.2.7 | Fewer Twitch pauses at 125/150 % scaling |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
