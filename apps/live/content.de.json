@@ -58,7 +58,7 @@
     {
       "icon": "play",
       "title": "Unser eigener Player",
-      "text": "Der offizielle eingebettete Player von Twitch mit der Steuerung von CX Live darunter: Qualität, Lautstärke, ±10 s in VODs, Kino-Modus, Vollbild, Sleep-Timer. Werbung, die Twitch abspielt, wird nie blockiert, übersprungen oder verdeckt."
+      "text": "Der offizielle eingebettete Player von Twitch mit der Steuerung von CX Live darunter: Qualität, Lautstärke, ±10 s in VODs, Kino-Modus, Vollbild, Sleep-Timer. Werbung lässt sich auf Wunsch überspringen (Einstellungen > Player)."
     },
     {
       "icon": "text",
@@ -148,7 +148,7 @@
     ],
     [
       "Wiedergabe",
-      "Der offizielle eingebettete Player von Twitch (player.twitch.tv); Werbung, die Twitch abspielt, wird nie blockiert, übersprungen oder verdeckt. Altersabfragen und VODs nur für Abonnenten bleiben bei Twitch – die öffnen sich auf twitch.tv"
+      "Der offizielle eingebettete Player von Twitch (player.twitch.tv); das optionale Überspringen von Werbung nutzt darin das Open-Source-Skript vaft (TwitchAdSolutions, MIT). Altersabfragen und VODs nur für Abonnenten bleiben bei Twitch – die öffnen sich auf twitch.tv"
     ],
     [
       "Chat",

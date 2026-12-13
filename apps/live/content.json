@@ -48,7 +48,7 @@
     {
       "icon": "play",
       "title": "Our own player screen",
-      "text": "Twitch’s official embedded player with CX Live’s controls below it: quality, volume, ±10 s in past broadcasts, cinema mode, full screen, sleep timer. Ads that Twitch plays are never blocked, skipped or covered."
+      "text": "Twitch’s official embedded player with CX Live’s controls below it: quality, volume, ±10 s in past broadcasts, cinema mode, full screen, sleep timer. Ads can optionally be skipped (Settings > Player)."
     },
     {
       "icon": "text",
@@ -138,7 +138,7 @@
     ],
     [
       "Playback",
-      "Twitch’s official embedded player (player.twitch.tv); ads that Twitch plays are never blocked, skipped or covered. Mature-content checks and subscriber-only broadcasts stay with Twitch – those open on twitch.tv"
+      "Twitch’s official embedded player (player.twitch.tv); optional ad skipping runs the open-source vaft script (TwitchAdSolutions, MIT) inside it. Mature-content checks and subscriber-only broadcasts stay with Twitch – those open on twitch.tv"
     ],
     [
       "Chat",
