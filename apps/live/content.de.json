@@ -53,7 +53,7 @@
     {
       "icon": "shield",
       "title": "Anmelden mit einem Code",
-      "text": "Kein Passwort in der App: CX Live zeigt einen kurzen Code, du bestätigst ihn auf twitch.tv, fertig. Die App liest nur, wem du folgst; die Anmeldung liegt verschlüsselt auf diesem PC, und Abmelden löscht sie und sagt Twitch Bescheid."
+      "text": "Kein Passwort in der App: CX Live zeigt einen kurzen Code, du bestätigst ihn auf twitch.tv, fertig. Die App liest, wem du folgst, und sendet die Chat-Nachrichten, die du schreibst; die Anmeldung liegt verschlüsselt auf diesem PC, und Abmelden löscht sie und sagt Twitch Bescheid."
     },
     {
       "icon": "play",
@@ -63,7 +63,7 @@
     {
       "icon": "text",
       "title": "Chat neben dem Stream",
-      "text": "Der Live-Chat im CX-Stil direkt neben dem Player – Emotes von Twitch, BTTV, 7TV und FFZ, die letzten Nachrichten beim Reinkommen, Schriftgröße und Seite nach Wahl, ein ruhiger Hinweis auf neue Nachrichten. Nur zum Mitlesen: ein Klick öffnet den Chat auf twitch.tv zum Schreiben."
+      "text": "Der Live-Chat im CX-Stil direkt neben dem Player – schreiben mit Enter, auf eine Zeile antworten, Tab ergänzt Namen und Emotes. Emotes von Twitch, BTTV, 7TV und FFZ, die letzten Nachrichten beim Reinkommen, Schriftgröße und Seite nach Wahl, ein ruhiger Hinweis auf neue Nachrichten."
     },
     {
       "icon": "film",
@@ -140,7 +140,7 @@
   "details": [
     [
       "Anmeldung",
-      "Die Geräte-Code-Anmeldung von Twitch (ein Code, den du auf twitch.tv bestätigst); nur die Erlaubnis, deine gefolgten Kanäle zu lesen. Die Anmeldung liegt verschlüsselt (Windows DPAPI) und lässt sich mit Abmelden entfernen"
+      "Die Geräte-Code-Anmeldung von Twitch (ein Code, den du auf twitch.tv bestätigst); die Erlaubnis, deine gefolgten Kanäle zu lesen und deine Chat-Nachrichten zu senden. Die Anmeldung liegt verschlüsselt (Windows DPAPI) und lässt sich mit Abmelden entfernen"
     ],
     [
       "Live-Status",
@@ -148,11 +148,11 @@
     ],
     [
       "Wiedergabe",
-      "Der offizielle eingebettete Player von Twitch (player.twitch.tv); das optionale Überspringen von Werbung nutzt darin das Open-Source-Skript vaft (TwitchAdSolutions, MIT). Altersabfragen und VODs nur für Abonnenten bleiben bei Twitch – die öffnen sich auf twitch.tv"
+      "Der offizielle eingebettete Player von Twitch (player.twitch.tv); das optionale Überspringen von Werbung nutzt darin das Open-Source-Skript vaft (TwitchAdSolutions, MIT), neuere vaft-Versionen holt CX Live selbst von GitHub. Altersabfragen und VODs nur für Abonnenten bleiben bei Twitch – die öffnen sich auf twitch.tv"
     ],
     [
       "Chat",
-      "Nur lesen, ohne dein Konto (anonym); geschrieben wird auf twitch.tv"
+      "Gelesen wird anonym; was du schreibst, geht über Twitchs Schnittstelle, das Token bleibt in der App"
     ],
     [
       "Voraussetzungen",

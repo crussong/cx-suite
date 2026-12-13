@@ -43,7 +43,7 @@
     {
       "icon": "shield",
       "title": "Sign in with a code",
-      "text": "No password in the app: CX Live shows a short code, you confirm it on twitch.tv, done. It only reads whom you follow; the sign-in is stored encrypted on this PC, and Log out removes it and tells Twitch."
+      "text": "No password in the app: CX Live shows a short code, you confirm it on twitch.tv, done. It reads whom you follow and sends the chat messages you write; the sign-in is stored encrypted on this PC, and Log out removes it and tells Twitch."
     },
     {
       "icon": "play",
@@ -53,7 +53,7 @@
     {
       "icon": "text",
       "title": "Chat beside the stream",
-      "text": "The live chat in the CX style right next to the player – Twitch, BTTV, 7TV and FFZ emotes, the last messages when you arrive, text size and side your choice, a quiet New messages chip when you scroll up. Reading only: one click opens the chat on twitch.tv to write."
+      "text": "The live chat in the CX style right next to the player – write with Enter, reply to a line, Tab completes names and emotes. Twitch, BTTV, 7TV and FFZ emotes, the last messages when you arrive, text size and side your choice, a quiet New messages chip when you scroll up."
     },
     {
       "icon": "film",
@@ -130,7 +130,7 @@
   "details": [
     [
       "Sign-in",
-      "Twitch’s device code sign-in (a code you confirm on twitch.tv); permission to read your follows only. The sign-in is stored encrypted (Windows DPAPI) and can be removed with Log out"
+      "Twitch’s device code sign-in (a code you confirm on twitch.tv); permission to read your follows and to send your chat messages. The sign-in is stored encrypted (Windows DPAPI) and can be removed with Log out"
     ],
     [
       "Live status",
@@ -138,11 +138,11 @@
     ],
     [
       "Playback",
-      "Twitch’s official embedded player (player.twitch.tv); optional ad skipping runs the open-source vaft script (TwitchAdSolutions, MIT) inside it. Mature-content checks and subscriber-only broadcasts stay with Twitch – those open on twitch.tv"
+      "Twitch’s official embedded player (player.twitch.tv); optional ad skipping runs the open-source vaft script (TwitchAdSolutions, MIT) inside it, and CX Live fetches newer vaft versions from GitHub by itself. Mature-content checks and subscriber-only broadcasts stay with Twitch – those open on twitch.tv"
     ],
     [
       "Chat",
-      "Read only, without your account (anonymous); writing happens on twitch.tv"
+      "Read anonymously; what you write goes through Twitch’s API, the token stays in the app"
     ],
     [
       "Requirements",
