@@ -144,7 +144,7 @@
     ],
     [
       "Data",
-      "Library (channels, groups, bells, Watch later, history, positions) in %LOCALAPPDATA%\\CX\\CX Live\\library.json, the encrypted sign-in in auth.bin next to it, player cookies and cache in %LOCALAPPDATA%\\CX\\CX Live\\WebView2, settings in HKEY_CURRENT_USER\\Software\\CX\\CX Live. Talks to Twitch only – no servers of its own, no statistics"
+      "Library (channels, groups, bells, Watch later, history, positions) in %LOCALAPPDATA%\\CX\\CX Live\\library.json, the encrypted sign-in in auth.bin next to it, player cookies and cache in %LOCALAPPDATA%\\CX\\CX Live\\WebView2, settings in HKEY_CURRENT_USER\\Software\\CX\\CX Live. Talks to Twitch (plus, switchable, recent-messages.robotty.de for the last chat messages) – no servers of its own, no statistics"
     ],
     [
       "Note",
