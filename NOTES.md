@@ -1,4 +1,4 @@
-**CX Live 1.3.0** – "For you": CX Live's own channel picks on Home and in the new Discover view, from your channels' circle (who they @mention in titles, who raids them, whom they name in video titles) and the categories, tags and language you watch most – each pick says why; "Not interested" and "Add channel" on right-click, all learned data stays on this PC. Similar channels below the player now also show whom the channel streams with most often.
+**CX Live 1.3.1** – "For you" picks now use 30-day numbers from TwitchTracker's public API (average viewers, growth, hours streamed): picks favour channels of the size you usually watch, growing channels say so, channels that hardly stream move down, and channel pages show the numbers. Optional in Settings > Player; only channel names are sent.
 
 | App | Version | What's new |
 |---|---|---|
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.3.0 | For you: own channel picks, Discover view |
+| CX Live | 1.3.1 | Picks use TwitchTracker 30-day numbers |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
