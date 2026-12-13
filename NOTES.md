@@ -1,4 +1,4 @@
-**CX Live 1.2.7** – 2 px of black clearance around the video (player, corner, mini player, multi-view): at 125 % or 150 % Windows scaling a neighbouring bar could round one screen pixel into the player, which makes the browser call it not visible - and Twitch pauses it. The player log also records what Twitch's visibility check sees inside the player itself.
+**CX Live 1.2.8** – when Twitch pauses the player after a size change (corner, mini player, back), CX Live now asks again every 0.2 s instead of once a second, so the stream runs on the moment Twitch allows it; the 1-pixel re-measure that caused extra pauses is gone. Same for multi-view tiles.
 
 | App | Version | What's new |
 |---|---|---|
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.2.7 | Fewer Twitch pauses at 125/150 % scaling |
+| CX Live | 1.2.8 | Shorter stops when the player changes size |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
