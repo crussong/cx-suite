@@ -1,4 +1,4 @@
-**CX Live 1.2.9** – similar channels below the player (who the streamer is with via @mentions in the title, then others live in the same category and language), a Schedule view with the planned streams of your channels for the next 7 days, and a notice when a live channel switches game (off, channels with a bell, or all).
+**CX Live 1.3.0** – "For you": CX Live's own channel picks on Home and in the new Discover view, from your channels' circle (who they @mention in titles, who raids them, whom they name in video titles) and the categories, tags and language you watch most – each pick says why; "Not interested" and "Add channel" on right-click, all learned data stays on this PC. Similar channels below the player now also show whom the channel streams with most often.
 
 | App | Version | What's new |
 |---|---|---|
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.2.9 | Similar channels, weekly schedule, game-change notices |
+| CX Live | 1.3.0 | For you: own channel picks, Discover view |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
