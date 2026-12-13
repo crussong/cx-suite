@@ -1,4 +1,4 @@
-**CX Live 1.4.2** – The On Air hover card now also works while you watch: beside the video it comes as a small Windows window of its own, which Twitch does not see. Channels outside your library (picks, similar channels, search) show their real profile pictures instead of a letter.
+**CX Live 1.5.0** – Right-click menus are now drawn in CX style as a small Windows window of their own, with icons, so they also work over the video. Below On Air, the sidebar lists your offline channels by name.
 
 | App | Version | What's new |
 |---|---|---|
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.4.2 | Hover card in the player, real profile pictures |
+| CX Live | 1.5.0 | CX-style menu over the video, offline list |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
