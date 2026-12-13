@@ -1,4 +1,4 @@
-**CX Live 1.2.4** – Settings > Advanced > Player log > Copy now really puts the log on the clipboard (it was silently refused before) and says so.
+**CX Live 1.2.5** – on wide screens the video was taller than the window, so Twitch (which pauses players that are not visible enough) kept stopping it; the video and bar now always fit the window's height, the mini player switches without the video ever sticking out, and a player that stays paused is re-measured. The player log now also shows Twitch's own reason for a pause.
 
 | App | Version | What's new |
 |---|---|---|
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.2.4 | Copying the player log works |
+| CX Live | 1.2.5 | Video always fits the window; Twitch reasons in the log |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
