@@ -1,4 +1,4 @@
-**CX Live 1.4.0** – New setting "Skip ads" (Settings > Player, on by default): while Twitch shows an ad, the open-source vaft script (TwitchAdSolutions, MIT) plays an ad-free copy of the stream inside Twitch's player; if it fails, the ad plays as usual. The ad detection at the start is tighter (0.5 s).
+**CX Live 1.4.1** – Skip ads: during an ad break a note below the video says the picture may stand still while ads are cut out; CX Live no longer retries or reloads the player meanwhile, and the ad script's own log lines appear in the player log.
 
 | App | Version | What's new |
 |---|---|---|
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.4.0 | Skip ads (optional) |
+| CX Live | 1.4.1 | Calmer ad breaks with Skip ads |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
