@@ -1,4 +1,4 @@
-**CX Live 1.8.0** – The search box at the top now searches all of Twitch: any channel, followed or not. Live results show as cards with viewers and a click plays the stream with its chat (writing and emotes included) without adding the channel; offline results open their channel page or can be added. Your own channels and videos are still found too.
+**CX Live 1.9.0** – Discover gets a new first tab, “Right now on Twitch”: open numbers on what is happening – viewers in the biggest streams, the top categories (a click shows their biggest streams), streams far above their own 30-day average (TwitchTracker), streams that are rising, events and tournaments, and streams that just started and are already big. All languages, German or English; fresh every 5 minutes. “For you” stays as the second tab.
 
 | App | Version | What's new |
 |---|---|---|
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.8.0 | Search all of Twitch, watch any channel with its chat |
+| CX Live | 1.9.0 | Discover: what is happening on Twitch right now |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
