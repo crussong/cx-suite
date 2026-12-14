@@ -72,8 +72,8 @@
     },
     {
       "icon": "search",
-      "title": "Search, links and quick keys",
-      "text": "Search your channels and videos, or paste a twitch.tv link to open a channel, broadcast or clip. Ctrl+K jumps to any view or channel; every action has a key, and our own menus open with a right-click – also inside the player."
+      "title": "Search all of Twitch",
+      "text": "Search all of Twitch from the top – any channel, followed or not; a live one plays with its chat in one click. It also finds your channels and videos, and a pasted twitch.tv link opens a channel, broadcast or clip. Ctrl+K jumps anywhere; every action has a key."
     },
     {
       "icon": "sparkles",

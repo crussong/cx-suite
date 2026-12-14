@@ -82,8 +82,8 @@
     },
     {
       "icon": "search",
-      "title": "Suche, Links und Tasten",
-      "text": "Durchsuch deine Kanäle und Videos oder füg einen twitch.tv-Link ein, um Kanal, VOD oder Clip zu öffnen. Strg+K springt zu jeder Ansicht und jedem Kanal; jede Aktion hat eine Taste, und unsere eigenen Menüs öffnen sich per Rechtsklick – auch im Player."
+      "title": "Ganz Twitch durchsuchen",
+      "text": "Die Suche oben findet jeden Twitch-Kanal, gefolgt oder nicht; ein Live-Kanal läuft mit einem Klick samt Chat. Dazu deine Kanäle und Videos, und ein eingefügter twitch.tv-Link öffnet Kanal, VOD oder Clip. Strg+K springt überallhin; jede Aktion hat eine Taste."
     },
     {
       "icon": "sparkles",
