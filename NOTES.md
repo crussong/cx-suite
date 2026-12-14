@@ -1,4 +1,4 @@
-**CX Live 1.7.0** – Emote picker in the chat: recently used, this channel, your subscriptions by channel, Twitch and BTTV/7TV/FFZ, with search; Tab also completes your subscription emotes. Channel points and Power-ups are marked in the chat (highlighted messages, rewards, giant emotes, message effects). Anything new Twitch sends in the chat goes to the player log once (CHATX), so new kinds of messages such as GIFs can be added.
+**CX Live 1.8.0** – The search box at the top now searches all of Twitch: any channel, followed or not. Live results show as cards with viewers and a click plays the stream with its chat (writing and emotes included) without adding the channel; offline results open their channel page or can be added. Your own channels and videos are still found too.
 
 | App | Version | What's new |
 |---|---|---|
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.7.0 | Emote picker, channel points marked in the chat |
+| CX Live | 1.8.0 | Search all of Twitch, watch any channel with its chat |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
