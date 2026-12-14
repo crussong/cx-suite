@@ -1,4 +1,4 @@
-**CX Live 1.9.0** – Discover gets a new first tab, “Right now on Twitch”: open numbers on what is happening – viewers in the biggest streams, the top categories (a click shows their biggest streams), streams far above their own 30-day average (TwitchTracker), streams that are rising, events and tournaments, and streams that just started and are already big. All languages, German or English; fresh every 5 minutes. “For you” stays as the second tab.
+**CX Live 1.9.1** – In the player, the channel button below the video now opens the channel page, also for channels outside your list. For those, an Add button next to it puts the channel into your list (with bell, groups and Home from then on); a channel page outside your list offers Add as well.
 
 | App | Version | What's new |
 |---|---|---|
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.9.0 | Discover: what is happening on Twitch right now |
+| CX Live | 1.9.1 | Channel button in the player opens the page; Add for channels outside your list |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
