@@ -1,4 +1,4 @@
-**CX Live 1.6.0** – Write in the chat: type below the chat and press Enter – replies, Tab completion for names and emotes, your last messages with the arrow keys, and Twitch’s reason when a message is not posted. The ad script now updates itself from GitHub (at most every 6 hours), so ad skipping keeps working when Twitch changes its ads. Signed in with an older version? The chat asks once for the new permission.
+**CX Live 1.7.0** – Emote picker in the chat: recently used, this channel, your subscriptions by channel, Twitch and BTTV/7TV/FFZ, with search; Tab also completes your subscription emotes. Channel points and Power-ups are marked in the chat (highlighted messages, rewards, giant emotes, message effects). Anything new Twitch sends in the chat goes to the player log once (CHATX), so new kinds of messages such as GIFs can be added.
 
 | App | Version | What's new |
 |---|---|---|
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.6.0 | Write in the chat, ad script updates itself |
+| CX Live | 1.7.0 | Emote picker, channel points marked in the chat |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
