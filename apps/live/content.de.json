@@ -63,7 +63,7 @@
     {
       "icon": "text",
       "title": "Chat neben dem Stream",
-      "text": "Der Live-Chat im CX-Stil direkt neben dem Player – schreiben mit Enter, auf eine Zeile antworten, Tab ergänzt Namen und Emotes. Emotes von Twitch, BTTV, 7TV und FFZ, die letzten Nachrichten beim Reinkommen, Schriftgröße und Seite nach Wahl, ein ruhiger Hinweis auf neue Nachrichten."
+      "text": "Der Live-Chat im CX-Stil direkt neben dem Player – schreiben mit Enter, auf eine Zeile antworten, eine Emote-Auswahl mit deinen Abo-Emotes, Tab ergänzt Namen und Emotes. Kanalpunkte und Power-ups sind markiert; Emotes von Twitch, BTTV, 7TV und FFZ, die letzten Nachrichten beim Reinkommen, Schriftgröße und Seite nach Wahl."
     },
     {
       "icon": "film",
@@ -140,7 +140,7 @@
   "details": [
     [
       "Anmeldung",
-      "Die Geräte-Code-Anmeldung von Twitch (ein Code, den du auf twitch.tv bestätigst); die Erlaubnis, deine gefolgten Kanäle zu lesen und deine Chat-Nachrichten zu senden. Die Anmeldung liegt verschlüsselt (Windows DPAPI) und lässt sich mit Abmelden entfernen"
+      "Die Geräte-Code-Anmeldung von Twitch (ein Code, den du auf twitch.tv bestätigst); die Erlaubnis, deine gefolgten Kanäle und deine Emotes zu lesen und deine Chat-Nachrichten zu senden. Die Anmeldung liegt verschlüsselt (Windows DPAPI) und lässt sich mit Abmelden entfernen"
     ],
     [
       "Live-Status",

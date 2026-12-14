@@ -53,7 +53,7 @@
     {
       "icon": "text",
       "title": "Chat beside the stream",
-      "text": "The live chat in the CX style right next to the player – write with Enter, reply to a line, Tab completes names and emotes. Twitch, BTTV, 7TV and FFZ emotes, the last messages when you arrive, text size and side your choice, a quiet New messages chip when you scroll up."
+      "text": "The live chat in the CX style right next to the player – write with Enter, reply to a line, an emote picker with your subscription emotes, Tab completes names and emotes. Channel points and Power-ups are marked; Twitch, BTTV, 7TV and FFZ emotes, the last messages when you arrive, text size and side your choice."
     },
     {
       "icon": "film",
@@ -130,7 +130,7 @@
   "details": [
     [
       "Sign-in",
-      "Twitch’s device code sign-in (a code you confirm on twitch.tv); permission to read your follows and to send your chat messages. The sign-in is stored encrypted (Windows DPAPI) and can be removed with Log out"
+      "Twitch’s device code sign-in (a code you confirm on twitch.tv); permission to read your follows and your emotes and to send your chat messages. The sign-in is stored encrypted (Windows DPAPI) and can be removed with Log out"
     ],
     [
       "Live status",
