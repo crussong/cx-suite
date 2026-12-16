@@ -1,8 +1,8 @@
-**CX Live 1.9.2** – Fix: /me messages in the chat were squeezed into a small box that covered the lines below; they are ordinary italic lines again.
+**CX Hub 1.24.0** – New look: a sidebar with All apps, Favourites, Running, Updates and five categories, a card for every app with three lines on what it does, and search by just typing.
 
 | App | Version | What's new |
 |---|---|---|
-| CX Hub | 1.23.0 | – |
+| CX Hub | 1.24.0 | New look: sidebar, categories, favourites, app cards, search |
 | CX Video | 1.2.0 | – |
 | CX Clip | 1.1.0 | – |
 | CX Games | 1.1.0 | – |
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.9.2 | Fix: /me messages no longer break the chat |
+| CX Live | 1.9.2 | – |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
