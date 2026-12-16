@@ -1,69 +1,69 @@
 {
   "id": "hub",
   "tagline": "Launcher, installer and updater for all CX apps",
-  "intro": "CX Hub sits next to the clock in the taskbar and keeps all CX apps in one small panel: click a tile to start an app or bring it to the front, or click a grey tile to install an app you don't have yet. It checks the latest release for new versions and updates an app with one click, keeping the previous version just in case.",
+  "intro": "CX Hub sits next to the clock in the taskbar and keeps all CX apps in one window: a sidebar with categories, favourites, running apps and updates, and a card for every app that says in three lines what it does. Start an app or bring it to the front, install one you don't have yet, or update with one click – the hub keeps the previous version just in case.",
   "screenshots": [
     {
       "file": "shot-1.webp",
-      "caption": "The hub above the taskbar: installed apps with their versions, running ones with a green dot, apps you don’t have yet greyed out – and an update waiting in Downloads",
+      "caption": "All apps as cards: three lines on what each app does, its version, and one button to start, show, install or update it",
       "mock": true
     },
     {
       "file": "shot-2.webp",
-      "caption": "Click a grey app and the hub downloads and installs it",
+      "caption": "Categories on the left – here Media: CX Tube is running, and an update for CX Live is waiting",
       "mock": true
     },
     {
       "file": "shot-3.webp",
-      "caption": "Right-click an app that isn’t installed to install it",
+      "caption": "Just start typing: the hub searches the names and descriptions of all apps, and Enter starts the first result",
       "mock": true
     },
     {
       "file": "shot-4.webp",
-      "caption": "The gear menu: start with Windows, check for updates, hide apps that aren’t installed or install all missing apps at once",
+      "caption": "Updates: everything that’s waiting in one place – the hub itself at the top, one click updates them all",
       "mock": true
     },
     {
       "file": "shot-5.webp",
-      "caption": "With “Hide apps that aren’t installed” the hub only shows your own apps",
+      "caption": "The … menu on a card: add the app to your favourites, show it in its folder or go back to the previous version",
       "mock": true
     }
   ],
   "features": [
     {
       "icon": "grid",
-      "title": "All apps in one panel",
-      "text": "Every CX app as a tile with its icon and version. Click to start it, or to bring it to the front if it is already open."
+      "title": "All apps in one window",
+      "text": "Every CX app as a card with its icon, version and three lines on what it does – sorted into Media, Games, Images, Office and System."
     },
     {
-      "icon": "eye",
-      "title": "See what's running",
-      "text": "A green dot and “running” mark the apps that are open right now. Don’t want to see apps you haven’t installed? Hide them with one switch."
+      "icon": "search",
+      "title": "Find by typing",
+      "text": "Just start typing: the hub searches the names and descriptions of all apps. Enter starts the first result, Esc clears the search."
+    },
+    {
+      "icon": "star",
+      "title": "Favourites, running, updates",
+      "text": "The sidebar shows your favourites, the apps that are open right now (with a green dot) and all waiting updates. Don’t want to see apps you haven’t installed? Hide them with one switch."
     },
     {
       "icon": "download",
       "title": "Install apps from the hub",
-      "text": "Apps you don’t have yet appear greyed out. Click one and the hub downloads it from the latest release and installs it – or install all missing apps at once."
+      "text": "Apps you don’t have yet appear dimmed. Click “Install” and the hub downloads the app from the latest release and installs it – or install all missing apps at once."
     },
     {
-      "icon": "search",
+      "icon": "clock",
       "title": "Tells you about updates",
-      "text": "After starting and every 6 hours the hub checks the latest release. New versions show on the tile and at the top – one click updates. ZIPs you download yourself are found in Downloads too."
+      "text": "After starting and every 6 hours the hub checks the latest release. New versions show on the app’s card and under “Updates” – one click updates. ZIPs you download yourself are found in Downloads too."
     },
     {
       "icon": "zap",
       "title": "One-click install",
-      "text": "Closes the app politely (it can still ask about saving), keeps the old version, copies the new files and reconnects the apps to Windows."
+      "text": "Closes the app politely (it can still ask about saving), keeps the old version, copies the new files and reconnects the apps to Windows. Drag ZIPs onto the hub or pick one with “Update from file” – the hub updates itself the same way."
     },
     {
       "icon": "refresh",
       "title": "Restore the previous version",
-      "text": "Each update keeps the old exe in C:\\CX\\.backup. Right-click an app and switch back if a new version doesn't suit you."
-    },
-    {
-      "icon": "upload",
-      "title": "Drop a ZIP on it",
-      "text": "Drag ZIPs onto the hub or pick one with “Update from file”. The hub updates itself the same way."
+      "text": "Each update keeps the old exe in C:\\CX\\.backup. Pick “Restore previous version” in the app’s … menu if a new version doesn’t suit you."
     },
     {
       "icon": "link",
@@ -73,7 +73,7 @@
     {
       "icon": "keyboard",
       "title": "Always at hand",
-      "text": "Ctrl+Alt+C opens it from anywhere, it starts with Windows if you like, and you can drag it to any spot on the screen."
+      "text": "Ctrl+Alt+C opens it from anywhere, it starts with Windows if you like, and you can drag it to any spot on the screen. It remembers the view you used last."
     }
   ],
   "shortcuts": [
@@ -82,12 +82,24 @@
       "Open or close the hub from anywhere"
     ],
     [
-      "Esc",
-      "Hide the hub"
+      "Type",
+      "Search all apps"
     ],
     [
-      "Right-click an app",
-      "Show in folder, restore previous version"
+      "Enter",
+      "Start the first result"
+    ],
+    [
+      "Esc",
+      "Clear the search, then hide the hub"
+    ],
+    [
+      "Page Up / Page Down",
+      "Scroll the cards"
+    ],
+    [
+      "Right-click a card",
+      "Favourites, show in folder, restore previous version"
     ],
     [
       "Drag a ZIP onto the hub",
@@ -101,7 +113,7 @@
     ],
     [
       "Size",
-      "About 0.5 MB, one exe, nothing to install"
+      "About 0.8 MB, one exe, nothing to install"
     ],
     [
       "Location",

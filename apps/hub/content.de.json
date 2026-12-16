@@ -6,31 +6,31 @@
     "chips": []
   },
   "tagline": "Starter, Installer und Updater für alle CX-Apps",
-  "intro": "CX Hub sitzt in der Taskleiste neben der Uhr und hält alle CX-Apps in einem kleinen Fenster bereit: Klick auf eine Kachel startet die App oder holt sie nach vorne, Klick auf eine graue Kachel installiert eine App, die du noch nicht hast. Der Hub prüft das neueste Release auf neue Versionen und aktualisiert eine App mit einem Klick – die bisherige Version hebt er für alle Fälle auf.",
+  "intro": "CX Hub sitzt in der Taskleiste neben der Uhr und hält alle CX-Apps in einem Fenster bereit: links Kategorien, Favoriten, laufende Apps und Updates, rechts eine Karte für jede App, die in drei Zeilen sagt, was sie kann. Starte eine App oder hol sie nach vorne, installiere eine, die du noch nicht hast, oder aktualisiere mit einem Klick – die bisherige Version hebt der Hub für alle Fälle auf.",
   "screenshots": [
     {
       "file": "shot-1.webp",
-      "caption": "Der Hub über der Taskleiste: installierte Apps mit ihrer Version, laufende mit grünem Punkt, Apps, die du noch nicht hast, in Grau – und ein Update, das im Downloads-Ordner wartet",
+      "caption": "Alle Apps als Karten: in drei Zeilen, was die App kann, dazu ihre Version und ein Knopf zum Starten, Zeigen, Installieren oder Aktualisieren",
       "mock": true
     },
     {
       "file": "shot-2.webp",
-      "caption": "Klick auf eine graue App: Der Hub lädt sie herunter und installiert sie",
+      "caption": "Links die Kategorien – hier Medien: CX Tube läuft, und für CX Live wartet ein Update",
       "mock": true
     },
     {
       "file": "shot-3.webp",
-      "caption": "Rechtsklick auf eine nicht installierte App, um sie zu installieren",
+      "caption": "Einfach lostippen: Der Hub durchsucht Namen und Beschreibungen aller Apps, Enter startet den ersten Treffer",
       "mock": true
     },
     {
       "file": "shot-4.webp",
-      "caption": "Das Zahnrad-Menü: mit Windows starten, nach Updates suchen, nicht installierte Apps ausblenden oder alle fehlenden Apps auf einmal installieren",
+      "caption": "Updates: alles, was wartet, an einem Ort – oben der Hub selbst, ein Klick aktualisiert alle",
       "mock": true
     },
     {
       "file": "shot-5.webp",
-      "caption": "Mit „Nicht installierte Apps ausblenden“ zeigt der Hub nur deine eigenen Apps",
+      "caption": "Das …-Menü einer Karte: App zu den Favoriten hinzufügen, im Ordner zeigen oder zur vorherigen Version zurück",
       "mock": true
     }
   ],
@@ -38,37 +38,37 @@
     {
       "icon": "grid",
       "title": "Alle Apps in einem Fenster",
-      "text": "Jede CX-App als Kachel mit Symbol und Version. Ein Klick startet sie – oder holt sie nach vorne, wenn sie schon offen ist."
+      "text": "Jede CX-App als Karte mit Symbol, Version und drei Zeilen dazu, was sie kann – sortiert nach Medien, Spiele, Bilder, Büro und System."
     },
     {
-      "icon": "eye",
-      "title": "Sehen, was läuft",
-      "text": "Ein grüner Punkt und „läuft“ zeigen, welche Apps gerade offen sind. Apps, die du nicht installiert hast, willst du nicht sehen? Ein Schalter blendet sie aus."
+      "icon": "search",
+      "title": "Per Tippen finden",
+      "text": "Einfach lostippen: Der Hub durchsucht Namen und Beschreibungen aller Apps. Enter startet den ersten Treffer, Esc leert die Suche."
+    },
+    {
+      "icon": "star",
+      "title": "Favoriten, Laufendes, Updates",
+      "text": "Die Seitenleiste zeigt deine Favoriten, die Apps, die gerade offen sind (mit grünem Punkt), und alle wartenden Updates. Apps, die du nicht installiert hast, willst du nicht sehen? Ein Schalter blendet sie aus."
     },
     {
       "icon": "download",
       "title": "Apps aus dem Hub installieren",
-      "text": "Apps, die du noch nicht hast, erscheinen grau. Ein Klick darauf, und der Hub lädt sie aus dem neuesten Release und installiert sie – oder du installierst alle fehlenden Apps auf einmal."
+      "text": "Apps, die du noch nicht hast, erscheinen blass. Ein Klick auf „Installieren“, und der Hub lädt die App aus dem neuesten Release und installiert sie – oder du installierst alle fehlenden Apps auf einmal."
     },
     {
-      "icon": "search",
+      "icon": "clock",
       "title": "Meldet Updates",
-      "text": "Nach dem Start und dann alle 6 Stunden schaut der Hub ins neueste Release. Neue Versionen erscheinen auf der Kachel und oben im Hub – ein Klick aktualisiert. Auch ZIPs, die du selbst herunterlädst, findet er im Downloads-Ordner."
+      "text": "Nach dem Start und dann alle 6 Stunden schaut der Hub ins neueste Release. Neue Versionen erscheinen auf der Karte der App und unter „Updates“ – ein Klick aktualisiert. Auch ZIPs, die du selbst herunterlädst, findet er im Downloads-Ordner."
     },
     {
       "icon": "zap",
       "title": "Installieren mit einem Klick",
-      "text": "Schließt die App höflich (sie kann noch nach dem Speichern fragen), hebt die alte Version auf, kopiert die neuen Dateien und verbindet die Apps neu mit Windows."
+      "text": "Schließt die App höflich (sie kann noch nach dem Speichern fragen), hebt die alte Version auf, kopiert die neuen Dateien und verbindet die Apps neu mit Windows. ZIPs ziehst du einfach auf den Hub oder wählst sie über „Update aus Datei“ – so aktualisiert sich der Hub auch selbst."
     },
     {
       "icon": "refresh",
       "title": "Vorherige Version zurückholen",
-      "text": "Jedes Update legt die alte exe in C:\\CX\\.backup. Passt dir eine neue Version nicht, wechselst du per Rechtsklick auf die App zurück."
-    },
-    {
-      "icon": "upload",
-      "title": "ZIP draufziehen",
-      "text": "Zieh ZIPs auf den Hub oder wähl eine über „Update aus Datei“. Auf demselben Weg aktualisiert sich der Hub auch selbst."
+      "text": "Jedes Update legt die alte exe in C:\\CX\\.backup. Passt dir eine neue Version nicht, wechselst du über das …-Menü der App zurück."
     },
     {
       "icon": "link",
@@ -78,7 +78,7 @@
     {
       "icon": "keyboard",
       "title": "Immer griffbereit",
-      "text": "Strg+Alt+C öffnet ihn von überall, auf Wunsch startet er mit Windows, und du kannst ihn an jede beliebige Stelle auf dem Bildschirm ziehen."
+      "text": "Strg+Alt+C öffnet ihn von überall, auf Wunsch startet er mit Windows, und du kannst ihn an jede beliebige Stelle auf dem Bildschirm ziehen. Die zuletzt gewählte Ansicht merkt er sich."
     }
   ],
   "shortcuts": [
@@ -87,12 +87,24 @@
       "Hub von überall öffnen oder schließen"
     ],
     [
-      "Esc",
-      "Hub ausblenden"
+      "Tippen",
+      "Alle Apps durchsuchen"
     ],
     [
-      "Rechtsklick auf eine App",
-      "Im Ordner zeigen, vorherige Version wiederherstellen"
+      "Enter",
+      "Ersten Treffer starten"
+    ],
+    [
+      "Esc",
+      "Suche leeren, dann Hub ausblenden"
+    ],
+    [
+      "Bild auf / Bild ab",
+      "Karten blättern"
+    ],
+    [
+      "Rechtsklick auf eine Karte",
+      "Favoriten, im Ordner zeigen, vorherige Version wiederherstellen"
     ],
     [
       "ZIP auf den Hub ziehen",
@@ -106,7 +118,7 @@
     ],
     [
       "Größe",
-      "Etwa 0,5 MB, eine exe, keine Installation"
+      "Etwa 0,8 MB, eine exe, keine Installation"
     ],
     [
       "Speicherort",
