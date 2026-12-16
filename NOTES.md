@@ -1,4 +1,4 @@
-**CX Live 1.9.1** – In the player, the channel button below the video now opens the channel page, also for channels outside your list. For those, an Add button next to it puts the channel into your list (with bell, groups and Home from then on); a channel page outside your list offers Add as well.
+**CX Live 1.9.2** – Fix: /me messages in the chat were squeezed into a small box that covered the lines below; they are ordinary italic lines again.
 
 | App | Version | What's new |
 |---|---|---|
@@ -22,7 +22,7 @@
 | CX PDF | 1.1.1 | – |
 | CX Capture | 1.0.0 | – |
 | CX Tube | 2.7.1 | – |
-| CX Live | 1.9.1 | Channel button in the player opens the page; Add for channels outside your list |
+| CX Live | 1.9.2 | Fix: /me messages no longer break the chat |
 | CX Player | 1.7.0 | – |
 | CX Meta | 1.7.0 | – |
 | CX Canvas | 1.5.0 | – |
